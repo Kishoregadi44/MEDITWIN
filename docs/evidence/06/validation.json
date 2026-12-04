@@ -1,0 +1,5077 @@
+{
+  "results": [
+    {
+      "snapshot": {
+        "emergency": null,
+        "profile": {
+          "key": "road",
+          "name": "Road traffic accident",
+          "age": 34,
+          "cause": "Fictional road collision",
+          "category": "Road traffic accident",
+          "condition": "External trauma observation",
+          "injuries": [
+            "forehead dressing",
+            "forearm dressing"
+          ],
+          "appearance": {
+            "color": "#487c92",
+            "hair": "#493526"
+          },
+          "initial": {
+            "hr": 106,
+            "spo2": 95,
+            "systolic": 108,
+            "diastolic": 70,
+            "rr": 23,
+            "temperature": 36.7
+          },
+          "scan": "Trauma illustration: forehead and forearm dressing locations; no diagnostic imaging.",
+          "plan": "Trauma assessment, dressing and support representations; continuous observation.",
+          "equipment": [
+            "Patient monitor",
+            "Blood pressure",
+            "Pulse oximeter"
+          ],
+          "recovery": "Illustrative trend toward baseline; not a predicted outcome",
+          "schedule": {
+            "cycle": 0,
+            "completedCycles": 0,
+            "emergency": false,
+            "mode": "NORMAL",
+            "normalIndex": 0,
+            "emergencyIndex": 0,
+            "normalInterval": 2,
+            "emergencyProfile": null
+          },
+          "emergency": null,
+          "id": "SIM-0001",
+          "label": "Fictional patient 01",
+          "number": 1
+        },
+        "stage": "SCANNING",
+        "index": 7,
+        "progress": 0.5593625000000015,
+        "cycle": 0,
+        "elapsed": 22.474900000000012,
+        "scan": 0.5593625000000015,
+        "alert": false,
+        "active": false,
+        "dataVisible": true,
+        "interior": true,
+        "vitals": {
+          "hr": 107,
+          "spo2": 95,
+          "systolic": 107,
+          "diastolic": 69,
+          "rr": 24,
+          "temperature": 36.8
+        },
+        "models": [
+          "Ambulance",
+          "Patient",
+          "Paramedic",
+          "StationaryStretcher",
+          "monitor_surgical_a01",
+          "defibrillator_a01",
+          "lung_ventilation_artificial_a01",
+          "pump_infusion_a01",
+          "Oxygen",
+          "Suction",
+          "BloodPressure",
+          "PulseOximeter",
+          "Accessories",
+          "Mounts"
+        ],
+        "selection": null,
+        "bed": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "patientTransferPrototype": false,
+        "measurements": {
+          "body": {
+            "length": 6.537002922416722,
+            "width": 2.254032032576267,
+            "height": 2.5657863690566765
+          },
+          "openDoors": {
+            "length": 6.794828157450778,
+            "width": 3.1028837172925416,
+            "height": 2.5657863690566765
+          },
+          "wholeAsset": {
+            "length": 8.226468221285025,
+            "width": 3.8747790941037663,
+            "height": 2.5657863690566765
+          },
+          "included": [
+            "Ambulance_Body_Ambulance_Body_0002",
+            "Ambulance_Box_Interior_Ambulance_Box_Interior_0002",
+            "Ambulance_Details_Ambulance_Details_0002",
+            "Ambulance_Interior_Ambulance_Interior_0002",
+            "Ambulance_Interior_SteeringWheel_Ambulance_Interior_0002",
+            "Ambulance_Wheels_BL_Ambulance_Wheels_0002",
+            "Ambulance_Wheels_BR_Ambulance_Wheels_0002",
+            "Ambulance_Wheels_FL_Ambulance_Wheels_0002",
+            "Ambulance_Wheels_FR_Ambulance_Wheels_0002",
+            "Ambulance_Windows_Ambulance_Windows_0002"
+          ],
+          "excluded": [
+            "Stretcher_Stretcher_0002"
+          ],
+          "method": "World-space vertex bounds after cabin-frame normalization; X width, Y height, Z length. Vehicle body excludes separately named Door meshes and the source Stretcher. Open-door bounds include doors but exclude Stretcher. Surroundings and Phase 2 equipment excluded. GLB meter convention; no additional arbitrary scale."
+        },
+        "character": {
+          "name": "Daniel",
+          "scenario": "road",
+          "scale": 0.8781915494621808,
+          "bounds": {
+            "min": [
+              -0.53,
+              1.55,
+              -3.306329447531962
+            ],
+            "max": [
+              0.16999999999999998,
+              1.870542214679813,
+              -1.75
+            ]
+          },
+          "skins": 0,
+          "clips": [],
+          "staticRest": true
+        },
+        "patientLoading": false,
+        "appearance": "road",
+        "injuries": [
+          {
+            "name": "Forehead dressing",
+            "attached": true,
+            "surface": "base",
+            "point": [
+              -0.17999999999999997,
+              1.8630694591754506,
+              -1.8433797668519178
+            ],
+            "surfaceSamples": 625,
+            "totalSamples": 625
+          },
+          {
+            "name": "Forearm dressing",
+            "attached": true,
+            "surface": "lie_man_bodymale_casualsuit03",
+            "point": [
+              0.08499999999999996,
+              1.7010333269893336,
+              -2.3725317790127853
+            ],
+            "surfaceSamples": 609,
+            "totalSamples": 625
+          }
+        ],
+        "patientMatrix": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "scannerQA": {
+          "patientBounds": {
+            "min": [
+              -0.53,
+              1.55,
+              -3.306329447531962
+            ],
+            "max": [
+              0.16999999999999998,
+              1.870542214679813,
+              -1.75
+            ]
+          },
+          "start": -3.306329447531962,
+          "end": -1.75,
+          "position": -2.4357771169368627,
+          "beamVisible": true,
+          "lightIntensity": 0.12,
+          "ledIntensity": 1,
+          "anatomyVisible": true,
+          "region": "Head / forearm trauma",
+          "status": "SCANNING"
+        },
+        "scannerPosition": [
+          0,
+          0,
+          -2.4357771169368627
+        ],
+        "armAngles": [
+          [
+            0,
+            3.141592653589793,
+            0
+          ],
+          [
+            0,
+            3.141592653589793,
+            0
+          ]
+        ],
+        "armBounds": [
+          {
+            "min": [
+              -0.6550000017881393,
+              1.9800000008940697,
+              -2.200000000745058
+            ],
+            "max": [
+              -0.4329999992996454,
+              2.074000001847744,
+              -2.099999999254942
+            ]
+          },
+          {
+            "min": [
+              -0.6550000017881393,
+              1.9800000008940697,
+              -3.0000000007450582
+            ],
+            "max": [
+              -0.4329999992996454,
+              2.074000001847744,
+              -2.899999999254942
+            ]
+          }
+        ],
+        "paramedicHead": [
+          -0.06212931498885155,
+          1.5103868378218976e-8,
+          -2.7918081180189347e-9,
+          0.9980681538581848
+        ],
+        "sensorActivity": 0.75,
+        "compactDisplays": [
+          {
+            "kind": "BP",
+            "values": {
+              "hr": 107,
+              "spo2": 95,
+              "systolic": 107,
+              "diastolic": 69,
+              "rr": 24,
+              "temperature": 36.8
+            }
+          },
+          {
+            "kind": "SpO2",
+            "values": {
+              "hr": 107,
+              "spo2": 95,
+              "systolic": 107,
+              "diastolic": 69,
+              "rr": 24,
+              "temperature": 36.8
+            }
+          }
+        ],
+        "memory": {
+          "geometries": 427,
+          "textures": 177
+        },
+        "drawCalls": 296,
+        "triangles": 654730,
+        "fps": 5.322294500295683,
+        "monitorValues": {
+          "hr": 107,
+          "spo2": 95,
+          "systolic": 107,
+          "diastolic": 69,
+          "rr": 24,
+          "temperature": 36.8,
+          "map": 82,
+          "glucose": 112,
+          "etco2": 35
+        },
+        "mainDisplay": {
+          "hr": 107,
+          "spo2": 95,
+          "systolic": 107,
+          "diastolic": 69,
+          "rr": 24,
+          "temperature": 36.8
+        },
+        "anatomy": {
+          "hr": 107,
+          "spo2": 95,
+          "systolic": 107,
+          "diastolic": 69,
+          "rr": 24,
+          "temperature": 36.8
+        }
+      },
+      "ui": {
+        "hr": 107,
+        "spo2": 95,
+        "systolic": 107,
+        "diastolic": 69,
+        "rr": 24,
+        "temperature": 36.8,
+        "map": 82,
+        "glucose": 112,
+        "etco2": 35
+      },
+      "measurements": {
+        "units": "metres (GLB convention; not calibrated against real vehicle)",
+        "patient": "Daniel",
+        "rows": [
+          {
+            "label": "Patient length",
+            "value": 1.5563294003898391,
+            "type": "World AABB extent z",
+            "reference": "max.z minus min.z",
+            "approximate": true
+          },
+          {
+            "label": "Patient width",
+            "value": 0.6999999999999997,
+            "type": "World AABB extent x",
+            "reference": "max.x minus min.x",
+            "approximate": true
+          },
+          {
+            "label": "Patient height",
+            "value": 0.3205420291863694,
+            "type": "World AABB extent y",
+            "reference": "max.y minus min.y",
+            "approximate": true
+          },
+          {
+            "label": "Stretcher length",
+            "value": 2.100000044929114,
+            "type": "World AABB extent z",
+            "reference": "max.z minus min.z",
+            "approximate": true
+          },
+          {
+            "label": "Stretcher width",
+            "value": 0.7700002541301474,
+            "type": "World AABB extent x",
+            "reference": "max.x minus min.x",
+            "approximate": true
+          },
+          {
+            "label": "Stretcher height",
+            "value": 1.1805497970832564,
+            "type": "World AABB extent y",
+            "reference": "max.y minus min.y",
+            "approximate": true
+          },
+          {
+            "label": "Interior shell envelope (NOT usable cabin) length",
+            "value": 3.751527026520199,
+            "type": "World AABB extent z",
+            "reference": "max.z minus min.z",
+            "approximate": true
+          },
+          {
+            "label": "Interior shell envelope (NOT usable cabin) width",
+            "value": 2.1166204278438396,
+            "type": "World AABB extent x",
+            "reference": "max.x minus min.x",
+            "approximate": true
+          },
+          {
+            "label": "Interior shell envelope (NOT usable cabin) height",
+            "value": 1.95234336815117,
+            "type": "World AABB extent y",
+            "reference": "max.y minus min.y",
+            "approximate": true
+          },
+          {
+            "label": "Patient to scanner vertical gap",
+            "value": 0.22945779968334734,
+            "type": "Signed vertical AABB gap",
+            "reference": "Solid scanner housing/tower minY (beam excluded) minus patient maxY; may be at different X/Z positions",
+            "approximate": true
+          },
+          {
+            "label": "Stretcher to scanner vertical gap",
+            "value": 0.2179767264425756,
+            "type": "Signed vertical AABB gap",
+            "reference": "Solid scanner housing/tower minY (beam excluded) minus complete cot maxY (includes rails)",
+            "approximate": true
+          },
+          {
+            "label": "Patient to monitor",
+            "value": 0.48799000254591635,
+            "type": "3D AABB surface separation",
+            "reference": "Nearest points on world-axis bounding boxes; 0 means overlap/touch, not mesh collision",
+            "approximate": true
+          },
+          {
+            "label": "Patient to monitor centres",
+            "value": 0.9939432756040504,
+            "type": "3D centre-to-centre",
+            "reference": "World AABB centres, not anatomical/device reference points",
+            "approximate": true
+          },
+          {
+            "label": "Patient to oxygen",
+            "value": 0.24181166513226668,
+            "type": "3D AABB surface separation",
+            "reference": "Nearest points on world-axis bounding boxes; 0 means overlap/touch, not mesh collision",
+            "approximate": true
+          },
+          {
+            "label": "Patient to oxygen centres",
+            "value": 1.3517614473812047,
+            "type": "3D centre-to-centre",
+            "reference": "World AABB centres, not anatomical/device reference points",
+            "approximate": true
+          },
+          {
+            "label": "Patient to paramedic",
+            "value": 0.05276403263121093,
+            "type": "3D AABB surface separation",
+            "reference": "Nearest points on world-axis bounding boxes; 0 means overlap/touch, not mesh collision",
+            "approximate": true
+          },
+          {
+            "label": "Patient to paramedic centres",
+            "value": 0.6033427554986561,
+            "type": "3D centre-to-centre",
+            "reference": "World AABB centres, not anatomical/device reference points",
+            "approximate": true
+          },
+          {
+            "label": "Robotic assistance arm 1 to patient",
+            "value": 0.10945779923631238,
+            "type": "3D AABB surface separation",
+            "reference": "Nearest points on world-axis bounding boxes; 0 means overlap/touch, not mesh collision",
+            "approximate": true
+          },
+          {
+            "label": "Robotic assistance arm 2 to patient",
+            "value": 0.10945779923631238,
+            "type": "3D AABB surface separation",
+            "reference": "Nearest points on world-axis bounding boxes; 0 means overlap/touch, not mesh collision",
+            "approximate": true
+          }
+        ],
+        "boxes": {
+          "Patient": {
+            "min": [
+              -0.5299999999999999,
+              1.5500001724713879,
+              -3.306329418019227
+            ],
+            "max": [
+              0.16999999999999987,
+              1.8705422016577573,
+              -1.750000017629388
+            ],
+            "size": [
+              0.6999999999999997,
+              0.3205420291863694,
+              1.5563294003898391
+            ]
+          },
+          "Stretcher": {
+            "min": [
+              -0.5649999080130306,
+              0.7014734778152728,
+              -3.6500001059110536
+            ],
+            "max": [
+              0.20500034611711682,
+              1.882023274898529,
+              -1.5500000609819398
+            ],
+            "size": [
+              0.7700002541301474,
+              1.1805497970832564,
+              2.100000044929114
+            ]
+          },
+          "Monitor": {
+            "min": [
+              0.6579900025459162,
+              1.5100003480911255,
+              -3.4732519939070046
+            ],
+            "max": [
+              0.8020103648304903,
+              2.290198379607425,
+              -2.2867482855444248
+            ],
+            "size": [
+              0.14402036228457404,
+              0.7801980315162993,
+              1.1865037083625798
+            ]
+          },
+          "Oxygen": {
+            "min": [
+              -0.878999650478363,
+              0.7015000581741333,
+              -1.558000087738037
+            ],
+            "max": [
+              -0.6769996881484985,
+              1.6105000972747803,
+              -1.3420001119375229
+            ],
+            "size": [
+              0.2019999623298645,
+              0.909000039100647,
+              0.21599997580051422
+            ]
+          },
+          "Paramedic": {
+            "min": [
+              0.2227640326312108,
+              0.7014737632687933,
+              -3.052093126072479
+            ],
+            "max": [
+              0.5588073335693873,
+              2.440685692153493,
+              -2.2788409142243364
+            ],
+            "size": [
+              0.33604330093817647,
+              1.7392119288846997,
+              0.7732522118481424
+            ]
+          },
+          "Scanner bridge": {
+            "min": [
+              -0.5649999904632568,
+              2.1000000013411046,
+              -2.53377711696294
+            ],
+            "max": [
+              0.20499999046325684,
+              2.3650000001490117,
+              -2.355777118725002
+            ],
+            "size": [
+              0.7699999809265137,
+              0.26499999880790703,
+              0.17799999823793788
+            ]
+          },
+          "Interior shell": {
+            "min": [
+              -1.0633099521064537,
+              0.5192489841306358,
+              -4.443350027663147
+            ],
+            "max": [
+              1.0533104757373861,
+              2.4715923522818057,
+              -0.6918230011429477
+            ],
+            "size": [
+              2.1166204278438396,
+              1.95234336815117,
+              3.751527026520199
+            ]
+          },
+          "Robotic assistance arm 1": {
+            "min": [
+              -0.6550000017881393,
+              1.9800000008940697,
+              -2.200000000745058
+            ],
+            "max": [
+              -0.4329999992996454,
+              2.074000001847744,
+              -2.099999999254942
+            ],
+            "size": [
+              0.22200000248849394,
+              0.09400000095367433,
+              0.10000000149011612
+            ]
+          },
+          "Robotic assistance arm 2": {
+            "min": [
+              -0.6550000017881393,
+              1.9800000008940697,
+              -3.0000000007450582
+            ],
+            "max": [
+              -0.4329999992996454,
+              2.074000001847744,
+              -2.899999999254942
+            ],
+            "size": [
+              0.22200000248849394,
+              0.09400000095367433,
+              0.10000000149011612
+            ]
+          }
+        },
+        "shellNames": [
+          "Ambulance_Box_Interior_Ambulance_Box_Interior_0002"
+        ],
+        "doorNames": [],
+        "unavailable": [
+          "Exact usable interior length/width/height: shell includes trim/thickness; no verified inner wall, floor, ceiling reference surfaces.",
+          "Equipment-to-wall physical clearances: shell AABB is not a wall plane; not reported as a misleading zero.",
+          "Stretcher-to-door opening/egress clearance: no verified opening plane or door swing sweep.",
+          "Exact mesh-to-mesh patient/arm clearance and swept-motion safety: AABB samples do not establish collision-free motion."
+        ],
+        "method": "Live world transforms; precise vertex bounds in world-axis aligned boxes. Values are model-envelope approximations, not certified physical dimensions."
+      },
+      "cards": 7,
+      "warningCards": 0
+    },
+    {
+      "snapshot": {
+        "emergency": null,
+        "profile": {
+          "key": "cardiac",
+          "name": "Chest pain / suspected cardiac emergency",
+          "age": 58,
+          "cause": "Fictional chest discomfort",
+          "category": "Chest pain / suspected cardiac emergency",
+          "condition": "Cardiac assessment illustration; no confirmed diagnosis",
+          "injuries": [],
+          "appearance": {
+            "color": "#9f5365",
+            "hair": "#88847e"
+          },
+          "initial": {
+            "hr": 104,
+            "spo2": 96,
+            "systolic": 148,
+            "diastolic": 92,
+            "rr": 22,
+            "temperature": 36.8
+          },
+          "scan": "Cardiac assessment illustration; rhythm trace is synthetic, not a diagnosis.",
+          "plan": "Cardiac-monitor and ECG-style display; paramedic observation.",
+          "equipment": [
+            "Patient monitor",
+            "Defibrillator",
+            "Blood pressure",
+            "Pulse oximeter"
+          ],
+          "recovery": "Illustrative trend toward baseline; not a predicted outcome",
+          "schedule": {
+            "cycle": 1,
+            "completedCycles": 1,
+            "emergency": false,
+            "mode": "NORMAL",
+            "normalIndex": 1,
+            "emergencyIndex": 0,
+            "normalInterval": 2,
+            "emergencyProfile": null
+          },
+          "emergency": null,
+          "id": "SIM-0002",
+          "label": "Fictional patient 02",
+          "number": 2
+        },
+        "stage": "SCANNING",
+        "index": 7,
+        "progress": 0.5801999999999978,
+        "cycle": 1,
+        "elapsed": 78.64159999999998,
+        "scan": 0.5801999999999978,
+        "alert": false,
+        "active": false,
+        "dataVisible": true,
+        "interior": true,
+        "vitals": {
+          "hr": 105,
+          "spo2": 96,
+          "systolic": 147,
+          "diastolic": 91,
+          "rr": 23,
+          "temperature": 36.9
+        },
+        "models": [
+          "Ambulance",
+          "Patient",
+          "Paramedic",
+          "StationaryStretcher",
+          "monitor_surgical_a01",
+          "defibrillator_a01",
+          "lung_ventilation_artificial_a01",
+          "pump_infusion_a01",
+          "Oxygen",
+          "Suction",
+          "BloodPressure",
+          "PulseOximeter",
+          "Accessories",
+          "Mounts"
+        ],
+        "selection": null,
+        "bed": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "patientTransferPrototype": false,
+        "measurements": {
+          "body": {
+            "length": 6.537002922416722,
+            "width": 2.254032032576267,
+            "height": 2.5657863690566765
+          },
+          "openDoors": {
+            "length": 6.794828157450778,
+            "width": 3.1028837172925416,
+            "height": 2.5657863690566765
+          },
+          "wholeAsset": {
+            "length": 8.226468221285025,
+            "width": 3.8747790941037663,
+            "height": 2.5657863690566765
+          },
+          "included": [
+            "Ambulance_Body_Ambulance_Body_0002",
+            "Ambulance_Box_Interior_Ambulance_Box_Interior_0002",
+            "Ambulance_Details_Ambulance_Details_0002",
+            "Ambulance_Interior_Ambulance_Interior_0002",
+            "Ambulance_Interior_SteeringWheel_Ambulance_Interior_0002",
+            "Ambulance_Wheels_BL_Ambulance_Wheels_0002",
+            "Ambulance_Wheels_BR_Ambulance_Wheels_0002",
+            "Ambulance_Wheels_FL_Ambulance_Wheels_0002",
+            "Ambulance_Wheels_FR_Ambulance_Wheels_0002",
+            "Ambulance_Windows_Ambulance_Windows_0002"
+          ],
+          "excluded": [
+            "Stretcher_Stretcher_0002"
+          ],
+          "method": "World-space vertex bounds after cabin-frame normalization; X width, Y height, Z length. Vehicle body excludes separately named Door meshes and the source Stretcher. Open-door bounds include doors but exclude Stretcher. Surroundings and Phase 2 equipment excluded. GLB meter convention; no additional arbitrary scale."
+        },
+        "character": {
+          "name": "Carlos",
+          "scenario": "cardiac",
+          "scale": 0.9222302499076809,
+          "bounds": {
+            "min": [
+              -0.53,
+              1.55,
+              -3.3579302267517814
+            ],
+            "max": [
+              0.16999999999999998,
+              1.8782176410489517,
+              -1.75
+            ]
+          },
+          "skins": 0,
+          "clips": [],
+          "staticRest": true
+        },
+        "patientLoading": false,
+        "appearance": "cardiac",
+        "injuries": [],
+        "patientMatrix": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "scannerQA": {
+          "patientBounds": {
+            "min": [
+              -0.53,
+              1.55,
+              -3.3579302267517814
+            ],
+            "max": [
+              0.16999999999999998,
+              1.8782176410489517,
+              -1.75
+            ]
+          },
+          "start": -3.3579302267517814,
+          "end": -1.75,
+          "position": -2.4250091091904014,
+          "beamVisible": true,
+          "lightIntensity": 0.12,
+          "ledIntensity": 1,
+          "anatomyVisible": true,
+          "region": "Cardiac observation",
+          "status": "SCANNING"
+        },
+        "scannerPosition": [
+          0,
+          0,
+          -2.4250091091904014
+        ],
+        "armAngles": [
+          [
+            0,
+            3.141592653589793,
+            0
+          ],
+          [
+            0,
+            3.141592653589793,
+            0
+          ]
+        ],
+        "armBounds": [
+          {
+            "min": [
+              -0.6550000017881393,
+              1.9800000008940697,
+              -2.200000000745058
+            ],
+            "max": [
+              -0.4329999992996454,
+              2.074000001847744,
+              -2.099999999254942
+            ]
+          },
+          {
+            "min": [
+              -0.6550000017881393,
+              1.9800000008940697,
+              -3.0000000007450582
+            ],
+            "max": [
+              -0.4329999992996454,
+              2.074000001847744,
+              -2.899999999254942
+            ]
+          }
+        ],
+        "paramedicHead": [
+          -0.06212931498885155,
+          1.5103868378218976e-8,
+          -2.7918081180189347e-9,
+          0.9980681538581848
+        ],
+        "sensorActivity": 0.75,
+        "compactDisplays": [
+          {
+            "kind": "BP",
+            "values": {
+              "hr": 105,
+              "spo2": 96,
+              "systolic": 147,
+              "diastolic": 91,
+              "rr": 23,
+              "temperature": 36.9
+            }
+          },
+          {
+            "kind": "SpO2",
+            "values": {
+              "hr": 105,
+              "spo2": 96,
+              "systolic": 147,
+              "diastolic": 91,
+              "rr": 23,
+              "temperature": 36.9
+            }
+          }
+        ],
+        "memory": {
+          "geometries": 425,
+          "textures": 175
+        },
+        "drawCalls": 292,
+        "triangles": 650186,
+        "fps": 16.007683688170328,
+        "monitorValues": {
+          "hr": 105,
+          "spo2": 96,
+          "systolic": 147,
+          "diastolic": 91,
+          "rr": 23,
+          "temperature": 36.9,
+          "map": 110,
+          "glucose": 138,
+          "etco2": 33
+        },
+        "mainDisplay": {
+          "hr": 105,
+          "spo2": 96,
+          "systolic": 147,
+          "diastolic": 91,
+          "rr": 23,
+          "temperature": 36.9
+        },
+        "anatomy": {
+          "hr": 105,
+          "spo2": 96,
+          "systolic": 147,
+          "diastolic": 91,
+          "rr": 23,
+          "temperature": 36.9
+        }
+      },
+      "ui": {
+        "hr": 105,
+        "spo2": 96,
+        "systolic": 147,
+        "diastolic": 91,
+        "rr": 23,
+        "temperature": 36.9,
+        "map": 110,
+        "glucose": 138,
+        "etco2": 33
+      },
+      "measurements": {
+        "units": "metres (GLB convention; not calibrated against real vehicle)",
+        "patient": "Carlos",
+        "rows": [
+          {
+            "label": "Patient length",
+            "value": 1.6079301784328262,
+            "type": "World AABB extent z",
+            "reference": "max.z minus min.z",
+            "approximate": true
+          },
+          {
+            "label": "Patient width",
+            "value": 0.6999999999999997,
+            "type": "World AABB extent x",
+            "reference": "max.x minus min.x",
+            "approximate": true
+          },
+          {
+            "label": "Patient height",
+            "value": 0.328217555430929,
+            "type": "World AABB extent y",
+            "reference": "max.y minus min.y",
+            "approximate": true
+          },
+          {
+            "label": "Stretcher length",
+            "value": 2.100000044929114,
+            "type": "World AABB extent z",
+            "reference": "max.z minus min.z",
+            "approximate": true
+          },
+          {
+            "label": "Stretcher width",
+            "value": 0.7700002541301474,
+            "type": "World AABB extent x",
+            "reference": "max.x minus min.x",
+            "approximate": true
+          },
+          {
+            "label": "Stretcher height",
+            "value": 1.1805497970832564,
+            "type": "World AABB extent y",
+            "reference": "max.y minus min.y",
+            "approximate": true
+          },
+          {
+            "label": "Interior shell envelope (NOT usable cabin) length",
+            "value": 3.751527026520199,
+            "type": "World AABB extent z",
+            "reference": "max.z minus min.z",
+            "approximate": true
+          },
+          {
+            "label": "Interior shell envelope (NOT usable cabin) width",
+            "value": 2.1166204278438396,
+            "type": "World AABB extent x",
+            "reference": "max.x minus min.x",
+            "approximate": true
+          },
+          {
+            "label": "Interior shell envelope (NOT usable cabin) height",
+            "value": 1.95234336815117,
+            "type": "World AABB extent y",
+            "reference": "max.y minus min.y",
+            "approximate": true
+          },
+          {
+            "label": "Patient to scanner vertical gap",
+            "value": 0.22178237436863335,
+            "type": "Signed vertical AABB gap",
+            "reference": "Solid scanner housing/tower minY (beam excluded) minus patient maxY; may be at different X/Z positions",
+            "approximate": true
+          },
+          {
+            "label": "Stretcher to scanner vertical gap",
+            "value": 0.2179767264425756,
+            "type": "Signed vertical AABB gap",
+            "reference": "Solid scanner housing/tower minY (beam excluded) minus complete cot maxY (includes rails)",
+            "approximate": true
+          },
+          {
+            "label": "Patient to monitor",
+            "value": 0.48799000254591635,
+            "type": "3D AABB surface separation",
+            "reference": "Nearest points on world-axis bounding boxes; 0 means overlap/touch, not mesh collision",
+            "approximate": true
+          },
+          {
+            "label": "Patient to monitor centres",
+            "value": 0.984373733984731,
+            "type": "3D centre-to-centre",
+            "reference": "World AABB centres, not anatomical/device reference points",
+            "approximate": true
+          },
+          {
+            "label": "Patient to oxygen",
+            "value": 0.241811665542408,
+            "type": "3D AABB surface separation",
+            "reference": "Nearest points on world-axis bounding boxes; 0 means overlap/touch, not mesh collision",
+            "approximate": true
+          },
+          {
+            "label": "Patient to oxygen centres",
+            "value": 1.3739824391888216,
+            "type": "3D centre-to-centre",
+            "reference": "World AABB centres, not anatomical/device reference points",
+            "approximate": true
+          },
+          {
+            "label": "Patient to paramedic",
+            "value": 0.05276403263121093,
+            "type": "3D AABB surface separation",
+            "reference": "Nearest points on world-axis bounding boxes; 0 means overlap/touch, not mesh collision",
+            "approximate": true
+          },
+          {
+            "label": "Patient to paramedic centres",
+            "value": 0.5989042512767853,
+            "type": "3D centre-to-centre",
+            "reference": "World AABB centres, not anatomical/device reference points",
+            "approximate": true
+          },
+          {
+            "label": "Robotic assistance arm 1 to patient",
+            "value": 0.10178237392159839,
+            "type": "3D AABB surface separation",
+            "reference": "Nearest points on world-axis bounding boxes; 0 means overlap/touch, not mesh collision",
+            "approximate": true
+          },
+          {
+            "label": "Robotic assistance arm 2 to patient",
+            "value": 0.10178237392159839,
+            "type": "3D AABB surface separation",
+            "reference": "Nearest points on world-axis bounding boxes; 0 means overlap/touch, not mesh collision",
+            "approximate": true
+          }
+        ],
+        "boxes": {
+          "Patient": {
+            "min": [
+              -0.5299999999999999,
+              1.5500000715415423,
+              -3.357930196578761
+            ],
+            "max": [
+              0.16999999999999987,
+              1.8782176269724713,
+              -1.7500000181459348
+            ],
+            "size": [
+              0.6999999999999997,
+              0.328217555430929,
+              1.6079301784328262
+            ]
+          },
+          "Stretcher": {
+            "min": [
+              -0.5649999080130306,
+              0.7014734778152728,
+              -3.6500001059110536
+            ],
+            "max": [
+              0.20500034611711682,
+              1.882023274898529,
+              -1.5500000609819398
+            ],
+            "size": [
+              0.7700002541301474,
+              1.1805497970832564,
+              2.100000044929114
+            ]
+          },
+          "Monitor": {
+            "min": [
+              0.6579900025459162,
+              1.5100003480911255,
+              -3.4732519939070046
+            ],
+            "max": [
+              0.8020103648304903,
+              2.290198379607425,
+              -2.2867482855444248
+            ],
+            "size": [
+              0.14402036228457404,
+              0.7801980315162993,
+              1.1865037083625798
+            ]
+          },
+          "Oxygen": {
+            "min": [
+              -0.878999650478363,
+              0.7015000581741333,
+              -1.558000087738037
+            ],
+            "max": [
+              -0.6769996881484985,
+              1.6105000972747803,
+              -1.3420001119375229
+            ],
+            "size": [
+              0.2019999623298645,
+              0.909000039100647,
+              0.21599997580051422
+            ]
+          },
+          "Paramedic": {
+            "min": [
+              0.2227640326312108,
+              0.7014737632687933,
+              -3.052093126072479
+            ],
+            "max": [
+              0.5588073335693873,
+              2.440685692153493,
+              -2.2788409142243364
+            ],
+            "size": [
+              0.33604330093817647,
+              1.7392119288846997,
+              0.7732522118481424
+            ]
+          },
+          "Scanner bridge": {
+            "min": [
+              -0.5649999904632568,
+              2.1000000013411046,
+              -2.5230091092164786
+            ],
+            "max": [
+              0.20499999046325684,
+              2.3650000001490117,
+              -2.3450091109785407
+            ],
+            "size": [
+              0.7699999809265137,
+              0.26499999880790703,
+              0.17799999823793788
+            ]
+          },
+          "Interior shell": {
+            "min": [
+              -1.0633099521064537,
+              0.5192489841306358,
+              -4.443350027663147
+            ],
+            "max": [
+              1.0533104757373861,
+              2.4715923522818057,
+              -0.6918230011429477
+            ],
+            "size": [
+              2.1166204278438396,
+              1.95234336815117,
+              3.751527026520199
+            ]
+          },
+          "Robotic assistance arm 1": {
+            "min": [
+              -0.6550000017881393,
+              1.9800000008940697,
+              -2.200000000745058
+            ],
+            "max": [
+              -0.4329999992996454,
+              2.074000001847744,
+              -2.099999999254942
+            ],
+            "size": [
+              0.22200000248849394,
+              0.09400000095367433,
+              0.10000000149011612
+            ]
+          },
+          "Robotic assistance arm 2": {
+            "min": [
+              -0.6550000017881393,
+              1.9800000008940697,
+              -3.0000000007450582
+            ],
+            "max": [
+              -0.4329999992996454,
+              2.074000001847744,
+              -2.899999999254942
+            ],
+            "size": [
+              0.22200000248849394,
+              0.09400000095367433,
+              0.10000000149011612
+            ]
+          }
+        },
+        "shellNames": [
+          "Ambulance_Box_Interior_Ambulance_Box_Interior_0002"
+        ],
+        "doorNames": [],
+        "unavailable": [
+          "Exact usable interior length/width/height: shell includes trim/thickness; no verified inner wall, floor, ceiling reference surfaces.",
+          "Equipment-to-wall physical clearances: shell AABB is not a wall plane; not reported as a misleading zero.",
+          "Stretcher-to-door opening/egress clearance: no verified opening plane or door swing sweep.",
+          "Exact mesh-to-mesh patient/arm clearance and swept-motion safety: AABB samples do not establish collision-free motion."
+        ],
+        "method": "Live world transforms; precise vertex bounds in world-axis aligned boxes. Values are model-envelope approximations, not certified physical dimensions."
+      },
+      "cards": 7,
+      "warningCards": 0
+    },
+    {
+      "snapshot": {
+        "emergency": null,
+        "profile": {
+          "key": "respiratory",
+          "name": "Breathing difficulty",
+          "age": 43,
+          "cause": "Fictional shortness of breath",
+          "category": "Breathing difficulty",
+          "condition": "Respiratory observation",
+          "injuries": [],
+          "appearance": {
+            "color": "#438c7c",
+            "hair": "#302821"
+          },
+          "initial": {
+            "hr": 110,
+            "spo2": 89,
+            "systolic": 126,
+            "diastolic": 82,
+            "rr": 29,
+            "temperature": 37.1
+          },
+          "scan": "Respiratory illustration highlights the lung region; not a clinical scan.",
+          "plan": "Respiratory monitoring, illustrative oxygen and ventilator status.",
+          "equipment": [
+            "Patient monitor",
+            "Oxygen",
+            "Ventilator",
+            "Pulse oximeter"
+          ],
+          "recovery": "Illustrative trend toward baseline; not a predicted outcome",
+          "schedule": {
+            "cycle": 3,
+            "completedCycles": 3,
+            "emergency": false,
+            "mode": "NORMAL",
+            "normalIndex": 2,
+            "emergencyIndex": 1,
+            "normalInterval": 3,
+            "emergencyProfile": null
+          },
+          "emergency": null,
+          "id": "SIM-0004",
+          "label": "Fictional patient 04",
+          "number": 3
+        },
+        "stage": "SCANNING",
+        "index": 7,
+        "progress": 0.5812749999999909,
+        "cycle": 3,
+        "elapsed": 190.65019999999993,
+        "scan": 0.5812749999999909,
+        "alert": true,
+        "active": false,
+        "dataVisible": true,
+        "interior": true,
+        "vitals": {
+          "hr": 111,
+          "spo2": 89,
+          "systolic": 125,
+          "diastolic": 81,
+          "rr": 30,
+          "temperature": 37.2
+        },
+        "models": [
+          "Ambulance",
+          "Patient",
+          "Paramedic",
+          "StationaryStretcher",
+          "monitor_surgical_a01",
+          "defibrillator_a01",
+          "lung_ventilation_artificial_a01",
+          "pump_infusion_a01",
+          "Oxygen",
+          "Suction",
+          "BloodPressure",
+          "PulseOximeter",
+          "Accessories",
+          "Mounts"
+        ],
+        "selection": null,
+        "bed": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "patientTransferPrototype": false,
+        "measurements": {
+          "body": {
+            "length": 6.537002922416722,
+            "width": 2.254032032576267,
+            "height": 2.5657863690566765
+          },
+          "openDoors": {
+            "length": 6.794828157450778,
+            "width": 3.1028837172925416,
+            "height": 2.5657863690566765
+          },
+          "wholeAsset": {
+            "length": 8.226468221285025,
+            "width": 3.8747790941037663,
+            "height": 2.5657863690566765
+          },
+          "included": [
+            "Ambulance_Body_Ambulance_Body_0002",
+            "Ambulance_Box_Interior_Ambulance_Box_Interior_0002",
+            "Ambulance_Details_Ambulance_Details_0002",
+            "Ambulance_Interior_Ambulance_Interior_0002",
+            "Ambulance_Interior_SteeringWheel_Ambulance_Interior_0002",
+            "Ambulance_Wheels_BL_Ambulance_Wheels_0002",
+            "Ambulance_Wheels_BR_Ambulance_Wheels_0002",
+            "Ambulance_Wheels_FL_Ambulance_Wheels_0002",
+            "Ambulance_Wheels_FR_Ambulance_Wheels_0002",
+            "Ambulance_Windows_Ambulance_Windows_0002"
+          ],
+          "excluded": [
+            "Stretcher_Stretcher_0002"
+          ],
+          "method": "World-space vertex bounds after cabin-frame normalization; X width, Y height, Z length. Vehicle body excludes separately named Door meshes and the source Stretcher. Open-door bounds include doors but exclude Stretcher. Surroundings and Phase 2 equipment excluded. GLB meter convention; no additional arbitrary scale."
+        },
+        "character": {
+          "name": "Marcus",
+          "scenario": "respiratory",
+          "scale": 0.870293662434909,
+          "bounds": {
+            "min": [
+              -0.5299999999999999,
+              1.55,
+              -3.324453618528348
+            ],
+            "max": [
+              0.16999999999999996,
+              1.8866081060730637,
+              -1.75
+            ]
+          },
+          "skins": 0,
+          "clips": [],
+          "staticRest": true
+        },
+        "patientLoading": false,
+        "appearance": "respiratory",
+        "injuries": [],
+        "patientMatrix": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "scannerQA": {
+          "patientBounds": {
+            "min": [
+              -0.5299999999999999,
+              1.55,
+              -3.324453618528348
+            ],
+            "max": [
+              0.16999999999999996,
+              1.8866081060730637,
+              -1.75
+            ]
+          },
+          "start": -3.324453618528348,
+          "end": -1.75,
+          "position": -2.409263091418297,
+          "beamVisible": true,
+          "lightIntensity": 0.12,
+          "ledIntensity": 1,
+          "anatomyVisible": true,
+          "region": "Lung observation",
+          "status": "SCANNING"
+        },
+        "scannerPosition": [
+          0,
+          0,
+          -2.409263091418297
+        ],
+        "armAngles": [
+          [
+            0,
+            3.141592653589793,
+            0
+          ],
+          [
+            0,
+            3.141592653589793,
+            0
+          ]
+        ],
+        "armBounds": [
+          {
+            "min": [
+              -0.6550000017881393,
+              1.9800000008940697,
+              -2.200000000745058
+            ],
+            "max": [
+              -0.4329999992996454,
+              2.074000001847744,
+              -2.099999999254942
+            ]
+          },
+          {
+            "min": [
+              -0.6550000017881393,
+              1.9800000008940697,
+              -3.0000000007450582
+            ],
+            "max": [
+              -0.4329999992996454,
+              2.074000001847744,
+              -2.899999999254942
+            ]
+          }
+        ],
+        "paramedicHead": [
+          -0.06212931498885155,
+          1.5103868378218976e-8,
+          -2.7918081180189347e-9,
+          0.9980681538581848
+        ],
+        "sensorActivity": 0.75,
+        "compactDisplays": [
+          {
+            "kind": "BP",
+            "values": {
+              "hr": 111,
+              "spo2": 89,
+              "systolic": 125,
+              "diastolic": 81,
+              "rr": 30,
+              "temperature": 37.2
+            }
+          },
+          {
+            "kind": "SpO2",
+            "values": {
+              "hr": 111,
+              "spo2": 89,
+              "systolic": 125,
+              "diastolic": 81,
+              "rr": 30,
+              "temperature": 37.2
+            }
+          }
+        ],
+        "memory": {
+          "geometries": 425,
+          "textures": 175
+        },
+        "drawCalls": 292,
+        "triangles": 659114,
+        "fps": 22.26740245909576,
+        "monitorValues": {
+          "hr": 111,
+          "spo2": 89,
+          "systolic": 125,
+          "diastolic": 81,
+          "rr": 30,
+          "temperature": 37.2,
+          "map": 96,
+          "glucose": 104,
+          "etco2": 48
+        },
+        "mainDisplay": {
+          "hr": 111,
+          "spo2": 89,
+          "systolic": 125,
+          "diastolic": 81,
+          "rr": 30,
+          "temperature": 37.2
+        },
+        "anatomy": {
+          "hr": 111,
+          "spo2": 89,
+          "systolic": 125,
+          "diastolic": 81,
+          "rr": 30,
+          "temperature": 37.2
+        }
+      },
+      "ui": {
+        "hr": 111,
+        "spo2": 89,
+        "systolic": 125,
+        "diastolic": 81,
+        "rr": 30,
+        "temperature": 37.2,
+        "map": 96,
+        "glucose": 104,
+        "etco2": 48
+      },
+      "measurements": {
+        "units": "metres (GLB convention; not calibrated against real vehicle)",
+        "patient": "Marcus",
+        "rows": [
+          {
+            "label": "Patient length",
+            "value": 1.5744535727508524,
+            "type": "World AABB extent z",
+            "reference": "max.z minus min.z",
+            "approximate": true
+          },
+          {
+            "label": "Patient width",
+            "value": 0.6999999999999997,
+            "type": "World AABB extent x",
+            "reference": "max.x minus min.x",
+            "approximate": true
+          },
+          {
+            "label": "Patient height",
+            "value": 0.3366078798262959,
+            "type": "World AABB extent y",
+            "reference": "max.y minus min.y",
+            "approximate": true
+          },
+          {
+            "label": "Stretcher length",
+            "value": 2.100000044929114,
+            "type": "World AABB extent z",
+            "reference": "max.z minus min.z",
+            "approximate": true
+          },
+          {
+            "label": "Stretcher width",
+            "value": 0.7700002541301474,
+            "type": "World AABB extent x",
+            "reference": "max.x minus min.x",
+            "approximate": true
+          },
+          {
+            "label": "Stretcher height",
+            "value": 1.1805497970832564,
+            "type": "World AABB extent y",
+            "reference": "max.y minus min.y",
+            "approximate": true
+          },
+          {
+            "label": "Interior shell envelope (NOT usable cabin) length",
+            "value": 3.751527026520199,
+            "type": "World AABB extent z",
+            "reference": "max.z minus min.z",
+            "approximate": true
+          },
+          {
+            "label": "Interior shell envelope (NOT usable cabin) width",
+            "value": 2.1166204278438396,
+            "type": "World AABB extent x",
+            "reference": "max.x minus min.x",
+            "approximate": true
+          },
+          {
+            "label": "Interior shell envelope (NOT usable cabin) height",
+            "value": 1.95234336815117,
+            "type": "World AABB extent y",
+            "reference": "max.y minus min.y",
+            "approximate": true
+          },
+          {
+            "label": "Patient to scanner vertical gap",
+            "value": 0.21339209307002371,
+            "type": "Signed vertical AABB gap",
+            "reference": "Solid scanner housing/tower minY (beam excluded) minus patient maxY; may be at different X/Z positions",
+            "approximate": true
+          },
+          {
+            "label": "Stretcher to scanner vertical gap",
+            "value": 0.2179767264425756,
+            "type": "Signed vertical AABB gap",
+            "reference": "Solid scanner housing/tower minY (beam excluded) minus complete cot maxY (includes rails)",
+            "approximate": true
+          },
+          {
+            "label": "Patient to monitor",
+            "value": 0.4879900025459164,
+            "type": "3D AABB surface separation",
+            "reference": "Nearest points on world-axis bounding boxes; 0 means overlap/touch, not mesh collision",
+            "approximate": true
+          },
+          {
+            "label": "Patient to monitor centres",
+            "value": 0.989264100847674,
+            "type": "3D centre-to-centre",
+            "reference": "World AABB centres, not anatomical/device reference points",
+            "approximate": true
+          },
+          {
+            "label": "Patient to oxygen",
+            "value": 0.24181166349883726,
+            "type": "3D AABB surface separation",
+            "reference": "Nearest points on world-axis bounding boxes; 0 means overlap/touch, not mesh collision",
+            "approximate": true
+          },
+          {
+            "label": "Patient to oxygen centres",
+            "value": 1.3622962863126153,
+            "type": "3D centre-to-centre",
+            "reference": "World AABB centres, not anatomical/device reference points",
+            "approximate": true
+          },
+          {
+            "label": "Patient to paramedic",
+            "value": 0.05276403263121096,
+            "type": "3D AABB surface separation",
+            "reference": "Nearest points on world-axis bounding boxes; 0 means overlap/touch, not mesh collision",
+            "approximate": true
+          },
+          {
+            "label": "Patient to paramedic centres",
+            "value": 0.603255191963141,
+            "type": "3D centre-to-centre",
+            "reference": "World AABB centres, not anatomical/device reference points",
+            "approximate": true
+          },
+          {
+            "label": "Robotic assistance arm 1 to patient",
+            "value": 0.09339209262298875,
+            "type": "3D AABB surface separation",
+            "reference": "Nearest points on world-axis bounding boxes; 0 means overlap/touch, not mesh collision",
+            "approximate": true
+          },
+          {
+            "label": "Robotic assistance arm 2 to patient",
+            "value": 0.09339209262298875,
+            "type": "3D AABB surface separation",
+            "reference": "Nearest points on world-axis bounding boxes; 0 means overlap/touch, not mesh collision",
+            "approximate": true
+          }
+        ],
+        "boxes": {
+          "Patient": {
+            "min": [
+              -0.5299999999999999,
+              1.550000028444785,
+              -3.32445358832304
+            ],
+            "max": [
+              0.16999999999999985,
+              1.886607908271081,
+              -1.7500000155721878
+            ],
+            "size": [
+              0.6999999999999997,
+              0.3366078798262959,
+              1.5744535727508524
+            ]
+          },
+          "Stretcher": {
+            "min": [
+              -0.5649999080130306,
+              0.7014734778152728,
+              -3.6500001059110536
+            ],
+            "max": [
+              0.20500034611711682,
+              1.882023274898529,
+              -1.5500000609819398
+            ],
+            "size": [
+              0.7700002541301474,
+              1.1805497970832564,
+              2.100000044929114
+            ]
+          },
+          "Monitor": {
+            "min": [
+              0.6579900025459162,
+              1.5100003480911255,
+              -3.4732519939070046
+            ],
+            "max": [
+              0.8020103648304903,
+              2.290198379607425,
+              -2.2867482855444248
+            ],
+            "size": [
+              0.14402036228457404,
+              0.7801980315162993,
+              1.1865037083625798
+            ]
+          },
+          "Oxygen": {
+            "min": [
+              -0.878999650478363,
+              0.7015000581741333,
+              -1.558000087738037
+            ],
+            "max": [
+              -0.6769996881484985,
+              1.6105000972747803,
+              -1.3420001119375229
+            ],
+            "size": [
+              0.2019999623298645,
+              0.909000039100647,
+              0.21599997580051422
+            ]
+          },
+          "Paramedic": {
+            "min": [
+              0.2227640326312108,
+              0.7014737632687933,
+              -3.052093126072479
+            ],
+            "max": [
+              0.5588073335693873,
+              2.440685692153493,
+              -2.2788409142243364
+            ],
+            "size": [
+              0.33604330093817647,
+              1.7392119288846997,
+              0.7732522118481424
+            ]
+          },
+          "Scanner bridge": {
+            "min": [
+              -0.5649999904632568,
+              2.1000000013411046,
+              -2.5072630914443743
+            ],
+            "max": [
+              0.20499999046325684,
+              2.3650000001490117,
+              -2.3292630932064364
+            ],
+            "size": [
+              0.7699999809265137,
+              0.26499999880790703,
+              0.17799999823793788
+            ]
+          },
+          "Interior shell": {
+            "min": [
+              -1.0633099521064537,
+              0.5192489841306358,
+              -4.443350027663147
+            ],
+            "max": [
+              1.0533104757373861,
+              2.4715923522818057,
+              -0.6918230011429477
+            ],
+            "size": [
+              2.1166204278438396,
+              1.95234336815117,
+              3.751527026520199
+            ]
+          },
+          "Robotic assistance arm 1": {
+            "min": [
+              -0.6550000017881393,
+              1.9800000008940697,
+              -2.200000000745058
+            ],
+            "max": [
+              -0.4329999992996454,
+              2.074000001847744,
+              -2.099999999254942
+            ],
+            "size": [
+              0.22200000248849394,
+              0.09400000095367433,
+              0.10000000149011612
+            ]
+          },
+          "Robotic assistance arm 2": {
+            "min": [
+              -0.6550000017881393,
+              1.9800000008940697,
+              -3.0000000007450582
+            ],
+            "max": [
+              -0.4329999992996454,
+              2.074000001847744,
+              -2.899999999254942
+            ],
+            "size": [
+              0.22200000248849394,
+              0.09400000095367433,
+              0.10000000149011612
+            ]
+          }
+        },
+        "shellNames": [
+          "Ambulance_Box_Interior_Ambulance_Box_Interior_0002"
+        ],
+        "doorNames": [],
+        "unavailable": [
+          "Exact usable interior length/width/height: shell includes trim/thickness; no verified inner wall, floor, ceiling reference surfaces.",
+          "Equipment-to-wall physical clearances: shell AABB is not a wall plane; not reported as a misleading zero.",
+          "Stretcher-to-door opening/egress clearance: no verified opening plane or door swing sweep.",
+          "Exact mesh-to-mesh patient/arm clearance and swept-motion safety: AABB samples do not establish collision-free motion."
+        ],
+        "method": "Live world transforms; precise vertex bounds in world-axis aligned boxes. Values are model-envelope approximations, not certified physical dimensions."
+      },
+      "cards": 7,
+      "warningCards": 4
+    },
+    {
+      "snapshot": {
+        "emergency": null,
+        "profile": {
+          "key": "fall",
+          "name": "Fall injury",
+          "age": 66,
+          "cause": "Fictional household fall",
+          "category": "Fall injury",
+          "condition": "Limb injury observation",
+          "injuries": [
+            "left knee padded support",
+            "elbow abrasion dressing"
+          ],
+          "appearance": {
+            "color": "#b28a4b",
+            "hair": "#aaa39b"
+          },
+          "initial": {
+            "hr": 94,
+            "spo2": 97,
+            "systolic": 132,
+            "diastolic": 84,
+            "rr": 20,
+            "temperature": 36.6
+          },
+          "scan": "Musculoskeletal illustration identifies the supported left knee; no fracture diagnosis.",
+          "plan": "Injury assessment, padded support representation and monitoring.",
+          "equipment": [
+            "Patient monitor",
+            "Blood pressure",
+            "Pulse oximeter"
+          ],
+          "recovery": "Illustrative trend toward baseline; not a predicted outcome",
+          "schedule": {
+            "cycle": 4,
+            "completedCycles": 4,
+            "emergency": false,
+            "mode": "NORMAL",
+            "normalIndex": 3,
+            "emergencyIndex": 1,
+            "normalInterval": 3,
+            "emergencyProfile": null
+          },
+          "emergency": null,
+          "id": "SIM-0005",
+          "label": "Fictional patient 05",
+          "number": 4
+        },
+        "stage": "SCANNING",
+        "index": 7,
+        "progress": 0.5729124999999939,
+        "cycle": 4,
+        "elapsed": 246.58329999999995,
+        "scan": 0.5729124999999939,
+        "alert": false,
+        "active": false,
+        "dataVisible": true,
+        "interior": true,
+        "vitals": {
+          "hr": 95,
+          "spo2": 97,
+          "systolic": 131,
+          "diastolic": 83,
+          "rr": 21,
+          "temperature": 36.7
+        },
+        "models": [
+          "Ambulance",
+          "Patient",
+          "Paramedic",
+          "StationaryStretcher",
+          "monitor_surgical_a01",
+          "defibrillator_a01",
+          "lung_ventilation_artificial_a01",
+          "pump_infusion_a01",
+          "Oxygen",
+          "Suction",
+          "BloodPressure",
+          "PulseOximeter",
+          "Accessories",
+          "Mounts"
+        ],
+        "selection": null,
+        "bed": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "patientTransferPrototype": false,
+        "measurements": {
+          "body": {
+            "length": 6.537002922416722,
+            "width": 2.254032032576267,
+            "height": 2.5657863690566765
+          },
+          "openDoors": {
+            "length": 6.794828157450778,
+            "width": 3.1028837172925416,
+            "height": 2.5657863690566765
+          },
+          "wholeAsset": {
+            "length": 8.226468221285025,
+            "width": 3.8747790941037663,
+            "height": 2.5657863690566765
+          },
+          "included": [
+            "Ambulance_Body_Ambulance_Body_0002",
+            "Ambulance_Box_Interior_Ambulance_Box_Interior_0002",
+            "Ambulance_Details_Ambulance_Details_0002",
+            "Ambulance_Interior_Ambulance_Interior_0002",
+            "Ambulance_Interior_SteeringWheel_Ambulance_Interior_0002",
+            "Ambulance_Wheels_BL_Ambulance_Wheels_0002",
+            "Ambulance_Wheels_BR_Ambulance_Wheels_0002",
+            "Ambulance_Wheels_FL_Ambulance_Wheels_0002",
+            "Ambulance_Wheels_FR_Ambulance_Wheels_0002",
+            "Ambulance_Windows_Ambulance_Windows_0002"
+          ],
+          "excluded": [
+            "Stretcher_Stretcher_0002"
+          ],
+          "method": "World-space vertex bounds after cabin-frame normalization; X width, Y height, Z length. Vehicle body excludes separately named Door meshes and the source Stretcher. Open-door bounds include doors but exclude Stretcher. Surroundings and Phase 2 equipment excluded. GLB meter convention; no additional arbitrary scale."
+        },
+        "character": {
+          "name": "Margaret",
+          "scenario": "fall",
+          "scale": 1,
+          "bounds": {
+            "min": [
+              -0.5070959556102753,
+              1.55,
+              -3.3270824563132924
+            ],
+            "max": [
+              0.14709595561027536,
+              1.891171982542638,
+              -1.75
+            ]
+          },
+          "skins": 0,
+          "clips": [],
+          "staticRest": true
+        },
+        "patientLoading": false,
+        "appearance": "fall",
+        "injuries": [
+          {
+            "name": "Left knee padded support",
+            "attached": true,
+            "surface": "lie_margaret_bodyfemale_casualsuit01",
+            "point": [
+              -0.38499999999999995,
+              1.7370875106255084,
+              -2.853957719419305
+            ],
+            "surfaceSamples": 581,
+            "totalSamples": 625
+          },
+          {
+            "name": "Elbow abrasion dressing",
+            "attached": true,
+            "surface": "base",
+            "point": [
+              0.022095955610275386,
+              1.7158649787788525,
+              -2.2862080351465197
+            ],
+            "surfaceSamples": 537,
+            "totalSamples": 625
+          }
+        ],
+        "patientMatrix": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "scannerQA": {
+          "patientBounds": {
+            "min": [
+              -0.5070959556102753,
+              1.55,
+              -3.3270824563132924
+            ],
+            "max": [
+              0.14709595561027536,
+              1.891171982542638,
+              -1.75
+            ]
+          },
+          "start": -3.3270824563132924,
+          "end": -1.75,
+          "position": -2.4235522035607127,
+          "beamVisible": true,
+          "lightIntensity": 0.12,
+          "ledIntensity": 1,
+          "anatomyVisible": true,
+          "region": "Left knee support",
+          "status": "SCANNING"
+        },
+        "scannerPosition": [
+          0,
+          0,
+          -2.4235522035607127
+        ],
+        "armAngles": [
+          [
+            0,
+            3.141592653589793,
+            0
+          ],
+          [
+            0,
+            3.141592653589793,
+            0
+          ]
+        ],
+        "armBounds": [
+          {
+            "min": [
+              -0.6550000017881393,
+              1.9800000008940697,
+              -2.200000000745058
+            ],
+            "max": [
+              -0.4329999992996454,
+              2.074000001847744,
+              -2.099999999254942
+            ]
+          },
+          {
+            "min": [
+              -0.6550000017881393,
+              1.9800000008940697,
+              -3.0000000007450582
+            ],
+            "max": [
+              -0.4329999992996454,
+              2.074000001847744,
+              -2.899999999254942
+            ]
+          }
+        ],
+        "paramedicHead": [
+          -0.06212931498885155,
+          1.5103868378218976e-8,
+          -2.7918081180189347e-9,
+          0.9980681538581848
+        ],
+        "sensorActivity": 0.75,
+        "compactDisplays": [
+          {
+            "kind": "BP",
+            "values": {
+              "hr": 95,
+              "spo2": 97,
+              "systolic": 131,
+              "diastolic": 83,
+              "rr": 21,
+              "temperature": 36.7
+            }
+          },
+          {
+            "kind": "SpO2",
+            "values": {
+              "hr": 95,
+              "spo2": 97,
+              "systolic": 131,
+              "diastolic": 83,
+              "rr": 21,
+              "temperature": 36.7
+            }
+          }
+        ],
+        "memory": {
+          "geometries": 427,
+          "textures": 176
+        },
+        "drawCalls": 296,
+        "triangles": 653320,
+        "fps": 4.349717268377556,
+        "monitorValues": {
+          "hr": 95,
+          "spo2": 97,
+          "systolic": 131,
+          "diastolic": 83,
+          "rr": 21,
+          "temperature": 36.7,
+          "map": 99,
+          "glucose": 109,
+          "etco2": 36
+        },
+        "mainDisplay": {
+          "hr": 95,
+          "spo2": 97,
+          "systolic": 131,
+          "diastolic": 83,
+          "rr": 21,
+          "temperature": 36.7
+        },
+        "anatomy": {
+          "hr": 95,
+          "spo2": 97,
+          "systolic": 131,
+          "diastolic": 83,
+          "rr": 21,
+          "temperature": 36.7
+        }
+      },
+      "ui": {
+        "hr": 95,
+        "spo2": 97,
+        "systolic": 131,
+        "diastolic": 83,
+        "rr": 21,
+        "temperature": 36.7,
+        "map": 99,
+        "glucose": 109,
+        "etco2": 36
+      },
+      "measurements": {
+        "units": "metres (GLB convention; not calibrated against real vehicle)",
+        "patient": "Margaret",
+        "rows": [
+          {
+            "label": "Patient length",
+            "value": 1.5770824138255637,
+            "type": "World AABB extent z",
+            "reference": "max.z minus min.z",
+            "approximate": true
+          },
+          {
+            "label": "Patient width",
+            "value": 0.6541919112205505,
+            "type": "World AABB extent x",
+            "reference": "max.x minus min.x",
+            "approximate": true
+          },
+          {
+            "label": "Patient height",
+            "value": 0.34117175913094067,
+            "type": "World AABB extent y",
+            "reference": "max.y minus min.y",
+            "approximate": true
+          },
+          {
+            "label": "Stretcher length",
+            "value": 2.100000044929114,
+            "type": "World AABB extent z",
+            "reference": "max.z minus min.z",
+            "approximate": true
+          },
+          {
+            "label": "Stretcher width",
+            "value": 0.7700002541301474,
+            "type": "World AABB extent x",
+            "reference": "max.x minus min.x",
+            "approximate": true
+          },
+          {
+            "label": "Stretcher height",
+            "value": 1.1805497970832564,
+            "type": "World AABB extent y",
+            "reference": "max.y minus min.y",
+            "approximate": true
+          },
+          {
+            "label": "Interior shell envelope (NOT usable cabin) length",
+            "value": 3.751527026520199,
+            "type": "World AABB extent z",
+            "reference": "max.z minus min.z",
+            "approximate": true
+          },
+          {
+            "label": "Interior shell envelope (NOT usable cabin) width",
+            "value": 2.1166204278438396,
+            "type": "World AABB extent x",
+            "reference": "max.x minus min.x",
+            "approximate": true
+          },
+          {
+            "label": "Interior shell envelope (NOT usable cabin) height",
+            "value": 1.95234336815117,
+            "type": "World AABB extent y",
+            "reference": "max.y minus min.y",
+            "approximate": true
+          },
+          {
+            "label": "Patient to scanner vertical gap",
+            "value": 0.20882803582294085,
+            "type": "Signed vertical AABB gap",
+            "reference": "Solid scanner housing/tower minY (beam excluded) minus patient maxY; may be at different X/Z positions",
+            "approximate": true
+          },
+          {
+            "label": "Stretcher to scanner vertical gap",
+            "value": 0.2179767264425756,
+            "type": "Signed vertical AABB gap",
+            "reference": "Solid scanner housing/tower minY (beam excluded) minus complete cot maxY (includes rails)",
+            "approximate": true
+          },
+          {
+            "label": "Patient to monitor",
+            "value": 0.510894046935641,
+            "type": "3D AABB surface separation",
+            "reference": "Nearest points on world-axis bounding boxes; 0 means overlap/touch, not mesh collision",
+            "approximate": true
+          },
+          {
+            "label": "Patient to monitor centres",
+            "value": 0.9883924029609041,
+            "type": "3D centre-to-centre",
+            "reference": "World AABB centres, not anatomical/device reference points",
+            "approximate": true
+          },
+          {
+            "label": "Patient to oxygen",
+            "value": 0.2563810665507344,
+            "type": "3D AABB surface separation",
+            "reference": "Nearest points on world-axis bounding boxes; 0 means overlap/touch, not mesh collision",
+            "approximate": true
+          },
+          {
+            "label": "Patient to oxygen centres",
+            "value": 1.3642883656549123,
+            "type": "3D centre-to-centre",
+            "reference": "World AABB centres, not anatomical/device reference points",
+            "approximate": true
+          },
+          {
+            "label": "Patient to paramedic",
+            "value": 0.07566807702093556,
+            "type": "3D AABB surface separation",
+            "reference": "Nearest points on world-axis bounding boxes; 0 means overlap/touch, not mesh collision",
+            "approximate": true
+          },
+          {
+            "label": "Patient to paramedic centres",
+            "value": 0.6035384037975727,
+            "type": "3D centre-to-centre",
+            "reference": "World AABB centres, not anatomical/device reference points",
+            "approximate": true
+          },
+          {
+            "label": "Robotic assistance arm 1 to patient",
+            "value": 0.08882803537590589,
+            "type": "3D AABB surface separation",
+            "reference": "Nearest points on world-axis bounding boxes; 0 means overlap/touch, not mesh collision",
+            "approximate": true
+          },
+          {
+            "label": "Robotic assistance arm 2 to patient",
+            "value": 0.08882803537590589,
+            "type": "3D AABB surface separation",
+            "reference": "Nearest points on world-axis bounding boxes; 0 means overlap/touch, not mesh collision",
+            "approximate": true
+          }
+        ],
+        "boxes": {
+          "Patient": {
+            "min": [
+              -0.5070959556102753,
+              1.5500002063872231,
+              -3.3270824311346088
+            ],
+            "max": [
+              0.14709595561027525,
+              1.8911719655181638,
+              -1.750000017309045
+            ],
+            "size": [
+              0.6541919112205505,
+              0.34117175913094067,
+              1.5770824138255637
+            ]
+          },
+          "Stretcher": {
+            "min": [
+              -0.5649999080130306,
+              0.7014734778152728,
+              -3.6500001059110536
+            ],
+            "max": [
+              0.20500034611711682,
+              1.882023274898529,
+              -1.5500000609819398
+            ],
+            "size": [
+              0.7700002541301474,
+              1.1805497970832564,
+              2.100000044929114
+            ]
+          },
+          "Monitor": {
+            "min": [
+              0.6579900025459162,
+              1.5100003480911255,
+              -3.4732519939070046
+            ],
+            "max": [
+              0.8020103648304903,
+              2.290198379607425,
+              -2.2867482855444248
+            ],
+            "size": [
+              0.14402036228457404,
+              0.7801980315162993,
+              1.1865037083625798
+            ]
+          },
+          "Oxygen": {
+            "min": [
+              -0.878999650478363,
+              0.7015000581741333,
+              -1.558000087738037
+            ],
+            "max": [
+              -0.6769996881484985,
+              1.6105000972747803,
+              -1.3420001119375229
+            ],
+            "size": [
+              0.2019999623298645,
+              0.909000039100647,
+              0.21599997580051422
+            ]
+          },
+          "Paramedic": {
+            "min": [
+              0.2227640326312108,
+              0.7014737632687933,
+              -3.052093126072479
+            ],
+            "max": [
+              0.5588073335693873,
+              2.440685692153493,
+              -2.2788409142243364
+            ],
+            "size": [
+              0.33604330093817647,
+              1.7392119288846997,
+              0.7732522118481424
+            ]
+          },
+          "Scanner bridge": {
+            "min": [
+              -0.5649999904632568,
+              2.1000000013411046,
+              -2.52155220358679
+            ],
+            "max": [
+              0.20499999046325684,
+              2.3650000001490117,
+              -2.343552205348852
+            ],
+            "size": [
+              0.7699999809265137,
+              0.26499999880790703,
+              0.17799999823793788
+            ]
+          },
+          "Interior shell": {
+            "min": [
+              -1.0633099521064537,
+              0.5192489841306358,
+              -4.443350027663147
+            ],
+            "max": [
+              1.0533104757373861,
+              2.4715923522818057,
+              -0.6918230011429477
+            ],
+            "size": [
+              2.1166204278438396,
+              1.95234336815117,
+              3.751527026520199
+            ]
+          },
+          "Robotic assistance arm 1": {
+            "min": [
+              -0.6550000017881393,
+              1.9800000008940697,
+              -2.200000000745058
+            ],
+            "max": [
+              -0.4329999992996454,
+              2.074000001847744,
+              -2.099999999254942
+            ],
+            "size": [
+              0.22200000248849394,
+              0.09400000095367433,
+              0.10000000149011612
+            ]
+          },
+          "Robotic assistance arm 2": {
+            "min": [
+              -0.6550000017881393,
+              1.9800000008940697,
+              -3.0000000007450582
+            ],
+            "max": [
+              -0.4329999992996454,
+              2.074000001847744,
+              -2.899999999254942
+            ],
+            "size": [
+              0.22200000248849394,
+              0.09400000095367433,
+              0.10000000149011612
+            ]
+          }
+        },
+        "shellNames": [
+          "Ambulance_Box_Interior_Ambulance_Box_Interior_0002"
+        ],
+        "doorNames": [],
+        "unavailable": [
+          "Exact usable interior length/width/height: shell includes trim/thickness; no verified inner wall, floor, ceiling reference surfaces.",
+          "Equipment-to-wall physical clearances: shell AABB is not a wall plane; not reported as a misleading zero.",
+          "Stretcher-to-door opening/egress clearance: no verified opening plane or door swing sweep.",
+          "Exact mesh-to-mesh patient/arm clearance and swept-motion safety: AABB samples do not establish collision-free motion."
+        ],
+        "method": "Live world transforms; precise vertex bounds in world-axis aligned boxes. Values are model-envelope approximations, not certified physical dimensions."
+      },
+      "cards": 7,
+      "warningCards": 0
+    },
+    {
+      "snapshot": {
+        "emergency": null,
+        "profile": {
+          "key": "unconscious",
+          "name": "Unconscious patient",
+          "age": 47,
+          "cause": "Fictional loss of responsiveness",
+          "category": "Unconscious patient",
+          "condition": "Neurological and airway observation; cause undetermined",
+          "injuries": [],
+          "appearance": {
+            "color": "#7067a6",
+            "hair": "#45362d"
+          },
+          "initial": {
+            "hr": 64,
+            "spo2": 92,
+            "systolic": 100,
+            "diastolic": 64,
+            "rr": 12,
+            "temperature": 36.4
+          },
+          "scan": "Neurological observation illustration; no cause or diagnosis inferred.",
+          "plan": "Continuous monitoring, airway-status demonstration and paramedic observation.",
+          "equipment": [
+            "Patient monitor",
+            "Oxygen",
+            "Pulse oximeter"
+          ],
+          "recovery": "Illustrative trend toward baseline; not a predicted outcome",
+          "schedule": {
+            "cycle": 5,
+            "completedCycles": 5,
+            "emergency": false,
+            "mode": "NORMAL",
+            "normalIndex": 4,
+            "emergencyIndex": 1,
+            "normalInterval": 3,
+            "emergencyProfile": null
+          },
+          "emergency": null,
+          "id": "SIM-0006",
+          "label": "Fictional patient 06",
+          "number": 5
+        },
+        "stage": "SCANNING",
+        "index": 7,
+        "progress": 0.571712500000011,
+        "cycle": 5,
+        "elapsed": 302.5737000000001,
+        "scan": 0.571712500000011,
+        "alert": true,
+        "active": false,
+        "dataVisible": true,
+        "interior": true,
+        "vitals": {
+          "hr": 65,
+          "spo2": 92,
+          "systolic": 99,
+          "diastolic": 63,
+          "rr": 13,
+          "temperature": 36.5
+        },
+        "models": [
+          "Ambulance",
+          "Patient",
+          "Paramedic",
+          "StationaryStretcher",
+          "monitor_surgical_a01",
+          "defibrillator_a01",
+          "lung_ventilation_artificial_a01",
+          "pump_infusion_a01",
+          "Oxygen",
+          "Suction",
+          "BloodPressure",
+          "PulseOximeter",
+          "Accessories",
+          "Mounts"
+        ],
+        "selection": null,
+        "bed": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "patientTransferPrototype": false,
+        "measurements": {
+          "body": {
+            "length": 6.537002922416722,
+            "width": 2.254032032576267,
+            "height": 2.5657863690566765
+          },
+          "openDoors": {
+            "length": 6.794828157450778,
+            "width": 3.1028837172925416,
+            "height": 2.5657863690566765
+          },
+          "wholeAsset": {
+            "length": 8.226468221285025,
+            "width": 3.8747790941037663,
+            "height": 2.5657863690566765
+          },
+          "included": [
+            "Ambulance_Body_Ambulance_Body_0002",
+            "Ambulance_Box_Interior_Ambulance_Box_Interior_0002",
+            "Ambulance_Details_Ambulance_Details_0002",
+            "Ambulance_Interior_Ambulance_Interior_0002",
+            "Ambulance_Interior_SteeringWheel_Ambulance_Interior_0002",
+            "Ambulance_Wheels_BL_Ambulance_Wheels_0002",
+            "Ambulance_Wheels_BR_Ambulance_Wheels_0002",
+            "Ambulance_Wheels_FL_Ambulance_Wheels_0002",
+            "Ambulance_Wheels_FR_Ambulance_Wheels_0002",
+            "Ambulance_Windows_Ambulance_Windows_0002"
+          ],
+          "excluded": [
+            "Stretcher_Stretcher_0002"
+          ],
+          "method": "World-space vertex bounds after cabin-frame normalization; X width, Y height, Z length. Vehicle body excludes separately named Door meshes and the source Stretcher. Open-door bounds include doors but exclude Stretcher. Surroundings and Phase 2 equipment excluded. GLB meter convention; no additional arbitrary scale."
+        },
+        "character": {
+          "name": "Priya",
+          "scenario": "unconscious",
+          "scale": 1,
+          "bounds": {
+            "min": [
+              -0.4855813014507294,
+              1.55,
+              -3.24794435912121
+            ],
+            "max": [
+              0.12558130145072946,
+              1.8628690986247505,
+              -1.7500000000000002
+            ]
+          },
+          "skins": 0,
+          "clips": [],
+          "staticRest": true
+        },
+        "patientLoading": false,
+        "appearance": "unconscious",
+        "injuries": [],
+        "patientMatrix": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "scannerQA": {
+          "patientBounds": {
+            "min": [
+              -0.4855813014507294,
+              1.55,
+              -3.24794435912121
+            ],
+            "max": [
+              0.12558130145072946,
+              1.8628690986247505,
+              -1.7500000000000002
+            ]
+          },
+          "start": -3.24794435912121,
+          "end": -1.7500000000000002,
+          "position": -2.391550844707109,
+          "beamVisible": true,
+          "lightIntensity": 0.12,
+          "ledIntensity": 1,
+          "anatomyVisible": true,
+          "region": "Neurological observation",
+          "status": "SCANNING"
+        },
+        "scannerPosition": [
+          0,
+          0,
+          -2.391550844707109
+        ],
+        "armAngles": [
+          [
+            0,
+            3.141592653589793,
+            0
+          ],
+          [
+            0,
+            3.141592653589793,
+            0
+          ]
+        ],
+        "armBounds": [
+          {
+            "min": [
+              -0.6550000017881393,
+              1.9800000008940697,
+              -2.200000000745058
+            ],
+            "max": [
+              -0.4329999992996454,
+              2.074000001847744,
+              -2.099999999254942
+            ]
+          },
+          {
+            "min": [
+              -0.6550000017881393,
+              1.9800000008940697,
+              -3.0000000007450582
+            ],
+            "max": [
+              -0.4329999992996454,
+              2.074000001847744,
+              -2.899999999254942
+            ]
+          }
+        ],
+        "paramedicHead": [
+          -0.06212931498885155,
+          1.5103868378218976e-8,
+          -2.7918081180189347e-9,
+          0.9980681538581848
+        ],
+        "sensorActivity": 0.75,
+        "compactDisplays": [
+          {
+            "kind": "BP",
+            "values": {
+              "hr": 65,
+              "spo2": 92,
+              "systolic": 99,
+              "diastolic": 63,
+              "rr": 13,
+              "temperature": 36.5
+            }
+          },
+          {
+            "kind": "SpO2",
+            "values": {
+              "hr": 65,
+              "spo2": 92,
+              "systolic": 99,
+              "diastolic": 63,
+              "rr": 13,
+              "temperature": 36.5
+            }
+          }
+        ],
+        "memory": {
+          "geometries": 425,
+          "textures": 175
+        },
+        "drawCalls": 292,
+        "triangles": 654344,
+        "fps": 22.810671427154634,
+        "monitorValues": {
+          "hr": 65,
+          "spo2": 92,
+          "systolic": 99,
+          "diastolic": 63,
+          "rr": 13,
+          "temperature": 36.5,
+          "map": 75,
+          "glucose": 64,
+          "etco2": 31
+        },
+        "mainDisplay": {
+          "hr": 65,
+          "spo2": 92,
+          "systolic": 99,
+          "diastolic": 63,
+          "rr": 13,
+          "temperature": 36.5
+        },
+        "anatomy": {
+          "hr": 65,
+          "spo2": 92,
+          "systolic": 99,
+          "diastolic": 63,
+          "rr": 13,
+          "temperature": 36.5
+        }
+      },
+      "ui": {
+        "hr": 65,
+        "spo2": 92,
+        "systolic": 99,
+        "diastolic": 63,
+        "rr": 13,
+        "temperature": 36.5,
+        "map": 75,
+        "glucose": 64,
+        "etco2": 31
+      },
+      "measurements": {
+        "units": "metres (GLB convention; not calibrated against real vehicle)",
+        "patient": "Priya",
+        "rows": [
+          {
+            "label": "Patient length",
+            "value": 1.497944322467124,
+            "type": "World AABB extent z",
+            "reference": "max.z minus min.z",
+            "approximate": true
+          },
+          {
+            "label": "Patient width",
+            "value": 0.6111626029014587,
+            "type": "World AABB extent x",
+            "reference": "max.x minus min.x",
+            "approximate": true
+          },
+          {
+            "label": "Patient height",
+            "value": 0.31286897030659877,
+            "type": "World AABB extent y",
+            "reference": "max.y minus min.y",
+            "approximate": true
+          },
+          {
+            "label": "Stretcher length",
+            "value": 2.100000044929114,
+            "type": "World AABB extent z",
+            "reference": "max.z minus min.z",
+            "approximate": true
+          },
+          {
+            "label": "Stretcher width",
+            "value": 0.7700002541301474,
+            "type": "World AABB extent x",
+            "reference": "max.x minus min.x",
+            "approximate": true
+          },
+          {
+            "label": "Stretcher height",
+            "value": 1.1805497970832564,
+            "type": "World AABB extent y",
+            "reference": "max.y minus min.y",
+            "approximate": true
+          },
+          {
+            "label": "Interior shell envelope (NOT usable cabin) length",
+            "value": 3.751527026520199,
+            "type": "World AABB extent z",
+            "reference": "max.z minus min.z",
+            "approximate": true
+          },
+          {
+            "label": "Interior shell envelope (NOT usable cabin) width",
+            "value": 2.1166204278438396,
+            "type": "World AABB extent x",
+            "reference": "max.x minus min.x",
+            "approximate": true
+          },
+          {
+            "label": "Interior shell envelope (NOT usable cabin) height",
+            "value": 1.95234336815117,
+            "type": "World AABB extent y",
+            "reference": "max.y minus min.y",
+            "approximate": true
+          },
+          {
+            "label": "Patient to scanner vertical gap",
+            "value": 0.2371309819741254,
+            "type": "Signed vertical AABB gap",
+            "reference": "Solid scanner housing/tower minY (beam excluded) minus patient maxY; may be at different X/Z positions",
+            "approximate": true
+          },
+          {
+            "label": "Stretcher to scanner vertical gap",
+            "value": 0.2179767264425756,
+            "type": "Signed vertical AABB gap",
+            "reference": "Solid scanner housing/tower minY (beam excluded) minus complete cot maxY (includes rails)",
+            "approximate": true
+          },
+          {
+            "label": "Patient to monitor",
+            "value": 0.5324087010951869,
+            "type": "3D AABB surface separation",
+            "reference": "Nearest points on world-axis bounding boxes; 0 means overlap/touch, not mesh collision",
+            "approximate": true
+          },
+          {
+            "label": "Patient to monitor centres",
+            "value": 1.005379883774911,
+            "type": "3D centre-to-centre",
+            "reference": "World AABB centres, not anatomical/device reference points",
+            "approximate": true
+          },
+          {
+            "label": "Patient to oxygen",
+            "value": 0.2711180005772143,
+            "type": "3D AABB surface separation",
+            "reference": "Nearest points on world-axis bounding boxes; 0 means overlap/touch, not mesh collision",
+            "approximate": true
+          },
+          {
+            "label": "Patient to oxygen centres",
+            "value": 1.3269981571889122,
+            "type": "3D centre-to-centre",
+            "reference": "World AABB centres, not anatomical/device reference points",
+            "approximate": true
+          },
+          {
+            "label": "Patient to paramedic",
+            "value": 0.09718273118048146,
+            "type": "3D AABB surface separation",
+            "reference": "Nearest points on world-axis bounding boxes; 0 means overlap/touch, not mesh collision",
+            "approximate": true
+          },
+          {
+            "label": "Patient to paramedic centres",
+            "value": 0.6097850057553474,
+            "type": "3D centre-to-centre",
+            "reference": "World AABB centres, not anatomical/device reference points",
+            "approximate": true
+          },
+          {
+            "label": "Robotic assistance arm 1 to patient",
+            "value": 0.11713098152709045,
+            "type": "3D AABB surface separation",
+            "reference": "Nearest points on world-axis bounding boxes; 0 means overlap/touch, not mesh collision",
+            "approximate": true
+          },
+          {
+            "label": "Robotic assistance arm 2 to patient",
+            "value": 0.11713098152709045,
+            "type": "3D AABB surface separation",
+            "reference": "Nearest points on world-axis bounding boxes; 0 means overlap/touch, not mesh collision",
+            "approximate": true
+          }
+        ],
+        "boxes": {
+          "Patient": {
+            "min": [
+              -0.4855813014507294,
+              1.5500000490603805,
+              -3.2479443359109013
+            ],
+            "max": [
+              0.12558130145072935,
+              1.8628690193669792,
+              -1.7500000134437772
+            ],
+            "size": [
+              0.6111626029014587,
+              0.31286897030659877,
+              1.497944322467124
+            ]
+          },
+          "Stretcher": {
+            "min": [
+              -0.5649999080130306,
+              0.7014734778152728,
+              -3.6500001059110536
+            ],
+            "max": [
+              0.20500034611711682,
+              1.882023274898529,
+              -1.5500000609819398
+            ],
+            "size": [
+              0.7700002541301474,
+              1.1805497970832564,
+              2.100000044929114
+            ]
+          },
+          "Monitor": {
+            "min": [
+              0.6579900025459162,
+              1.5100003480911255,
+              -3.4732519939070046
+            ],
+            "max": [
+              0.8020103648304903,
+              2.290198379607425,
+              -2.2867482855444248
+            ],
+            "size": [
+              0.14402036228457404,
+              0.7801980315162993,
+              1.1865037083625798
+            ]
+          },
+          "Oxygen": {
+            "min": [
+              -0.878999650478363,
+              0.7015000581741333,
+              -1.558000087738037
+            ],
+            "max": [
+              -0.6769996881484985,
+              1.6105000972747803,
+              -1.3420001119375229
+            ],
+            "size": [
+              0.2019999623298645,
+              0.909000039100647,
+              0.21599997580051422
+            ]
+          },
+          "Paramedic": {
+            "min": [
+              0.2227640326312108,
+              0.7014737632687933,
+              -3.052093126072479
+            ],
+            "max": [
+              0.5588073335693873,
+              2.440685692153493,
+              -2.2788409142243364
+            ],
+            "size": [
+              0.33604330093817647,
+              1.7392119288846997,
+              0.7732522118481424
+            ]
+          },
+          "Scanner bridge": {
+            "min": [
+              -0.5649999904632568,
+              2.1000000013411046,
+              -2.4895508447331864
+            ],
+            "max": [
+              0.20499999046325684,
+              2.3650000001490117,
+              -2.3115508464952486
+            ],
+            "size": [
+              0.7699999809265137,
+              0.26499999880790703,
+              0.17799999823793788
+            ]
+          },
+          "Interior shell": {
+            "min": [
+              -1.0633099521064537,
+              0.5192489841306358,
+              -4.443350027663147
+            ],
+            "max": [
+              1.0533104757373861,
+              2.4715923522818057,
+              -0.6918230011429477
+            ],
+            "size": [
+              2.1166204278438396,
+              1.95234336815117,
+              3.751527026520199
+            ]
+          },
+          "Robotic assistance arm 1": {
+            "min": [
+              -0.6550000017881393,
+              1.9800000008940697,
+              -2.200000000745058
+            ],
+            "max": [
+              -0.4329999992996454,
+              2.074000001847744,
+              -2.099999999254942
+            ],
+            "size": [
+              0.22200000248849394,
+              0.09400000095367433,
+              0.10000000149011612
+            ]
+          },
+          "Robotic assistance arm 2": {
+            "min": [
+              -0.6550000017881393,
+              1.9800000008940697,
+              -3.0000000007450582
+            ],
+            "max": [
+              -0.4329999992996454,
+              2.074000001847744,
+              -2.899999999254942
+            ],
+            "size": [
+              0.22200000248849394,
+              0.09400000095367433,
+              0.10000000149011612
+            ]
+          }
+        },
+        "shellNames": [
+          "Ambulance_Box_Interior_Ambulance_Box_Interior_0002"
+        ],
+        "doorNames": [],
+        "unavailable": [
+          "Exact usable interior length/width/height: shell includes trim/thickness; no verified inner wall, floor, ceiling reference surfaces.",
+          "Equipment-to-wall physical clearances: shell AABB is not a wall plane; not reported as a misleading zero.",
+          "Stretcher-to-door opening/egress clearance: no verified opening plane or door swing sweep.",
+          "Exact mesh-to-mesh patient/arm clearance and swept-motion safety: AABB samples do not establish collision-free motion."
+        ],
+        "method": "Live world transforms; precise vertex bounds in world-axis aligned boxes. Values are model-envelope approximations, not certified physical dimensions."
+      },
+      "cards": 7,
+      "warningCards": 2
+    },
+    {
+      "snapshot": {
+        "emergency": null,
+        "profile": {
+          "key": "allergy",
+          "name": "Allergic reaction",
+          "age": 29,
+          "cause": "Fictional reported allergen exposure",
+          "category": "Allergic reaction",
+          "condition": "Allergy observation; no external rash represented",
+          "injuries": [],
+          "appearance": {
+            "color": "#ac7251",
+            "hair": "#5c3a24"
+          },
+          "initial": {
+            "hr": 112,
+            "spo2": 94,
+            "systolic": 104,
+            "diastolic": 68,
+            "rr": 25,
+            "temperature": 37
+          },
+          "scan": "Allergy observation summary; skin graphic is illustrative, not diagnostic.",
+          "plan": "Allergy assessment and continuous observation; no medication administration.",
+          "equipment": [
+            "Patient monitor",
+            "Blood pressure",
+            "Pulse oximeter"
+          ],
+          "recovery": "Illustrative trend toward baseline; not a predicted outcome",
+          "schedule": {
+            "cycle": 7,
+            "completedCycles": 7,
+            "emergency": false,
+            "mode": "NORMAL",
+            "normalIndex": 5,
+            "emergencyIndex": 2,
+            "normalInterval": 2,
+            "emergencyProfile": null
+          },
+          "emergency": null,
+          "id": "SIM-0008",
+          "label": "Fictional patient 08",
+          "number": 6
+        },
+        "stage": "SCANNING",
+        "index": 7,
+        "progress": 0.5791500000000127,
+        "cycle": 7,
+        "elapsed": 414.6332000000001,
+        "scan": 0.5791500000000127,
+        "alert": true,
+        "active": false,
+        "dataVisible": true,
+        "interior": true,
+        "vitals": {
+          "hr": 113,
+          "spo2": 94,
+          "systolic": 103,
+          "diastolic": 67,
+          "rr": 26,
+          "temperature": 37.1
+        },
+        "models": [
+          "Ambulance",
+          "Patient",
+          "Paramedic",
+          "StationaryStretcher",
+          "monitor_surgical_a01",
+          "defibrillator_a01",
+          "lung_ventilation_artificial_a01",
+          "pump_infusion_a01",
+          "Oxygen",
+          "Suction",
+          "BloodPressure",
+          "PulseOximeter",
+          "Accessories",
+          "Mounts"
+        ],
+        "selection": null,
+        "bed": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "patientTransferPrototype": false,
+        "measurements": {
+          "body": {
+            "length": 6.537002922416722,
+            "width": 2.254032032576267,
+            "height": 2.5657863690566765
+          },
+          "openDoors": {
+            "length": 6.794828157450778,
+            "width": 3.1028837172925416,
+            "height": 2.5657863690566765
+          },
+          "wholeAsset": {
+            "length": 8.226468221285025,
+            "width": 3.8747790941037663,
+            "height": 2.5657863690566765
+          },
+          "included": [
+            "Ambulance_Body_Ambulance_Body_0002",
+            "Ambulance_Box_Interior_Ambulance_Box_Interior_0002",
+            "Ambulance_Details_Ambulance_Details_0002",
+            "Ambulance_Interior_Ambulance_Interior_0002",
+            "Ambulance_Interior_SteeringWheel_Ambulance_Interior_0002",
+            "Ambulance_Wheels_BL_Ambulance_Wheels_0002",
+            "Ambulance_Wheels_BR_Ambulance_Wheels_0002",
+            "Ambulance_Wheels_FL_Ambulance_Wheels_0002",
+            "Ambulance_Wheels_FR_Ambulance_Wheels_0002",
+            "Ambulance_Windows_Ambulance_Windows_0002"
+          ],
+          "excluded": [
+            "Stretcher_Stretcher_0002"
+          ],
+          "method": "World-space vertex bounds after cabin-frame normalization; X width, Y height, Z length. Vehicle body excludes separately named Door meshes and the source Stretcher. Open-door bounds include doors but exclude Stretcher. Surroundings and Phase 2 equipment excluded. GLB meter convention; no additional arbitrary scale."
+        },
+        "character": {
+          "name": "Imani",
+          "scenario": "allergy",
+          "scale": 1,
+          "bounds": {
+            "min": [
+              -0.4987334686517716,
+              1.55,
+              -3.2233075443977746
+            ],
+            "max": [
+              0.13873346865177164,
+              1.8762381051548747,
+              -1.75
+            ]
+          },
+          "skins": 0,
+          "clips": [],
+          "staticRest": true
+        },
+        "patientLoading": false,
+        "appearance": "allergy",
+        "injuries": [],
+        "patientMatrix": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "scannerQA": {
+          "patientBounds": {
+            "min": [
+              -0.4987334686517716,
+              1.55,
+              -3.2233075443977746
+            ],
+            "max": [
+              0.13873346865177164,
+              1.8762381051548747,
+              -1.75
+            ]
+          },
+          "start": -3.2233075443977746,
+          "end": -1.75,
+          "position": -2.3700414800597844,
+          "beamVisible": true,
+          "lightIntensity": 0.12,
+          "ledIntensity": 1,
+          "anatomyVisible": true,
+          "region": "Systemic observation",
+          "status": "SCANNING"
+        },
+        "scannerPosition": [
+          0,
+          0,
+          -2.3700414800597844
+        ],
+        "armAngles": [
+          [
+            0,
+            3.141592653589793,
+            0
+          ],
+          [
+            0,
+            3.141592653589793,
+            0
+          ]
+        ],
+        "armBounds": [
+          {
+            "min": [
+              -0.6550000017881393,
+              1.9800000008940697,
+              -2.200000000745058
+            ],
+            "max": [
+              -0.4329999992996454,
+              2.074000001847744,
+              -2.099999999254942
+            ]
+          },
+          {
+            "min": [
+              -0.6550000017881393,
+              1.9800000008940697,
+              -3.0000000007450582
+            ],
+            "max": [
+              -0.4329999992996454,
+              2.074000001847744,
+              -2.899999999254942
+            ]
+          }
+        ],
+        "paramedicHead": [
+          -0.06212931498885155,
+          1.5103868378218976e-8,
+          -2.7918081180189347e-9,
+          0.9980681538581848
+        ],
+        "sensorActivity": 0.75,
+        "compactDisplays": [
+          {
+            "kind": "BP",
+            "values": {
+              "hr": 113,
+              "spo2": 94,
+              "systolic": 103,
+              "diastolic": 67,
+              "rr": 26,
+              "temperature": 37.1
+            }
+          },
+          {
+            "kind": "SpO2",
+            "values": {
+              "hr": 113,
+              "spo2": 94,
+              "systolic": 103,
+              "diastolic": 67,
+              "rr": 26,
+              "temperature": 37.1
+            }
+          }
+        ],
+        "memory": {
+          "geometries": 426,
+          "textures": 175
+        },
+        "drawCalls": 293,
+        "triangles": 653210,
+        "fps": 22.810671427154634,
+        "monitorValues": {
+          "hr": 113,
+          "spo2": 94,
+          "systolic": 103,
+          "diastolic": 67,
+          "rr": 26,
+          "temperature": 37.1,
+          "map": 79,
+          "glucose": 118,
+          "etco2": 35
+        },
+        "mainDisplay": {
+          "hr": 113,
+          "spo2": 94,
+          "systolic": 103,
+          "diastolic": 67,
+          "rr": 26,
+          "temperature": 37.1
+        },
+        "anatomy": {
+          "hr": 113,
+          "spo2": 94,
+          "systolic": 103,
+          "diastolic": 67,
+          "rr": 26,
+          "temperature": 37.1
+        }
+      },
+      "ui": {
+        "hr": 113,
+        "spo2": 94,
+        "systolic": 103,
+        "diastolic": 67,
+        "rr": 26,
+        "temperature": 37.1,
+        "map": 79,
+        "glucose": 118,
+        "etco2": 35
+      },
+      "measurements": {
+        "units": "metres (GLB convention; not calibrated against real vehicle)",
+        "patient": "Imani",
+        "rows": [
+          {
+            "label": "Patient length",
+            "value": 1.4733075026189708,
+            "type": "World AABB extent z",
+            "reference": "max.z minus min.z",
+            "approximate": true
+          },
+          {
+            "label": "Patient width",
+            "value": 0.6374669373035431,
+            "type": "World AABB extent x",
+            "reference": "max.x minus min.x",
+            "approximate": true
+          },
+          {
+            "label": "Patient height",
+            "value": 0.32623800276020076,
+            "type": "World AABB extent y",
+            "reference": "max.y minus min.y",
+            "approximate": true
+          },
+          {
+            "label": "Stretcher length",
+            "value": 2.100000044929114,
+            "type": "World AABB extent z",
+            "reference": "max.z minus min.z",
+            "approximate": true
+          },
+          {
+            "label": "Stretcher width",
+            "value": 0.7700002541301474,
+            "type": "World AABB extent x",
+            "reference": "max.x minus min.x",
+            "approximate": true
+          },
+          {
+            "label": "Stretcher height",
+            "value": 1.1805497970832564,
+            "type": "World AABB extent y",
+            "reference": "max.y minus min.y",
+            "approximate": true
+          },
+          {
+            "label": "Interior shell envelope (NOT usable cabin) length",
+            "value": 3.751527026520199,
+            "type": "World AABB extent z",
+            "reference": "max.z minus min.z",
+            "approximate": true
+          },
+          {
+            "label": "Interior shell envelope (NOT usable cabin) width",
+            "value": 2.1166204278438396,
+            "type": "World AABB extent x",
+            "reference": "max.x minus min.x",
+            "approximate": true
+          },
+          {
+            "label": "Interior shell envelope (NOT usable cabin) height",
+            "value": 1.95234336815117,
+            "type": "World AABB extent y",
+            "reference": "max.y minus min.y",
+            "approximate": true
+          },
+          {
+            "label": "Patient to scanner vertical gap",
+            "value": 0.22376195260824683,
+            "type": "Signed vertical AABB gap",
+            "reference": "Solid scanner housing/tower minY (beam excluded) minus patient maxY; may be at different X/Z positions",
+            "approximate": true
+          },
+          {
+            "label": "Stretcher to scanner vertical gap",
+            "value": 0.2179767264425756,
+            "type": "Signed vertical AABB gap",
+            "reference": "Solid scanner housing/tower minY (beam excluded) minus complete cot maxY (includes rails)",
+            "approximate": true
+          },
+          {
+            "label": "Patient to monitor",
+            "value": 0.5192565338941446,
+            "type": "3D AABB surface separation",
+            "reference": "Nearest points on world-axis bounding boxes; 0 means overlap/touch, not mesh collision",
+            "approximate": true
+          },
+          {
+            "label": "Patient to monitor centres",
+            "value": 1.00885248731922,
+            "type": "3D centre-to-centre",
+            "reference": "World AABB centres, not anatomical/device reference points",
+            "approximate": true
+          },
+          {
+            "label": "Patient to oxygen",
+            "value": 0.26199774379845353,
+            "type": "3D AABB surface separation",
+            "reference": "Nearest points on world-axis bounding boxes; 0 means overlap/touch, not mesh collision",
+            "approximate": true
+          },
+          {
+            "label": "Patient to oxygen centres",
+            "value": 1.3200893828308786,
+            "type": "3D centre-to-centre",
+            "reference": "World AABB centres, not anatomical/device reference points",
+            "approximate": true
+          },
+          {
+            "label": "Patient to paramedic",
+            "value": 0.08403056397943923,
+            "type": "3D AABB surface separation",
+            "reference": "Nearest points on world-axis bounding boxes; 0 means overlap/touch, not mesh collision",
+            "approximate": true
+          },
+          {
+            "label": "Patient to paramedic centres",
+            "value": 0.6147728389234534,
+            "type": "3D centre-to-centre",
+            "reference": "World AABB centres, not anatomical/device reference points",
+            "approximate": true
+          },
+          {
+            "label": "Robotic assistance arm 1 to patient",
+            "value": 0.10376195216121187,
+            "type": "3D AABB surface separation",
+            "reference": "Nearest points on world-axis bounding boxes; 0 means overlap/touch, not mesh collision",
+            "approximate": true
+          },
+          {
+            "label": "Robotic assistance arm 2 to patient",
+            "value": 0.10376195216121187,
+            "type": "3D AABB surface separation",
+            "reference": "Nearest points on world-axis bounding boxes; 0 means overlap/touch, not mesh collision",
+            "approximate": true
+          }
+        ],
+        "boxes": {
+          "Patient": {
+            "min": [
+              -0.4987334686517715,
+              1.550000045972657,
+              -3.2233075193721636
+            ],
+            "max": [
+              0.13873346865177158,
+              1.8762380487328578,
+              -1.7500000167531928
+            ],
+            "size": [
+              0.6374669373035431,
+              0.32623800276020076,
+              1.4733075026189708
+            ]
+          },
+          "Stretcher": {
+            "min": [
+              -0.5649999080130306,
+              0.7014734778152728,
+              -3.6500001059110536
+            ],
+            "max": [
+              0.20500034611711682,
+              1.882023274898529,
+              -1.5500000609819398
+            ],
+            "size": [
+              0.7700002541301474,
+              1.1805497970832564,
+              2.100000044929114
+            ]
+          },
+          "Monitor": {
+            "min": [
+              0.6579900025459162,
+              1.5100003480911255,
+              -3.4732519939070046
+            ],
+            "max": [
+              0.8020103648304903,
+              2.290198379607425,
+              -2.2867482855444248
+            ],
+            "size": [
+              0.14402036228457404,
+              0.7801980315162993,
+              1.1865037083625798
+            ]
+          },
+          "Oxygen": {
+            "min": [
+              -0.878999650478363,
+              0.7015000581741333,
+              -1.558000087738037
+            ],
+            "max": [
+              -0.6769996881484985,
+              1.6105000972747803,
+              -1.3420001119375229
+            ],
+            "size": [
+              0.2019999623298645,
+              0.909000039100647,
+              0.21599997580051422
+            ]
+          },
+          "Paramedic": {
+            "min": [
+              0.2227640326312108,
+              0.7014737632687933,
+              -3.052093126072479
+            ],
+            "max": [
+              0.5588073335693873,
+              2.440685692153493,
+              -2.2788409142243364
+            ],
+            "size": [
+              0.33604330093817647,
+              1.7392119288846997,
+              0.7732522118481424
+            ]
+          },
+          "Scanner bridge": {
+            "min": [
+              -0.5649999904632568,
+              2.1000000013411046,
+              -2.4680414800858617
+            ],
+            "max": [
+              0.20499999046325684,
+              2.3650000001490117,
+              -2.2900414818479238
+            ],
+            "size": [
+              0.7699999809265137,
+              0.26499999880790703,
+              0.17799999823793788
+            ]
+          },
+          "Interior shell": {
+            "min": [
+              -1.0633099521064537,
+              0.5192489841306358,
+              -4.443350027663147
+            ],
+            "max": [
+              1.0533104757373861,
+              2.4715923522818057,
+              -0.6918230011429477
+            ],
+            "size": [
+              2.1166204278438396,
+              1.95234336815117,
+              3.751527026520199
+            ]
+          },
+          "Robotic assistance arm 1": {
+            "min": [
+              -0.6550000017881393,
+              1.9800000008940697,
+              -2.200000000745058
+            ],
+            "max": [
+              -0.4329999992996454,
+              2.074000001847744,
+              -2.099999999254942
+            ],
+            "size": [
+              0.22200000248849394,
+              0.09400000095367433,
+              0.10000000149011612
+            ]
+          },
+          "Robotic assistance arm 2": {
+            "min": [
+              -0.6550000017881393,
+              1.9800000008940697,
+              -3.0000000007450582
+            ],
+            "max": [
+              -0.4329999992996454,
+              2.074000001847744,
+              -2.899999999254942
+            ],
+            "size": [
+              0.22200000248849394,
+              0.09400000095367433,
+              0.10000000149011612
+            ]
+          }
+        },
+        "shellNames": [
+          "Ambulance_Box_Interior_Ambulance_Box_Interior_0002"
+        ],
+        "doorNames": [],
+        "unavailable": [
+          "Exact usable interior length/width/height: shell includes trim/thickness; no verified inner wall, floor, ceiling reference surfaces.",
+          "Equipment-to-wall physical clearances: shell AABB is not a wall plane; not reported as a misleading zero.",
+          "Stretcher-to-door opening/egress clearance: no verified opening plane or door swing sweep.",
+          "Exact mesh-to-mesh patient/arm clearance and swept-motion safety: AABB samples do not establish collision-free motion."
+        ],
+        "method": "Live world transforms; precise vertex bounds in world-axis aligned boxes. Values are model-envelope approximations, not certified physical dimensions."
+      },
+      "cards": 7,
+      "warningCards": 2
+    },
+    {
+      "snapshot": {
+        "emergency": null,
+        "profile": {
+          "key": "fever",
+          "name": "High fever / suspected infection",
+          "age": 39,
+          "cause": "Fictional fever and malaise",
+          "category": "High fever / suspected infection",
+          "condition": "Temperature observation; infection not confirmed",
+          "injuries": [],
+          "appearance": {
+            "color": "#65915b",
+            "hair": "#362921"
+          },
+          "initial": {
+            "hr": 116,
+            "spo2": 96,
+            "systolic": 114,
+            "diastolic": 74,
+            "rr": 24,
+            "temperature": 39.2
+          },
+          "scan": "Temperature trend illustration; does not establish infection.",
+          "plan": "Temperature and vital-sign monitoring with paramedic observation.",
+          "equipment": [
+            "Patient monitor",
+            "Blood pressure",
+            "Pulse oximeter"
+          ],
+          "recovery": "Illustrative trend toward baseline; not a predicted outcome",
+          "schedule": {
+            "cycle": 8,
+            "completedCycles": 8,
+            "emergency": false,
+            "mode": "NORMAL",
+            "normalIndex": 6,
+            "emergencyIndex": 2,
+            "normalInterval": 2,
+            "emergencyProfile": null
+          },
+          "emergency": null,
+          "id": "SIM-0009",
+          "label": "Fictional patient 09",
+          "number": 7
+        },
+        "stage": "SCANNING",
+        "index": 7,
+        "progress": 0.5833000000000226,
+        "cycle": 8,
+        "elapsed": 470.6664000000002,
+        "scan": 0.5833000000000226,
+        "alert": true,
+        "active": false,
+        "dataVisible": true,
+        "interior": true,
+        "vitals": {
+          "hr": 117,
+          "spo2": 96,
+          "systolic": 113,
+          "diastolic": 73,
+          "rr": 25,
+          "temperature": 39.3
+        },
+        "models": [
+          "Ambulance",
+          "Patient",
+          "Paramedic",
+          "StationaryStretcher",
+          "monitor_surgical_a01",
+          "defibrillator_a01",
+          "lung_ventilation_artificial_a01",
+          "pump_infusion_a01",
+          "Oxygen",
+          "Suction",
+          "BloodPressure",
+          "PulseOximeter",
+          "Accessories",
+          "Mounts"
+        ],
+        "selection": null,
+        "bed": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "patientTransferPrototype": false,
+        "measurements": {
+          "body": {
+            "length": 6.537002922416722,
+            "width": 2.254032032576267,
+            "height": 2.5657863690566765
+          },
+          "openDoors": {
+            "length": 6.794828157450778,
+            "width": 3.1028837172925416,
+            "height": 2.5657863690566765
+          },
+          "wholeAsset": {
+            "length": 8.226468221285025,
+            "width": 3.8747790941037663,
+            "height": 2.5657863690566765
+          },
+          "included": [
+            "Ambulance_Body_Ambulance_Body_0002",
+            "Ambulance_Box_Interior_Ambulance_Box_Interior_0002",
+            "Ambulance_Details_Ambulance_Details_0002",
+            "Ambulance_Interior_Ambulance_Interior_0002",
+            "Ambulance_Interior_SteeringWheel_Ambulance_Interior_0002",
+            "Ambulance_Wheels_BL_Ambulance_Wheels_0002",
+            "Ambulance_Wheels_BR_Ambulance_Wheels_0002",
+            "Ambulance_Wheels_FL_Ambulance_Wheels_0002",
+            "Ambulance_Wheels_FR_Ambulance_Wheels_0002",
+            "Ambulance_Windows_Ambulance_Windows_0002"
+          ],
+          "excluded": [
+            "Stretcher_Stretcher_0002"
+          ],
+          "method": "World-space vertex bounds after cabin-frame normalization; X width, Y height, Z length. Vehicle body excludes separately named Door meshes and the source Stretcher. Open-door bounds include doors but exclude Stretcher. Surroundings and Phase 2 equipment excluded. GLB meter convention; no additional arbitrary scale."
+        },
+        "character": {
+          "name": "Kenji",
+          "scenario": "fever",
+          "scale": 1,
+          "bounds": {
+            "min": [
+              -0.5086510407924653,
+              1.55,
+              -3.2631956539013363
+            ],
+            "max": [
+              0.1486510407924653,
+              1.9062007421067384,
+              -1.7500000000000002
+            ]
+          },
+          "skins": 0,
+          "clips": [],
+          "staticRest": true
+        },
+        "patientLoading": false,
+        "appearance": "fever",
+        "injuries": [],
+        "patientMatrix": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "scannerQA": {
+          "patientBounds": {
+            "min": [
+              -0.5086510407924653,
+              1.55,
+              -3.2631956539013363
+            ],
+            "max": [
+              0.1486510407924653,
+              1.9062007421067384,
+              -1.7500000000000002
+            ]
+          },
+          "start": -3.2631956539013363,
+          "end": -1.7500000000000002,
+          "position": -2.3805486289806526,
+          "beamVisible": true,
+          "lightIntensity": 0.12,
+          "ledIntensity": 1,
+          "anatomyVisible": true,
+          "region": "Temperature / systemic",
+          "status": "SCANNING"
+        },
+        "scannerPosition": [
+          0,
+          0,
+          -2.3805486289806526
+        ],
+        "armAngles": [
+          [
+            0,
+            3.141592653589793,
+            0
+          ],
+          [
+            0,
+            3.141592653589793,
+            0
+          ]
+        ],
+        "armBounds": [
+          {
+            "min": [
+              -0.6550000017881393,
+              1.9800000008940697,
+              -2.200000000745058
+            ],
+            "max": [
+              -0.4329999992996454,
+              2.074000001847744,
+              -2.099999999254942
+            ]
+          },
+          {
+            "min": [
+              -0.6550000017881393,
+              1.9800000008940697,
+              -3.0000000007450582
+            ],
+            "max": [
+              -0.4329999992996454,
+              2.074000001847744,
+              -2.899999999254942
+            ]
+          }
+        ],
+        "paramedicHead": [
+          -0.06212931498885155,
+          1.5103868378218976e-8,
+          -2.7918081180189347e-9,
+          0.9980681538581848
+        ],
+        "sensorActivity": 0.75,
+        "compactDisplays": [
+          {
+            "kind": "BP",
+            "values": {
+              "hr": 117,
+              "spo2": 96,
+              "systolic": 113,
+              "diastolic": 73,
+              "rr": 25,
+              "temperature": 39.3
+            }
+          },
+          {
+            "kind": "SpO2",
+            "values": {
+              "hr": 117,
+              "spo2": 96,
+              "systolic": 113,
+              "diastolic": 73,
+              "rr": 25,
+              "temperature": 39.3
+            }
+          }
+        ],
+        "memory": {
+          "geometries": 425,
+          "textures": 175
+        },
+        "drawCalls": 292,
+        "triangles": 648310,
+        "fps": 22.8287841191067,
+        "monitorValues": {
+          "hr": 117,
+          "spo2": 96,
+          "systolic": 113,
+          "diastolic": 73,
+          "rr": 25,
+          "temperature": 39.3,
+          "map": 86,
+          "glucose": 132,
+          "etco2": 32
+        },
+        "mainDisplay": {
+          "hr": 117,
+          "spo2": 96,
+          "systolic": 113,
+          "diastolic": 73,
+          "rr": 25,
+          "temperature": 39.3
+        },
+        "anatomy": {
+          "hr": 117,
+          "spo2": 96,
+          "systolic": 113,
+          "diastolic": 73,
+          "rr": 25,
+          "temperature": 39.3
+        }
+      },
+      "ui": {
+        "hr": 117,
+        "spo2": 96,
+        "systolic": 113,
+        "diastolic": 73,
+        "rr": 25,
+        "temperature": 39.3,
+        "map": 86,
+        "glucose": 132,
+        "etco2": 32
+      },
+      "measurements": {
+        "units": "metres (GLB convention; not calibrated against real vehicle)",
+        "patient": "Kenji",
+        "rows": [
+          {
+            "label": "Patient length",
+            "value": 1.5131956093821015,
+            "type": "World AABB extent z",
+            "reference": "max.z minus min.z",
+            "approximate": true
+          },
+          {
+            "label": "Patient width",
+            "value": 0.6573020815849304,
+            "type": "World AABB extent x",
+            "reference": "max.x minus min.x",
+            "approximate": true
+          },
+          {
+            "label": "Patient height",
+            "value": 0.3562005626891327,
+            "type": "World AABB extent y",
+            "reference": "max.y minus min.y",
+            "approximate": true
+          },
+          {
+            "label": "Stretcher length",
+            "value": 2.100000044929114,
+            "type": "World AABB extent z",
+            "reference": "max.z minus min.z",
+            "approximate": true
+          },
+          {
+            "label": "Stretcher width",
+            "value": 0.7700002541301474,
+            "type": "World AABB extent x",
+            "reference": "max.x minus min.x",
+            "approximate": true
+          },
+          {
+            "label": "Stretcher height",
+            "value": 1.1805497970832564,
+            "type": "World AABB extent y",
+            "reference": "max.y minus min.y",
+            "approximate": true
+          },
+          {
+            "label": "Interior shell envelope (NOT usable cabin) length",
+            "value": 3.751527026520199,
+            "type": "World AABB extent z",
+            "reference": "max.z minus min.z",
+            "approximate": true
+          },
+          {
+            "label": "Interior shell envelope (NOT usable cabin) width",
+            "value": 2.1166204278438396,
+            "type": "World AABB extent x",
+            "reference": "max.x minus min.x",
+            "approximate": true
+          },
+          {
+            "label": "Interior shell envelope (NOT usable cabin) height",
+            "value": 1.95234336815117,
+            "type": "World AABB extent y",
+            "reference": "max.y minus min.y",
+            "approximate": true
+          },
+          {
+            "label": "Patient to scanner vertical gap",
+            "value": 0.1937992732617404,
+            "type": "Signed vertical AABB gap",
+            "reference": "Solid scanner housing/tower minY (beam excluded) minus patient maxY; may be at different X/Z positions",
+            "approximate": true
+          },
+          {
+            "label": "Stretcher to scanner vertical gap",
+            "value": 0.2179767264425756,
+            "type": "Signed vertical AABB gap",
+            "reference": "Solid scanner housing/tower minY (beam excluded) minus complete cot maxY (includes rails)",
+            "approximate": true
+          },
+          {
+            "label": "Patient to monitor",
+            "value": 0.509338961753451,
+            "type": "3D AABB surface separation",
+            "reference": "Nearest points on world-axis bounding boxes; 0 means overlap/touch, not mesh collision",
+            "approximate": true
+          },
+          {
+            "label": "Patient to monitor centres",
+            "value": 0.9985555836697606,
+            "type": "3D centre-to-centre",
+            "reference": "World AABB centres, not anatomical/device reference points",
+            "approximate": true
+          },
+          {
+            "label": "Patient to oxygen",
+            "value": 0.2553531662437998,
+            "type": "3D AABB surface separation",
+            "reference": "Nearest points on world-axis bounding boxes; 0 means overlap/touch, not mesh collision",
+            "approximate": true
+          },
+          {
+            "label": "Patient to oxygen centres",
+            "value": 1.3421256201959817,
+            "type": "3D centre-to-centre",
+            "reference": "World AABB centres, not anatomical/device reference points",
+            "approximate": true
+          },
+          {
+            "label": "Patient to paramedic",
+            "value": 0.07411299183874556,
+            "type": "3D AABB surface separation",
+            "reference": "Nearest points on world-axis bounding boxes; 0 means overlap/touch, not mesh collision",
+            "approximate": true
+          },
+          {
+            "label": "Patient to paramedic centres",
+            "value": 0.6129365585264201,
+            "type": "3D centre-to-centre",
+            "reference": "World AABB centres, not anatomical/device reference points",
+            "approximate": true
+          },
+          {
+            "label": "Robotic assistance arm 1 to patient",
+            "value": 0.07379927281470544,
+            "type": "3D AABB surface separation",
+            "reference": "Nearest points on world-axis bounding boxes; 0 means overlap/touch, not mesh collision",
+            "approximate": true
+          },
+          {
+            "label": "Robotic assistance arm 2 to patient",
+            "value": 0.07379927281470544,
+            "type": "3D AABB surface separation",
+            "reference": "Nearest points on world-axis bounding boxes; 0 means overlap/touch, not mesh collision",
+            "approximate": true
+          }
+        ],
+        "boxes": {
+          "Patient": {
+            "min": [
+              -0.5086510407924651,
+              1.5500001653902316,
+              -3.2631956253600407
+            ],
+            "max": [
+              0.14865104079246524,
+              1.9062007280793642,
+              -1.7500000159779392
+            ],
+            "size": [
+              0.6573020815849304,
+              0.3562005626891327,
+              1.5131956093821015
+            ]
+          },
+          "Stretcher": {
+            "min": [
+              -0.5649999080130306,
+              0.7014734778152728,
+              -3.6500001059110536
+            ],
+            "max": [
+              0.20500034611711682,
+              1.882023274898529,
+              -1.5500000609819398
+            ],
+            "size": [
+              0.7700002541301474,
+              1.1805497970832564,
+              2.100000044929114
+            ]
+          },
+          "Monitor": {
+            "min": [
+              0.6579900025459162,
+              1.5100003480911255,
+              -3.4732519939070046
+            ],
+            "max": [
+              0.8020103648304903,
+              2.290198379607425,
+              -2.2867482855444248
+            ],
+            "size": [
+              0.14402036228457404,
+              0.7801980315162993,
+              1.1865037083625798
+            ]
+          },
+          "Oxygen": {
+            "min": [
+              -0.878999650478363,
+              0.7015000581741333,
+              -1.558000087738037
+            ],
+            "max": [
+              -0.6769996881484985,
+              1.6105000972747803,
+              -1.3420001119375229
+            ],
+            "size": [
+              0.2019999623298645,
+              0.909000039100647,
+              0.21599997580051422
+            ]
+          },
+          "Paramedic": {
+            "min": [
+              0.2227640326312108,
+              0.7014737632687933,
+              -3.052093126072479
+            ],
+            "max": [
+              0.5588073335693873,
+              2.440685692153493,
+              -2.2788409142243364
+            ],
+            "size": [
+              0.33604330093817647,
+              1.7392119288846997,
+              0.7732522118481424
+            ]
+          },
+          "Scanner bridge": {
+            "min": [
+              -0.5649999904632568,
+              2.1000000013411046,
+              -2.47854862900673
+            ],
+            "max": [
+              0.20499999046325684,
+              2.3650000001490117,
+              -2.300548630768792
+            ],
+            "size": [
+              0.7699999809265137,
+              0.26499999880790703,
+              0.17799999823793788
+            ]
+          },
+          "Interior shell": {
+            "min": [
+              -1.0633099521064537,
+              0.5192489841306358,
+              -4.443350027663147
+            ],
+            "max": [
+              1.0533104757373861,
+              2.4715923522818057,
+              -0.6918230011429477
+            ],
+            "size": [
+              2.1166204278438396,
+              1.95234336815117,
+              3.751527026520199
+            ]
+          },
+          "Robotic assistance arm 1": {
+            "min": [
+              -0.6550000017881393,
+              1.9800000008940697,
+              -2.200000000745058
+            ],
+            "max": [
+              -0.4329999992996454,
+              2.074000001847744,
+              -2.099999999254942
+            ],
+            "size": [
+              0.22200000248849394,
+              0.09400000095367433,
+              0.10000000149011612
+            ]
+          },
+          "Robotic assistance arm 2": {
+            "min": [
+              -0.6550000017881393,
+              1.9800000008940697,
+              -3.0000000007450582
+            ],
+            "max": [
+              -0.4329999992996454,
+              2.074000001847744,
+              -2.899999999254942
+            ],
+            "size": [
+              0.22200000248849394,
+              0.09400000095367433,
+              0.10000000149011612
+            ]
+          }
+        },
+        "shellNames": [
+          "Ambulance_Box_Interior_Ambulance_Box_Interior_0002"
+        ],
+        "doorNames": [],
+        "unavailable": [
+          "Exact usable interior length/width/height: shell includes trim/thickness; no verified inner wall, floor, ceiling reference surfaces.",
+          "Equipment-to-wall physical clearances: shell AABB is not a wall plane; not reported as a misleading zero.",
+          "Stretcher-to-door opening/egress clearance: no verified opening plane or door swing sweep.",
+          "Exact mesh-to-mesh patient/arm clearance and swept-motion safety: AABB samples do not establish collision-free motion."
+        ],
+        "method": "Live world transforms; precise vertex bounds in world-axis aligned boxes. Values are model-envelope approximations, not certified physical dimensions."
+      },
+      "cards": 7,
+      "warningCards": 2
+    },
+    {
+      "snapshot": {
+        "emergency": null,
+        "profile": {
+          "key": "stroke",
+          "name": "Stroke-like symptoms",
+          "age": 71,
+          "cause": "Fictional reported sudden speech difficulty",
+          "category": "Stroke-like symptoms",
+          "condition": "Neurological assessment illustration; stroke not confirmed",
+          "injuries": [],
+          "appearance": {
+            "color": "#5273a5",
+            "hair": "#bcb5a8"
+          },
+          "initial": {
+            "hr": 88,
+            "spo2": 96,
+            "systolic": 166,
+            "diastolic": 96,
+            "rr": 19,
+            "temperature": 36.9
+          },
+          "scan": "Neurological assessment illustration; not a stroke diagnosis.",
+          "plan": "Neurological observation and continuous monitoring.",
+          "equipment": [
+            "Patient monitor",
+            "Blood pressure",
+            "Pulse oximeter"
+          ],
+          "recovery": "Illustrative trend toward baseline; not a predicted outcome",
+          "schedule": {
+            "cycle": 10,
+            "completedCycles": 10,
+            "emergency": false,
+            "mode": "NORMAL",
+            "normalIndex": 7,
+            "emergencyIndex": 3,
+            "normalInterval": 3,
+            "emergencyProfile": null
+          },
+          "emergency": null,
+          "id": "SIM-0011",
+          "label": "Fictional patient 11",
+          "number": 8
+        },
+        "stage": "SCANNING",
+        "index": 7,
+        "progress": 0.5833250000000305,
+        "cycle": 10,
+        "elapsed": 582.6666000000002,
+        "scan": 0.5833250000000305,
+        "alert": false,
+        "active": false,
+        "dataVisible": true,
+        "interior": true,
+        "vitals": {
+          "hr": 89,
+          "spo2": 96,
+          "systolic": 165,
+          "diastolic": 95,
+          "rr": 20,
+          "temperature": 37
+        },
+        "models": [
+          "Ambulance",
+          "Patient",
+          "Paramedic",
+          "StationaryStretcher",
+          "monitor_surgical_a01",
+          "defibrillator_a01",
+          "lung_ventilation_artificial_a01",
+          "pump_infusion_a01",
+          "Oxygen",
+          "Suction",
+          "BloodPressure",
+          "PulseOximeter",
+          "Accessories",
+          "Mounts"
+        ],
+        "selection": null,
+        "bed": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "patientTransferPrototype": false,
+        "measurements": {
+          "body": {
+            "length": 6.537002922416722,
+            "width": 2.254032032576267,
+            "height": 2.5657863690566765
+          },
+          "openDoors": {
+            "length": 6.794828157450778,
+            "width": 3.1028837172925416,
+            "height": 2.5657863690566765
+          },
+          "wholeAsset": {
+            "length": 8.226468221285025,
+            "width": 3.8747790941037663,
+            "height": 2.5657863690566765
+          },
+          "included": [
+            "Ambulance_Body_Ambulance_Body_0002",
+            "Ambulance_Box_Interior_Ambulance_Box_Interior_0002",
+            "Ambulance_Details_Ambulance_Details_0002",
+            "Ambulance_Interior_Ambulance_Interior_0002",
+            "Ambulance_Interior_SteeringWheel_Ambulance_Interior_0002",
+            "Ambulance_Wheels_BL_Ambulance_Wheels_0002",
+            "Ambulance_Wheels_BR_Ambulance_Wheels_0002",
+            "Ambulance_Wheels_FL_Ambulance_Wheels_0002",
+            "Ambulance_Wheels_FR_Ambulance_Wheels_0002",
+            "Ambulance_Windows_Ambulance_Windows_0002"
+          ],
+          "excluded": [
+            "Stretcher_Stretcher_0002"
+          ],
+          "method": "World-space vertex bounds after cabin-frame normalization; X width, Y height, Z length. Vehicle body excludes separately named Door meshes and the source Stretcher. Open-door bounds include doors but exclude Stretcher. Surroundings and Phase 2 equipment excluded. GLB meter convention; no additional arbitrary scale."
+        },
+        "character": {
+          "name": "MeiLin",
+          "scenario": "stroke",
+          "scale": 1,
+          "bounds": {
+            "min": [
+              -0.4832532930374146,
+              1.55,
+              -3.246085836458951
+            ],
+            "max": [
+              0.12325329303741464,
+              1.851499820392516,
+              -1.7500000000000002
+            ]
+          },
+          "skins": 0,
+          "clips": [],
+          "staticRest": true
+        },
+        "patientLoading": false,
+        "appearance": "stroke",
+        "injuries": [],
+        "patientMatrix": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "scannerQA": {
+          "patientBounds": {
+            "min": [
+              -0.4832532930374146,
+              1.55,
+              -3.246085836458951
+            ],
+            "max": [
+              0.12325329303741464,
+              1.851499820392516,
+              -1.7500000000000002
+            ]
+          },
+          "start": -3.246085836458951,
+          "end": -1.7500000000000002,
+          "position": -2.373381565906488,
+          "beamVisible": true,
+          "lightIntensity": 0.12,
+          "ledIntensity": 1,
+          "anatomyVisible": true,
+          "region": "Brain-region observation",
+          "status": "SCANNING"
+        },
+        "scannerPosition": [
+          0,
+          0,
+          -2.373381565906488
+        ],
+        "armAngles": [
+          [
+            0,
+            3.141592653589793,
+            0
+          ],
+          [
+            0,
+            3.141592653589793,
+            0
+          ]
+        ],
+        "armBounds": [
+          {
+            "min": [
+              -0.6550000017881393,
+              1.9800000008940697,
+              -2.200000000745058
+            ],
+            "max": [
+              -0.4329999992996454,
+              2.074000001847744,
+              -2.099999999254942
+            ]
+          },
+          {
+            "min": [
+              -0.6550000017881393,
+              1.9800000008940697,
+              -3.0000000007450582
+            ],
+            "max": [
+              -0.4329999992996454,
+              2.074000001847744,
+              -2.899999999254942
+            ]
+          }
+        ],
+        "paramedicHead": [
+          -0.06212931498885155,
+          1.5103868378218976e-8,
+          -2.7918081180189347e-9,
+          0.9980681538581848
+        ],
+        "sensorActivity": 0.75,
+        "compactDisplays": [
+          {
+            "kind": "BP",
+            "values": {
+              "hr": 89,
+              "spo2": 96,
+              "systolic": 165,
+              "diastolic": 95,
+              "rr": 20,
+              "temperature": 37
+            }
+          },
+          {
+            "kind": "SpO2",
+            "values": {
+              "hr": 89,
+              "spo2": 96,
+              "systolic": 165,
+              "diastolic": 95,
+              "rr": 20,
+              "temperature": 37
+            }
+          }
+        ],
+        "memory": {
+          "geometries": 425,
+          "textures": 175
+        },
+        "drawCalls": 292,
+        "triangles": 652654,
+        "fps": 15.516537362188648,
+        "monitorValues": {
+          "hr": 89,
+          "spo2": 96,
+          "systolic": 165,
+          "diastolic": 95,
+          "rr": 20,
+          "temperature": 37,
+          "map": 118,
+          "glucose": 146,
+          "etco2": 35
+        },
+        "mainDisplay": {
+          "hr": 89,
+          "spo2": 96,
+          "systolic": 165,
+          "diastolic": 95,
+          "rr": 20,
+          "temperature": 37
+        },
+        "anatomy": {
+          "hr": 89,
+          "spo2": 96,
+          "systolic": 165,
+          "diastolic": 95,
+          "rr": 20,
+          "temperature": 37
+        }
+      },
+      "ui": {
+        "hr": 89,
+        "spo2": 96,
+        "systolic": 165,
+        "diastolic": 95,
+        "rr": 20,
+        "temperature": 37,
+        "map": 118,
+        "glucose": 146,
+        "etco2": 35
+      },
+      "measurements": {
+        "units": "metres (GLB convention; not calibrated against real vehicle)",
+        "patient": "MeiLin",
+        "rows": [
+          {
+            "label": "Patient length",
+            "value": 1.4960858017296446,
+            "type": "World AABB extent z",
+            "reference": "max.z minus min.z",
+            "approximate": true
+          },
+          {
+            "label": "Patient width",
+            "value": 0.6065065860748291,
+            "type": "World AABB extent x",
+            "reference": "max.x minus min.x",
+            "approximate": true
+          },
+          {
+            "label": "Patient height",
+            "value": 0.3014995255448667,
+            "type": "World AABB extent y",
+            "reference": "max.y minus min.y",
+            "approximate": true
+          },
+          {
+            "label": "Stretcher length",
+            "value": 2.100000044929114,
+            "type": "World AABB extent z",
+            "reference": "max.z minus min.z",
+            "approximate": true
+          },
+          {
+            "label": "Stretcher width",
+            "value": 0.7700002541301474,
+            "type": "World AABB extent x",
+            "reference": "max.x minus min.x",
+            "approximate": true
+          },
+          {
+            "label": "Stretcher height",
+            "value": 1.1805497970832564,
+            "type": "World AABB extent y",
+            "reference": "max.y minus min.y",
+            "approximate": true
+          },
+          {
+            "label": "Interior shell envelope (NOT usable cabin) length",
+            "value": 3.751527026520199,
+            "type": "World AABB extent z",
+            "reference": "max.z minus min.z",
+            "approximate": true
+          },
+          {
+            "label": "Interior shell envelope (NOT usable cabin) width",
+            "value": 2.1166204278438396,
+            "type": "World AABB extent x",
+            "reference": "max.x minus min.x",
+            "approximate": true
+          },
+          {
+            "label": "Interior shell envelope (NOT usable cabin) height",
+            "value": 1.95234336815117,
+            "type": "World AABB extent y",
+            "reference": "max.y minus min.y",
+            "approximate": true
+          },
+          {
+            "label": "Patient to scanner vertical gap",
+            "value": 0.24850037065842678,
+            "type": "Signed vertical AABB gap",
+            "reference": "Solid scanner housing/tower minY (beam excluded) minus patient maxY; may be at different X/Z positions",
+            "approximate": true
+          },
+          {
+            "label": "Stretcher to scanner vertical gap",
+            "value": 0.2179767264425756,
+            "type": "Signed vertical AABB gap",
+            "reference": "Solid scanner housing/tower minY (beam excluded) minus complete cot maxY (includes rails)",
+            "approximate": true
+          },
+          {
+            "label": "Patient to monitor",
+            "value": 0.5347367095085017,
+            "type": "3D AABB surface separation",
+            "reference": "Nearest points on world-axis bounding boxes; 0 means overlap/touch, not mesh collision",
+            "approximate": true
+          },
+          {
+            "label": "Patient to monitor centres",
+            "value": 1.0068425296822714,
+            "type": "3D centre-to-centre",
+            "reference": "World AABB centres, not anatomical/device reference points",
+            "approximate": true
+          },
+          {
+            "label": "Patient to oxygen",
+            "value": 0.2727666333013845,
+            "type": "3D AABB surface separation",
+            "reference": "Nearest points on world-axis bounding boxes; 0 means overlap/touch, not mesh collision",
+            "approximate": true
+          },
+          {
+            "label": "Patient to oxygen centres",
+            "value": 1.323914526979393,
+            "type": "3D centre-to-centre",
+            "reference": "World AABB centres, not anatomical/device reference points",
+            "approximate": true
+          },
+          {
+            "label": "Patient to paramedic",
+            "value": 0.09951073959379628,
+            "type": "3D AABB surface separation",
+            "reference": "Nearest points on world-axis bounding boxes; 0 means overlap/touch, not mesh collision",
+            "approximate": true
+          },
+          {
+            "label": "Patient to paramedic centres",
+            "value": 0.6088033124469303,
+            "type": "3D centre-to-centre",
+            "reference": "World AABB centres, not anatomical/device reference points",
+            "approximate": true
+          },
+          {
+            "label": "Robotic assistance arm 1 to patient",
+            "value": 0.12850037021139182,
+            "type": "3D AABB surface separation",
+            "reference": "Nearest points on world-axis bounding boxes; 0 means overlap/touch, not mesh collision",
+            "approximate": true
+          },
+          {
+            "label": "Robotic assistance arm 2 to patient",
+            "value": 0.12850037021139182,
+            "type": "3D AABB surface separation",
+            "reference": "Nearest points on world-axis bounding boxes; 0 means overlap/touch, not mesh collision",
+            "approximate": true
+          }
+        ],
+        "boxes": {
+          "Patient": {
+            "min": [
+              -0.4832532930374146,
+              1.5500001051378112,
+              -3.246085812967749
+            ],
+            "max": [
+              0.12325329303741453,
+              1.8514996306826779,
+              -1.7500000112381044
+            ],
+            "size": [
+              0.6065065860748291,
+              0.3014995255448667,
+              1.4960858017296446
+            ]
+          },
+          "Stretcher": {
+            "min": [
+              -0.5649999080130306,
+              0.7014734778152728,
+              -3.6500001059110536
+            ],
+            "max": [
+              0.20500034611711682,
+              1.882023274898529,
+              -1.5500000609819398
+            ],
+            "size": [
+              0.7700002541301474,
+              1.1805497970832564,
+              2.100000044929114
+            ]
+          },
+          "Monitor": {
+            "min": [
+              0.6579900025459162,
+              1.5100003480911255,
+              -3.4732519939070046
+            ],
+            "max": [
+              0.8020103648304903,
+              2.290198379607425,
+              -2.2867482855444248
+            ],
+            "size": [
+              0.14402036228457404,
+              0.7801980315162993,
+              1.1865037083625798
+            ]
+          },
+          "Oxygen": {
+            "min": [
+              -0.878999650478363,
+              0.7015000581741333,
+              -1.558000087738037
+            ],
+            "max": [
+              -0.6769996881484985,
+              1.6105000972747803,
+              -1.3420001119375229
+            ],
+            "size": [
+              0.2019999623298645,
+              0.909000039100647,
+              0.21599997580051422
+            ]
+          },
+          "Paramedic": {
+            "min": [
+              0.2227640326312108,
+              0.7014737632687933,
+              -3.052093126072479
+            ],
+            "max": [
+              0.5588073335693873,
+              2.440685692153493,
+              -2.2788409142243364
+            ],
+            "size": [
+              0.33604330093817647,
+              1.7392119288846997,
+              0.7732522118481424
+            ]
+          },
+          "Scanner bridge": {
+            "min": [
+              -0.5649999904632568,
+              2.1000000013411046,
+              -2.4713815659325653
+            ],
+            "max": [
+              0.20499999046325684,
+              2.3650000001490117,
+              -2.2933815676946274
+            ],
+            "size": [
+              0.7699999809265137,
+              0.26499999880790703,
+              0.17799999823793788
+            ]
+          },
+          "Interior shell": {
+            "min": [
+              -1.0633099521064537,
+              0.5192489841306358,
+              -4.443350027663147
+            ],
+            "max": [
+              1.0533104757373861,
+              2.4715923522818057,
+              -0.6918230011429477
+            ],
+            "size": [
+              2.1166204278438396,
+              1.95234336815117,
+              3.751527026520199
+            ]
+          },
+          "Robotic assistance arm 1": {
+            "min": [
+              -0.6550000017881393,
+              1.9800000008940697,
+              -2.200000000745058
+            ],
+            "max": [
+              -0.4329999992996454,
+              2.074000001847744,
+              -2.099999999254942
+            ],
+            "size": [
+              0.22200000248849394,
+              0.09400000095367433,
+              0.10000000149011612
+            ]
+          },
+          "Robotic assistance arm 2": {
+            "min": [
+              -0.6550000017881393,
+              1.9800000008940697,
+              -3.0000000007450582
+            ],
+            "max": [
+              -0.4329999992996454,
+              2.074000001847744,
+              -2.899999999254942
+            ],
+            "size": [
+              0.22200000248849394,
+              0.09400000095367433,
+              0.10000000149011612
+            ]
+          }
+        },
+        "shellNames": [
+          "Ambulance_Box_Interior_Ambulance_Box_Interior_0002"
+        ],
+        "doorNames": [],
+        "unavailable": [
+          "Exact usable interior length/width/height: shell includes trim/thickness; no verified inner wall, floor, ceiling reference surfaces.",
+          "Equipment-to-wall physical clearances: shell AABB is not a wall plane; not reported as a misleading zero.",
+          "Stretcher-to-door opening/egress clearance: no verified opening plane or door swing sweep.",
+          "Exact mesh-to-mesh patient/arm clearance and swept-motion safety: AABB samples do not establish collision-free motion."
+        ],
+        "method": "Live world transforms; precise vertex bounds in world-axis aligned boxes. Values are model-envelope approximations, not certified physical dimensions."
+      },
+      "cards": 7,
+      "warningCards": 1
+    }
+  ],
+  "responsive": {
+    "width": 390,
+    "scrollWidth": 390,
+    "canvas": {
+      "x": 0,
+      "y": 68,
+      "width": 390,
+      "height": 506.390625,
+      "top": 68,
+      "right": 390,
+      "bottom": 574.390625,
+      "left": 0
+    }
+  },
+  "errors": []
+}

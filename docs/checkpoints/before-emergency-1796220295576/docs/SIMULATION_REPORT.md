@@ -1,0 +1,26 @@
+# MEDITWIN scenario simulation
+
+Updated 2026-12-02. The approved 56-second cinematic sequence is unchanged. No walking, transfer, repositioning or stretcher movement runs.
+
+## Architecture
+
+PatientScenarioManager selects a deterministic round-robin profile using cycle modulo eight. Every new cycle receives a unique SIM identifier. Adjacent scenarios differ, including wrap-around. PatientSimulation remains the only live-data authority. Each profile defines an anonymous label, fictional age, cause, category, appearance, external injury list, internal condition, initial values, scan summary, educational plan, equipment subset and recovery description.
+
+The patient variant changes only at a new cycle. Existing stationary rig and placement remain untouched. Data is null and all patient-data panels/screens are hidden or blank through the exterior, transition, interior reveal and already-positioned stages. Initial authored values are emitted exactly during PATIENT_DATA_INITIALISATION. Later deterministic variation, illustrative deterioration and recovery are calculated centrally; displays do not generate independent readings.
+
+After scan completion the anatomical screen highlights a scenario-specific region and the dedicated summary presents the matching illustrative description. Equipment-status rows and indicators distinguish the profile's demonstration equipment. Scanner, two arms, sensor and existing paramedic head-check sequence retain their stage-driven operation. Educational plans describe representations and monitoring only, with no doses, shocks, invasive procedures or real treatment recommendations.
+
+| Scenario | Fictional age | Clothing tint | Added external detail | Verification |
+|---|---:|---|---|---|
+| Road traffic accident | 34 | #487c92 | forehead dressing, forearm dressing | PASS |
+| Chest pain / suspected cardiac emergency | 58 | #9f5365 | None added | PASS |
+| Breathing difficulty | 43 | #438c7c | None added | PASS |
+| Fall injury | 66 | #b28a4b | left knee padded support | PASS |
+| Unconscious patient | 47 | #7067a6 | None added | PASS |
+| Allergic reaction | 29 | #ac7251 | None added | PASS |
+| High fever / suspected infection | 39 | #65915b | None added | PASS |
+| Stroke-like symptoms | 71 | #5273a5 | None added | PASS |
+
+## Limitations
+
+One source character, eight colour variants; no distinct face/body/hairstyle models. Dressings and padded support are simplified representations, with forearm/knee details on clothing. No dressing-application or support-application animation. Allergy has no added rash. Existing source accessories are preserved. Synthetic values and recovery trajectories are illustrative, not clinical predictions.

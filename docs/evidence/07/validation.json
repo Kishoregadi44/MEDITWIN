@@ -1,0 +1,166 @@
+{
+  "matrix": [
+    {
+      "name": "exterior",
+      "stage": "PHASE_1_EXTERIOR",
+      "freeze": true,
+      "camera": true,
+      "measurements": 19,
+      "resumeDelta": 0.24159999999999937
+    },
+    {
+      "name": "transition",
+      "stage": "PHASE_TRANSITION",
+      "freeze": true,
+      "camera": true,
+      "measurements": 19,
+      "resumeDelta": 0.24149999999999672
+    },
+    {
+      "name": "monitoring",
+      "stage": "PATIENT_DATA_INITIALISATION",
+      "freeze": true,
+      "camera": true,
+      "measurements": 19,
+      "resumeDelta": 0.1664999999999992
+    },
+    {
+      "name": "scanner-prep",
+      "stage": "SCANNER_POWER_ON",
+      "freeze": true,
+      "camera": true,
+      "measurements": 19,
+      "resumeDelta": 0.25
+    },
+    {
+      "name": "scanning",
+      "stage": "SCANNING",
+      "freeze": true,
+      "camera": true,
+      "measurements": 19,
+      "resumeDelta": 0.25839999999999463
+    },
+    {
+      "name": "assessment",
+      "stage": "DATA_SYNCHRONISATION",
+      "freeze": true,
+      "camera": true,
+      "measurements": 19,
+      "resumeDelta": 0.24929999999999808
+    },
+    {
+      "name": "equipment",
+      "stage": "EQUIPMENT_ACTIVATION",
+      "freeze": true,
+      "camera": true,
+      "measurements": 19,
+      "resumeDelta": 0.18330000000000624
+    },
+    {
+      "name": "arms",
+      "stage": "ROBOTIC_ARM_ACTIVITY",
+      "freeze": true,
+      "camera": true,
+      "measurements": 19,
+      "resumeDelta": 0.258100000000006
+    },
+    {
+      "name": "paramedic",
+      "stage": "PARAMEDIC_CHECK",
+      "freeze": true,
+      "camera": true,
+      "measurements": 19,
+      "resumeDelta": 0.18319999999998515
+    },
+    {
+      "name": "recovery",
+      "stage": "RECOVERY_DEMONSTRATION",
+      "freeze": true,
+      "camera": true,
+      "measurements": 19,
+      "resumeDelta": 0.2580999999999989
+    },
+    {
+      "name": "reset",
+      "stage": "RESET",
+      "freeze": true,
+      "camera": true,
+      "measurements": 19,
+      "resumeDelta": 0.24969999999998294
+    },
+    {
+      "name": "emergency",
+      "stage": "PATIENT_DATA_INITIALISATION",
+      "freeze": true,
+      "camera": true,
+      "measurements": 19,
+      "resumeDelta": 0.2499000000000251
+    },
+    {
+      "name": "emergency-arrival",
+      "stage": "ROBOTIC_ARM_ACTIVITY",
+      "freeze": true,
+      "camera": true,
+      "measurements": 19,
+      "resumeDelta": 0.2581000000000131
+    }
+  ],
+  "scenarios": [
+    {
+      "key": "road",
+      "name": "Daniel",
+      "paused": true,
+      "synchronized": true
+    },
+    {
+      "key": "cardiac",
+      "name": "Carlos",
+      "paused": true,
+      "synchronized": true
+    },
+    {
+      "key": "respiratory",
+      "name": "Marcus",
+      "paused": true,
+      "synchronized": true
+    },
+    {
+      "key": "fall",
+      "name": "Margaret",
+      "paused": true,
+      "synchronized": true
+    },
+    {
+      "key": "unconscious",
+      "name": "Priya",
+      "paused": true,
+      "synchronized": true
+    },
+    {
+      "key": "allergy",
+      "name": "Imani",
+      "paused": true,
+      "synchronized": true
+    },
+    {
+      "key": "fever",
+      "name": "Kenji",
+      "paused": true,
+      "synchronized": true
+    },
+    {
+      "key": "stroke",
+      "name": "MeiLin",
+      "paused": true,
+      "synchronized": true
+    }
+  ],
+  "clicks": [
+    "First aid cabinet",
+    "Illustrative blood line",
+    "Patient monitor",
+    "Compact patient scanner"
+  ],
+  "keyboard": true,
+  "errors": []
+}

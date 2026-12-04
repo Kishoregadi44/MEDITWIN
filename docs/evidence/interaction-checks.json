@@ -1,0 +1,117 @@
+{
+  "checks": [
+    {
+      "name": "Patient monitor",
+      "status": "PASS",
+      "selected": "Patient monitor",
+      "continues": true,
+      "escapeCloses": true
+    },
+    {
+      "name": "Paramedic",
+      "status": "PASS",
+      "selected": "Paramedic",
+      "continues": true,
+      "escapeCloses": true
+    },
+    {
+      "name": "Stationary stretcher",
+      "status": "PASS",
+      "selected": "Stationary stretcher",
+      "continues": true,
+      "escapeCloses": true
+    },
+    {
+      "name": "Suction machine",
+      "status": "PASS",
+      "selected": "Suction machine",
+      "continues": true,
+      "escapeCloses": true
+    },
+    {
+      "name": "Blood-pressure monitor",
+      "status": "PASS",
+      "selected": "Blood-pressure monitor",
+      "continues": true,
+      "escapeCloses": true
+    },
+    {
+      "name": "Pulse oximeter",
+      "status": "PASS",
+      "selected": "Pulse oximeter",
+      "continues": true,
+      "escapeCloses": true
+    },
+    {
+      "name": "Compact patient scanner",
+      "status": "PASS",
+      "selected": "Compact patient scanner",
+      "continues": true,
+      "escapeCloses": true
+    },
+    {
+      "name": "Ceiling sensor",
+      "status": "PASS",
+      "selected": "Ceiling sensor",
+      "continues": true,
+      "escapeCloses": true
+    },
+    {
+      "name": "Robotic assistance arm 1",
+      "status": "PASS",
+      "selected": "Robotic assistance arm 1",
+      "continues": true,
+      "escapeCloses": true
+    },
+    {
+      "name": "Robotic assistance arm 2",
+      "status": "PASS",
+      "selected": "Robotic assistance arm 2",
+      "continues": true,
+      "escapeCloses": true
+    },
+    {
+      "name": "Anatomical visualization display",
+      "status": "PASS",
+      "selected": "Anatomical visualization display",
+      "continues": true,
+      "escapeCloses": true
+    },
+    {
+      "name": "Patient",
+      "status": "PASS",
+      "selected": "Patient",
+      "continues": true,
+      "escapeCloses": true
+    },
+    {
+      "name": "Defibrillator",
+      "status": "PASS",
+      "selected": "Defibrillator",
+      "continues": true,
+      "escapeCloses": true
+    },
+    {
+      "name": "Ventilator",
+      "status": "PASS",
+      "selected": "Ventilator",
+      "continues": true,
+      "escapeCloses": true
+    },
+    {
+      "name": "Infusion pump",
+      "status": "PENDING",
+      "reason": "No exposed surface from bounded inspection view"
+    },
+    {
+      "name": "Oxygen supply",
+      "status": "PASS",
+      "selected": "Oxygen supply",
+      "continues": true,
+      "escapeCloses": true
+    }
+  ],
+  "empty": null,
+  "emptyCloses": null,
+  "escapeCloses": true
+}

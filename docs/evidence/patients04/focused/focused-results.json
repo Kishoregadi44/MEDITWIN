@@ -1,0 +1,191 @@
+{
+  "mode": "QA stage setup for targeted visual inspection; complete natural progression is separately tested with accelerated clock",
+  "telemetry": [
+    {
+      "patientBounds": {
+        "min": [
+          -0.53,
+          1.55,
+          -3.306329447531962
+        ],
+        "max": [
+          0.16999999999999998,
+          1.870542214679813,
+          -1.75
+        ]
+      },
+      "start": -3.306329447531962,
+      "end": -1.75,
+      "position": -3.306329447531962,
+      "beamVisible": false,
+      "lightIntensity": 0,
+      "ledIntensity": 0.08,
+      "anatomyVisible": false,
+      "region": "Head / forearm trauma",
+      "status": "STANDBY"
+    },
+    {
+      "patientBounds": {
+        "min": [
+          -0.53,
+          1.55,
+          -3.306329447531962
+        ],
+        "max": [
+          0.16999999999999998,
+          1.870542214679813,
+          -1.75
+        ]
+      },
+      "start": -3.306329447531962,
+      "end": -1.75,
+      "position": -3.306329447531962,
+      "beamVisible": false,
+      "lightIntensity": 0.02800525000000014,
+      "ledIntensity": 1.4402550000000067,
+      "anatomyVisible": false,
+      "region": "Head / forearm trauma",
+      "status": "PREPARING"
+    },
+    {
+      "patientBounds": {
+        "min": [
+          -0.53,
+          1.55,
+          -3.306329447531962
+        ],
+        "max": [
+          0.16999999999999998,
+          1.870542214679813,
+          -1.75
+        ]
+      },
+      "start": -3.306329447531962,
+      "end": -1.75,
+      "position": -3.0016001417052043,
+      "beamVisible": true,
+      "lightIntensity": 0.055,
+      "ledIntensity": 1.78,
+      "anatomyVisible": true,
+      "region": "Head / forearm trauma",
+      "status": "SCANNING"
+    },
+    {
+      "patientBounds": {
+        "min": [
+          -0.53,
+          1.55,
+          -3.306329447531962
+        ],
+        "max": [
+          0.16999999999999998,
+          1.870542214679813,
+          -1.75
+        ]
+      },
+      "start": -3.306329447531962,
+      "end": -1.75,
+      "position": -2.4115567399096474,
+      "beamVisible": true,
+      "lightIntensity": 0.055,
+      "ledIntensity": 1.78,
+      "anatomyVisible": true,
+      "region": "Head / forearm trauma",
+      "status": "SCANNING"
+    },
+    {
+      "patientBounds": {
+        "min": [
+          -0.53,
+          1.55,
+          -3.306329447531962
+        ],
+        "max": [
+          0.16999999999999998,
+          1.870542214679813,
+          -1.75
+        ]
+      },
+      "start": -3.306329447531962,
+      "end": -1.75,
+      "position": -1.8326216395458506,
+      "beamVisible": true,
+      "lightIntensity": 0.055,
+      "ledIntensity": 1.78,
+      "anatomyVisible": true,
+      "region": "Head / forearm trauma",
+      "status": "SCANNING"
+    },
+    {
+      "patientBounds": {
+        "min": [
+          -0.53,
+          1.55,
+          -3.306329447531962
+        ],
+        "max": [
+          0.16999999999999998,
+          1.870542214679813,
+          -1.75
+        ]
+      },
+      "start": -3.306329447531962,
+      "end": -1.75,
+      "position": -1.75,
+      "beamVisible": false,
+      "lightIntensity": 0,
+      "ledIntensity": 1.78,
+      "anatomyVisible": true,
+      "region": "Head / forearm trauma",
+      "status": "COMPLETE"
+    },
+    {
+      "patientBounds": {
+        "min": [
+          -0.53,
+          1.55,
+          -3.306329447531962
+        ],
+        "max": [
+          0.16999999999999998,
+          1.870542214679813,
+          -1.75
+        ]
+      },
+      "start": -3.306329447531962,
+      "end": -1.75,
+      "position": -1.75,
+      "beamVisible": false,
+      "lightIntensity": 0,
+      "ledIntensity": 1.016721249999998,
+      "anatomyVisible": false,
+      "region": "Head / forearm trauma",
+      "status": "STANDBY"
+    }
+  ],
+  "actions": [
+    {
+      "name": "Compact patient scanner",
+      "selected": "Compact patient scanner",
+      "continues": true
+    },
+    {
+      "name": "Illustrative 3D anatomy",
+      "selected": "Illustrative 3D anatomy",
+      "continues": true
+    },
+    {
+      "name": "Patient monitor",
+      "selected": "Patient monitor",
+      "continues": true
+    },
+    {
+      "name": "Patient",
+      "selected": "Patient",
+      "continues": true
+    }
+  ],
+  "orbit": true,
+  "zoom": true,
+  "errors": []
+}

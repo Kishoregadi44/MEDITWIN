@@ -1,0 +1,18 @@
+{
+  "regions": [
+    {
+      "left": 137,
+      "top": 301,
+      "width": 202,
+      "height": 26
+    },
+    {
+      "left": 239,
+      "top": 700,
+      "width": 203,
+      "height": 28
+    }
+  ],
+  "changedPixels": 10943,
+  "outside": 0
+}

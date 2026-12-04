@@ -1,0 +1,54 @@
+[
+  [
+    {
+      "name": "Forehead dressing",
+      "attached": true,
+      "surface": "base",
+      "point": [
+        -0.17999999999999997,
+        1.8630694591754506,
+        -1.8433797668519178
+      ],
+      "surfaceSamples": 625,
+      "totalSamples": 625
+    },
+    {
+      "name": "Forearm dressing",
+      "attached": true,
+      "surface": "lie_man_bodymale_casualsuit03",
+      "point": [
+        0.08499999999999996,
+        1.7010333269893336,
+        -2.3725317790127853
+      ],
+      "surfaceSamples": 609,
+      "totalSamples": 625
+    }
+  ],
+  [
+    {
+      "name": "Left knee padded support",
+      "attached": true,
+      "surface": "lie_margaret_bodyfemale_casualsuit01",
+      "point": [
+        -0.38499999999999995,
+        1.7370875106255084,
+        -2.853957719419305
+      ],
+      "surfaceSamples": 581,
+      "totalSamples": 625
+    },
+    {
+      "name": "Elbow abrasion dressing",
+      "attached": true,
+      "surface": "base",
+      "point": [
+        0.022095955610275386,
+        1.7158649787788525,
+        -2.2862080351465197
+      ],
+      "surfaceSamples": 537,
+      "totalSamples": 625
+    }
+  ]
+]

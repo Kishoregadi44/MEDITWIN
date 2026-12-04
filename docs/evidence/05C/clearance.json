@@ -1,0 +1,96 @@
+{
+  "sampledTimes": [
+    18,
+    20,
+    22,
+    24,
+    25.9,
+    33,
+    35,
+    37,
+    39.9
+  ],
+  "overlaps": [],
+  "cartSize": [
+    0.7532590811778098,
+    1.4568504896014929,
+    0.9058194756507874
+  ],
+  "bed": {
+    "min": [
+      -0.5649999113247172,
+      0.7014734743689701,
+      -3.6500001065022305
+    ],
+    "max": [
+      0.20500034942880335,
+      1.882023274898529,
+      -1.5500000603907629
+    ]
+  },
+  "candidates": [
+    {
+      "x": -0.62,
+      "z": -3.85,
+      "reasons": [
+        "stationary cot envelope",
+        "rear access/door zone"
+      ]
+    },
+    {
+      "x": -0.62,
+      "z": -3,
+      "reasons": [
+        "stationary cot envelope",
+        "Patient",
+        "Robotic assistance arm 2"
+      ]
+    },
+    {
+      "x": -0.62,
+      "z": -2.1,
+      "reasons": [
+        "stationary cot envelope",
+        "Patient",
+        "Scanning bridge",
+        "Robotic assistance arm 1"
+      ]
+    },
+    {
+      "x": -0.62,
+      "z": -1.2,
+      "reasons": [
+        "stationary cot envelope",
+        "front partition zone"
+      ]
+    },
+    {
+      "x": 0.62,
+      "z": -3.85,
+      "reasons": [
+        "rear access/door zone"
+      ]
+    },
+    {
+      "x": 0.62,
+      "z": -3,
+      "reasons": [
+        "Paramedic"
+      ]
+    },
+    {
+      "x": 0.62,
+      "z": -2.1,
+      "reasons": [
+        "Paramedic"
+      ]
+    },
+    {
+      "x": 0.62,
+      "z": -1.2,
+      "reasons": [
+        "front partition zone"
+      ]
+    }
+  ]
+}

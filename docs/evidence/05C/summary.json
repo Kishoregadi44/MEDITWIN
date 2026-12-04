@@ -1,0 +1,46 @@
+{
+  "scenarios": 8,
+  "identities": [
+    "Daniel",
+    "Carlos",
+    "Marcus",
+    "Margaret",
+    "Priya",
+    "Imani",
+    "Kenji",
+    "MeiLin"
+  ],
+  "sharedMonitorData": true,
+  "stationaryCot": true,
+  "clicks": [
+    {
+      "name": "First aid cabinet",
+      "selected": "First aid cabinet",
+      "continued": true
+    },
+    {
+      "name": "Illustrative blood line",
+      "selected": "Illustrative blood line",
+      "continued": true
+    },
+    {
+      "name": "Patient monitor",
+      "selected": "Patient monitor",
+      "continued": true
+    },
+    {
+      "name": "Compact patient scanner",
+      "selected": "Compact patient scanner",
+      "continued": true
+    }
+  ],
+  "clearanceSamples": 9,
+  "simulationUnchanged": {
+    "PatientSimulation": true,
+    "PatientScenarioManager": true,
+    "PatientCycleScheduler": true,
+    "EmergencyResponse": true
+  },
+  "errors": [],
+  "scope": "QA stage selection and recorded screenshots; not 12 naturally timed cycles"
+}

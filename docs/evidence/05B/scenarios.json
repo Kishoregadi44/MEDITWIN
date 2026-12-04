@@ -1,0 +1,2751 @@
+{
+  "results": [
+    {
+      "emergency": null,
+      "profile": {
+        "key": "road",
+        "name": "Road traffic accident",
+        "age": 34,
+        "cause": "Fictional road collision",
+        "category": "Road traffic accident",
+        "condition": "External trauma observation",
+        "injuries": [
+          "forehead dressing",
+          "forearm dressing"
+        ],
+        "appearance": {
+          "color": "#487c92",
+          "hair": "#493526"
+        },
+        "initial": {
+          "hr": 106,
+          "spo2": 95,
+          "systolic": 108,
+          "diastolic": 70,
+          "rr": 23,
+          "temperature": 36.7
+        },
+        "scan": "Trauma illustration: forehead and forearm dressing locations; no diagnostic imaging.",
+        "plan": "Trauma assessment, dressing and support representations; continuous observation.",
+        "equipment": [
+          "Patient monitor",
+          "Blood pressure",
+          "Pulse oximeter"
+        ],
+        "recovery": "Illustrative trend toward baseline; not a predicted outcome",
+        "schedule": {
+          "cycle": 0,
+          "completedCycles": 0,
+          "emergency": false,
+          "mode": "NORMAL",
+          "normalIndex": 0,
+          "emergencyIndex": 0,
+          "normalInterval": 2,
+          "emergencyProfile": null
+        },
+        "emergency": null,
+        "id": "SIM-0001",
+        "label": "Fictional patient 01",
+        "number": 1
+      },
+      "stage": "PATIENT_DATA_INITIALISATION",
+      "index": 5,
+      "progress": 0.7499500000000019,
+      "cycle": 0,
+      "elapsed": 15.499900000000004,
+      "scan": 0,
+      "alert": false,
+      "active": false,
+      "dataVisible": true,
+      "interior": true,
+      "vitals": {
+        "hr": 106,
+        "spo2": 95,
+        "systolic": 108,
+        "diastolic": 70,
+        "rr": 23,
+        "temperature": 36.7
+      },
+      "models": [
+        "Ambulance",
+        "Patient",
+        "Paramedic",
+        "StationaryStretcher",
+        "monitor_surgical_a01",
+        "defibrillator_a01",
+        "lung_ventilation_artificial_a01",
+        "pump_infusion_a01",
+        "Oxygen",
+        "Suction",
+        "BloodPressure",
+        "PulseOximeter",
+        "Accessories",
+        "Mounts"
+      ],
+      "selection": null,
+      "bed": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "patientTransferPrototype": false,
+      "measurements": {
+        "body": {
+          "length": 6.537002922416722,
+          "width": 2.254032032576267,
+          "height": 2.5657863690566765
+        },
+        "openDoors": {
+          "length": 6.794828157450778,
+          "width": 3.1028837172925416,
+          "height": 2.5657863690566765
+        },
+        "wholeAsset": {
+          "length": 8.226468221285025,
+          "width": 3.8747790941037663,
+          "height": 2.5657863690566765
+        },
+        "included": [
+          "Ambulance_Body_Ambulance_Body_0002",
+          "Ambulance_Box_Interior_Ambulance_Box_Interior_0002",
+          "Ambulance_Details_Ambulance_Details_0002",
+          "Ambulance_Interior_Ambulance_Interior_0002",
+          "Ambulance_Interior_SteeringWheel_Ambulance_Interior_0002",
+          "Ambulance_Wheels_BL_Ambulance_Wheels_0002",
+          "Ambulance_Wheels_BR_Ambulance_Wheels_0002",
+          "Ambulance_Wheels_FL_Ambulance_Wheels_0002",
+          "Ambulance_Wheels_FR_Ambulance_Wheels_0002",
+          "Ambulance_Windows_Ambulance_Windows_0002"
+        ],
+        "excluded": [
+          "Stretcher_Stretcher_0002"
+        ],
+        "method": "World-space vertex bounds after cabin-frame normalization; X width, Y height, Z length. Vehicle body excludes separately named Door meshes and the source Stretcher. Open-door bounds include doors but exclude Stretcher. Surroundings and Phase 2 equipment excluded. GLB meter convention; no additional arbitrary scale."
+      },
+      "character": {
+        "name": "Daniel",
+        "scenario": "road",
+        "scale": 0.8781915494621808,
+        "bounds": {
+          "min": [
+            -0.53,
+            1.55,
+            -3.306329447531962
+          ],
+          "max": [
+            0.16999999999999998,
+            1.870542214679813,
+            -1.75
+          ]
+        },
+        "skins": 0,
+        "clips": [],
+        "staticRest": true
+      },
+      "patientLoading": false,
+      "appearance": "road",
+      "injuries": [
+        {
+          "name": "Forehead dressing",
+          "attached": true,
+          "surface": "base",
+          "point": [
+            -0.17999999999999997,
+            1.8631591679804131,
+            -1.8589430613272373
+          ],
+          "surfaceSamples": 625,
+          "totalSamples": 625
+        },
+        {
+          "name": "Forearm dressing",
+          "attached": true,
+          "surface": "lie_man_bodymale_casualsuit03",
+          "point": [
+            0.08499999999999996,
+            1.7010333269893336,
+            -2.3725317790127853
+          ],
+          "surfaceSamples": 507,
+          "totalSamples": 625
+        }
+      ],
+      "patientMatrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "scannerQA": {
+        "patientBounds": {
+          "min": [
+            -0.53,
+            1.55,
+            -3.306329447531962
+          ],
+          "max": [
+            0.16999999999999998,
+            1.870542214679813,
+            -1.75
+          ]
+        },
+        "start": -3.306329447531962,
+        "end": -1.75,
+        "position": -3.306329447531962,
+        "beamVisible": false,
+        "lightIntensity": 0,
+        "ledIntensity": 0.08,
+        "anatomyVisible": false,
+        "region": "Head / forearm trauma",
+        "status": "STANDBY"
+      },
+      "scannerPosition": [
+        0,
+        0,
+        -3.306329447531962
+      ],
+      "armAngles": [
+        [
+          0,
+          3.141592653589793,
+          0
+        ],
+        [
+          0,
+          3.141592653589793,
+          0
+        ]
+      ],
+      "armBounds": [
+        {
+          "min": [
+            -0.6550000017881393,
+            1.9800000008940697,
+            -2.200000000745058
+          ],
+          "max": [
+            -0.4329999992996454,
+            2.074000001847744,
+            -2.099999999254942
+          ]
+        },
+        {
+          "min": [
+            -0.6550000017881393,
+            1.9800000008940697,
+            -3.0000000007450582
+          ],
+          "max": [
+            -0.4329999992996454,
+            2.074000001847744,
+            -2.899999999254942
+          ]
+        }
+      ],
+      "paramedicHead": [
+        -0.06212931498885155,
+        1.5103868378218976e-8,
+        -2.7918081180189347e-9,
+        0.9980681538581848
+      ],
+      "sensorActivity": 0.75,
+      "compactDisplays": [
+        {
+          "kind": "BP",
+          "values": {
+            "hr": 106,
+            "spo2": 95,
+            "systolic": 108,
+            "diastolic": 70,
+            "rr": 23,
+            "temperature": 36.7
+          }
+        },
+        {
+          "kind": "SpO2",
+          "values": {
+            "hr": 106,
+            "spo2": 95,
+            "systolic": 108,
+            "diastolic": 70,
+            "rr": 23,
+            "temperature": 36.7
+          }
+        }
+      ],
+      "memory": {
+        "geometries": 413,
+        "textures": 177
+      },
+      "drawCalls": 326,
+      "triangles": 652632,
+      "fps": 4.7478549869433975,
+      "mainDisplay": {
+        "hr": 106,
+        "spo2": 95,
+        "systolic": 108,
+        "diastolic": 70,
+        "rr": 23,
+        "temperature": 36.7
+      },
+      "anatomy": {
+        "hr": 106,
+        "spo2": 95,
+        "systolic": 108,
+        "diastolic": 70,
+        "rr": 23,
+        "temperature": 36.7
+      },
+      "scanCheck": {
+        "scanner": {
+          "patientBounds": {
+            "min": [
+              -0.53,
+              1.55,
+              -3.306329447531962
+            ],
+            "max": [
+              0.16999999999999998,
+              1.870542214679813,
+              -1.75
+            ]
+          },
+          "start": -3.306329447531962,
+          "end": -1.75,
+          "position": -2.392024805343122,
+          "beamVisible": true,
+          "lightIntensity": 0.055,
+          "ledIntensity": 1.78,
+          "anatomyVisible": true,
+          "region": "Head / forearm trauma",
+          "status": "SCANNING"
+        },
+        "character": "Daniel",
+        "main": {
+          "hr": 107,
+          "spo2": 95,
+          "systolic": 107,
+          "diastolic": 69,
+          "rr": 24,
+          "temperature": 36.8
+        },
+        "anatomy": {
+          "hr": 107,
+          "spo2": 95,
+          "systolic": 107,
+          "diastolic": 69,
+          "rr": 24,
+          "temperature": 36.8
+        }
+      }
+    },
+    {
+      "emergency": null,
+      "profile": {
+        "key": "cardiac",
+        "name": "Chest pain / suspected cardiac emergency",
+        "age": 58,
+        "cause": "Fictional chest discomfort",
+        "category": "Chest pain / suspected cardiac emergency",
+        "condition": "Cardiac assessment illustration; no confirmed diagnosis",
+        "injuries": [],
+        "appearance": {
+          "color": "#9f5365",
+          "hair": "#88847e"
+        },
+        "initial": {
+          "hr": 104,
+          "spo2": 96,
+          "systolic": 148,
+          "diastolic": 92,
+          "rr": 22,
+          "temperature": 36.8
+        },
+        "scan": "Cardiac assessment illustration; rhythm trace is synthetic, not a diagnosis.",
+        "plan": "Cardiac-monitor and ECG-style display; paramedic observation.",
+        "equipment": [
+          "Patient monitor",
+          "Defibrillator",
+          "Blood pressure",
+          "Pulse oximeter"
+        ],
+        "recovery": "Illustrative trend toward baseline; not a predicted outcome",
+        "schedule": {
+          "cycle": 1,
+          "completedCycles": 1,
+          "emergency": false,
+          "mode": "NORMAL",
+          "normalIndex": 1,
+          "emergencyIndex": 0,
+          "normalInterval": 2,
+          "emergencyProfile": null
+        },
+        "emergency": null,
+        "id": "SIM-0002",
+        "label": "Fictional patient 02",
+        "number": 2
+      },
+      "stage": "PATIENT_DATA_INITIALISATION",
+      "index": 5,
+      "progress": 0.8585499999999939,
+      "cycle": 1,
+      "elapsed": 71.71709999999999,
+      "scan": 0,
+      "alert": false,
+      "active": false,
+      "dataVisible": true,
+      "interior": true,
+      "vitals": {
+        "hr": 104,
+        "spo2": 96,
+        "systolic": 148,
+        "diastolic": 92,
+        "rr": 22,
+        "temperature": 36.8
+      },
+      "models": [
+        "Ambulance",
+        "Patient",
+        "Paramedic",
+        "StationaryStretcher",
+        "monitor_surgical_a01",
+        "defibrillator_a01",
+        "lung_ventilation_artificial_a01",
+        "pump_infusion_a01",
+        "Oxygen",
+        "Suction",
+        "BloodPressure",
+        "PulseOximeter",
+        "Accessories",
+        "Mounts"
+      ],
+      "selection": null,
+      "bed": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "patientTransferPrototype": false,
+      "measurements": {
+        "body": {
+          "length": 6.537002922416722,
+          "width": 2.254032032576267,
+          "height": 2.5657863690566765
+        },
+        "openDoors": {
+          "length": 6.794828157450778,
+          "width": 3.1028837172925416,
+          "height": 2.5657863690566765
+        },
+        "wholeAsset": {
+          "length": 8.226468221285025,
+          "width": 3.8747790941037663,
+          "height": 2.5657863690566765
+        },
+        "included": [
+          "Ambulance_Body_Ambulance_Body_0002",
+          "Ambulance_Box_Interior_Ambulance_Box_Interior_0002",
+          "Ambulance_Details_Ambulance_Details_0002",
+          "Ambulance_Interior_Ambulance_Interior_0002",
+          "Ambulance_Interior_SteeringWheel_Ambulance_Interior_0002",
+          "Ambulance_Wheels_BL_Ambulance_Wheels_0002",
+          "Ambulance_Wheels_BR_Ambulance_Wheels_0002",
+          "Ambulance_Wheels_FL_Ambulance_Wheels_0002",
+          "Ambulance_Wheels_FR_Ambulance_Wheels_0002",
+          "Ambulance_Windows_Ambulance_Windows_0002"
+        ],
+        "excluded": [
+          "Stretcher_Stretcher_0002"
+        ],
+        "method": "World-space vertex bounds after cabin-frame normalization; X width, Y height, Z length. Vehicle body excludes separately named Door meshes and the source Stretcher. Open-door bounds include doors but exclude Stretcher. Surroundings and Phase 2 equipment excluded. GLB meter convention; no additional arbitrary scale."
+      },
+      "character": {
+        "name": "Carlos",
+        "scenario": "cardiac",
+        "scale": 0.9222302499076809,
+        "bounds": {
+          "min": [
+            -0.53,
+            1.55,
+            -3.3579302267517814
+          ],
+          "max": [
+            0.16999999999999998,
+            1.8782176410489517,
+            -1.75
+          ]
+        },
+        "skins": 0,
+        "clips": [],
+        "staticRest": true
+      },
+      "patientLoading": false,
+      "appearance": "cardiac",
+      "injuries": [],
+      "patientMatrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "scannerQA": {
+        "patientBounds": {
+          "min": [
+            -0.53,
+            1.55,
+            -3.3579302267517814
+          ],
+          "max": [
+            0.16999999999999998,
+            1.8782176410489517,
+            -1.75
+          ]
+        },
+        "start": -3.3579302267517814,
+        "end": -1.75,
+        "position": -3.3579302267517814,
+        "beamVisible": false,
+        "lightIntensity": 0,
+        "ledIntensity": 0.08,
+        "anatomyVisible": false,
+        "region": "Cardiac observation",
+        "status": "STANDBY"
+      },
+      "scannerPosition": [
+        0,
+        0,
+        -3.3579302267517814
+      ],
+      "armAngles": [
+        [
+          0,
+          3.141592653589793,
+          0
+        ],
+        [
+          0,
+          3.141592653589793,
+          0
+        ]
+      ],
+      "armBounds": [
+        {
+          "min": [
+            -0.6550000017881393,
+            1.9800000008940697,
+            -2.200000000745058
+          ],
+          "max": [
+            -0.4329999992996454,
+            2.074000001847744,
+            -2.099999999254942
+          ]
+        },
+        {
+          "min": [
+            -0.6550000017881393,
+            1.9800000008940697,
+            -3.0000000007450582
+          ],
+          "max": [
+            -0.4329999992996454,
+            2.074000001847744,
+            -2.899999999254942
+          ]
+        }
+      ],
+      "paramedicHead": [
+        -0.06212931498885155,
+        1.5103868378218976e-8,
+        -2.7918081180189347e-9,
+        0.9980681538581848
+      ],
+      "sensorActivity": 0.75,
+      "compactDisplays": [
+        {
+          "kind": "BP",
+          "values": {
+            "hr": 104,
+            "spo2": 96,
+            "systolic": 148,
+            "diastolic": 92,
+            "rr": 22,
+            "temperature": 36.8
+          }
+        },
+        {
+          "kind": "SpO2",
+          "values": {
+            "hr": 104,
+            "spo2": 96,
+            "systolic": 148,
+            "diastolic": 92,
+            "rr": 22,
+            "temperature": 36.8
+          }
+        }
+      ],
+      "memory": {
+        "geometries": 411,
+        "textures": 175
+      },
+      "drawCalls": 322,
+      "triangles": 648496,
+      "fps": 17.71479185119574,
+      "mainDisplay": {
+        "hr": 104,
+        "spo2": 96,
+        "systolic": 148,
+        "diastolic": 92,
+        "rr": 22,
+        "temperature": 36.8
+      },
+      "anatomy": {
+        "hr": 104,
+        "spo2": 96,
+        "systolic": 148,
+        "diastolic": 92,
+        "rr": 22,
+        "temperature": 36.8
+      },
+      "scanCheck": {
+        "scanner": {
+          "patientBounds": {
+            "min": [
+              -0.53,
+              1.55,
+              -3.3579302267517814
+            ],
+            "max": [
+              0.16999999999999998,
+              1.8782176410489517,
+              -1.75
+            ]
+          },
+          "start": -3.3579302267517814,
+          "end": -1.75,
+          "position": -2.364651428303708,
+          "beamVisible": true,
+          "lightIntensity": 0.055,
+          "ledIntensity": 1.78,
+          "anatomyVisible": true,
+          "region": "Cardiac observation",
+          "status": "SCANNING"
+        },
+        "character": "Carlos",
+        "main": {
+          "hr": 104,
+          "spo2": 96,
+          "systolic": 147,
+          "diastolic": 91,
+          "rr": 23,
+          "temperature": 36.9
+        },
+        "anatomy": {
+          "hr": 104,
+          "spo2": 96,
+          "systolic": 147,
+          "diastolic": 91,
+          "rr": 23,
+          "temperature": 36.9
+        }
+      }
+    },
+    {
+      "emergency": null,
+      "profile": {
+        "key": "respiratory",
+        "name": "Breathing difficulty",
+        "age": 43,
+        "cause": "Fictional shortness of breath",
+        "category": "Breathing difficulty",
+        "condition": "Respiratory observation",
+        "injuries": [],
+        "appearance": {
+          "color": "#438c7c",
+          "hair": "#302821"
+        },
+        "initial": {
+          "hr": 110,
+          "spo2": 89,
+          "systolic": 126,
+          "diastolic": 82,
+          "rr": 29,
+          "temperature": 37.1
+        },
+        "scan": "Respiratory illustration highlights the lung region; not a clinical scan.",
+        "plan": "Respiratory monitoring, illustrative oxygen and ventilator status.",
+        "equipment": [
+          "Patient monitor",
+          "Oxygen",
+          "Ventilator",
+          "Pulse oximeter"
+        ],
+        "recovery": "Illustrative trend toward baseline; not a predicted outcome",
+        "schedule": {
+          "cycle": 3,
+          "completedCycles": 3,
+          "emergency": false,
+          "mode": "NORMAL",
+          "normalIndex": 2,
+          "emergencyIndex": 1,
+          "normalInterval": 3,
+          "emergencyProfile": null
+        },
+        "emergency": null,
+        "id": "SIM-0004",
+        "label": "Fictional patient 04",
+        "number": 3
+      },
+      "stage": "PATIENT_DATA_INITIALISATION",
+      "index": 5,
+      "progress": 0.8622999999999479,
+      "cycle": 3,
+      "elapsed": 183.7245999999999,
+      "scan": 0,
+      "alert": true,
+      "active": false,
+      "dataVisible": true,
+      "interior": true,
+      "vitals": {
+        "hr": 110,
+        "spo2": 89,
+        "systolic": 126,
+        "diastolic": 82,
+        "rr": 29,
+        "temperature": 37.1
+      },
+      "models": [
+        "Ambulance",
+        "Patient",
+        "Paramedic",
+        "StationaryStretcher",
+        "monitor_surgical_a01",
+        "defibrillator_a01",
+        "lung_ventilation_artificial_a01",
+        "pump_infusion_a01",
+        "Oxygen",
+        "Suction",
+        "BloodPressure",
+        "PulseOximeter",
+        "Accessories",
+        "Mounts"
+      ],
+      "selection": null,
+      "bed": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "patientTransferPrototype": false,
+      "measurements": {
+        "body": {
+          "length": 6.537002922416722,
+          "width": 2.254032032576267,
+          "height": 2.5657863690566765
+        },
+        "openDoors": {
+          "length": 6.794828157450778,
+          "width": 3.1028837172925416,
+          "height": 2.5657863690566765
+        },
+        "wholeAsset": {
+          "length": 8.226468221285025,
+          "width": 3.8747790941037663,
+          "height": 2.5657863690566765
+        },
+        "included": [
+          "Ambulance_Body_Ambulance_Body_0002",
+          "Ambulance_Box_Interior_Ambulance_Box_Interior_0002",
+          "Ambulance_Details_Ambulance_Details_0002",
+          "Ambulance_Interior_Ambulance_Interior_0002",
+          "Ambulance_Interior_SteeringWheel_Ambulance_Interior_0002",
+          "Ambulance_Wheels_BL_Ambulance_Wheels_0002",
+          "Ambulance_Wheels_BR_Ambulance_Wheels_0002",
+          "Ambulance_Wheels_FL_Ambulance_Wheels_0002",
+          "Ambulance_Wheels_FR_Ambulance_Wheels_0002",
+          "Ambulance_Windows_Ambulance_Windows_0002"
+        ],
+        "excluded": [
+          "Stretcher_Stretcher_0002"
+        ],
+        "method": "World-space vertex bounds after cabin-frame normalization; X width, Y height, Z length. Vehicle body excludes separately named Door meshes and the source Stretcher. Open-door bounds include doors but exclude Stretcher. Surroundings and Phase 2 equipment excluded. GLB meter convention; no additional arbitrary scale."
+      },
+      "character": {
+        "name": "Marcus",
+        "scenario": "respiratory",
+        "scale": 0.870293662434909,
+        "bounds": {
+          "min": [
+            -0.5299999999999999,
+            1.55,
+            -3.324453618528348
+          ],
+          "max": [
+            0.16999999999999996,
+            1.8866081060730637,
+            -1.75
+          ]
+        },
+        "skins": 0,
+        "clips": [],
+        "staticRest": true
+      },
+      "patientLoading": false,
+      "appearance": "respiratory",
+      "injuries": [],
+      "patientMatrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "scannerQA": {
+        "patientBounds": {
+          "min": [
+            -0.5299999999999999,
+            1.55,
+            -3.324453618528348
+          ],
+          "max": [
+            0.16999999999999996,
+            1.8866081060730637,
+            -1.75
+          ]
+        },
+        "start": -3.324453618528348,
+        "end": -1.75,
+        "position": -3.324453618528348,
+        "beamVisible": false,
+        "lightIntensity": 0,
+        "ledIntensity": 0.08,
+        "anatomyVisible": false,
+        "region": "Lung observation",
+        "status": "STANDBY"
+      },
+      "scannerPosition": [
+        0,
+        0,
+        -3.324453618528348
+      ],
+      "armAngles": [
+        [
+          0,
+          3.141592653589793,
+          0
+        ],
+        [
+          0,
+          3.141592653589793,
+          0
+        ]
+      ],
+      "armBounds": [
+        {
+          "min": [
+            -0.6550000017881393,
+            1.9800000008940697,
+            -2.200000000745058
+          ],
+          "max": [
+            -0.4329999992996454,
+            2.074000001847744,
+            -2.099999999254942
+          ]
+        },
+        {
+          "min": [
+            -0.6550000017881393,
+            1.9800000008940697,
+            -3.0000000007450582
+          ],
+          "max": [
+            -0.4329999992996454,
+            2.074000001847744,
+            -2.899999999254942
+          ]
+        }
+      ],
+      "paramedicHead": [
+        -0.06212931498885155,
+        1.5103868378218976e-8,
+        -2.7918081180189347e-9,
+        0.9980681538581848
+      ],
+      "sensorActivity": 0.75,
+      "compactDisplays": [
+        {
+          "kind": "BP",
+          "values": {
+            "hr": 110,
+            "spo2": 89,
+            "systolic": 126,
+            "diastolic": 82,
+            "rr": 29,
+            "temperature": 37.1
+          }
+        },
+        {
+          "kind": "SpO2",
+          "values": {
+            "hr": 110,
+            "spo2": 89,
+            "systolic": 126,
+            "diastolic": 82,
+            "rr": 29,
+            "temperature": 37.1
+          }
+        }
+      ],
+      "memory": {
+        "geometries": 411,
+        "textures": 175
+      },
+      "drawCalls": 322,
+      "triangles": 657424,
+      "fps": 22.089896273530563,
+      "mainDisplay": {
+        "hr": 110,
+        "spo2": 89,
+        "systolic": 126,
+        "diastolic": 82,
+        "rr": 29,
+        "temperature": 37.1
+      },
+      "anatomy": {
+        "hr": 110,
+        "spo2": 89,
+        "systolic": 126,
+        "diastolic": 82,
+        "rr": 29,
+        "temperature": 37.1
+      },
+      "scanCheck": {
+        "scanner": {
+          "patientBounds": {
+            "min": [
+              -0.5299999999999999,
+              1.55,
+              -3.324453618528348
+            ],
+            "max": [
+              0.16999999999999996,
+              1.8866081060730637,
+              -1.75
+            ]
+          },
+          "start": -3.324453618528348,
+          "end": -1.75,
+          "position": -2.3503194840746486,
+          "beamVisible": true,
+          "lightIntensity": 0.055,
+          "ledIntensity": 1.78,
+          "anatomyVisible": true,
+          "region": "Lung observation",
+          "status": "SCANNING"
+        },
+        "character": "Marcus",
+        "main": {
+          "hr": 110,
+          "spo2": 89,
+          "systolic": 125,
+          "diastolic": 81,
+          "rr": 30,
+          "temperature": 37.2
+        },
+        "anatomy": {
+          "hr": 110,
+          "spo2": 89,
+          "systolic": 125,
+          "diastolic": 81,
+          "rr": 30,
+          "temperature": 37.2
+        }
+      }
+    },
+    {
+      "emergency": null,
+      "profile": {
+        "key": "fall",
+        "name": "Fall injury",
+        "age": 66,
+        "cause": "Fictional household fall",
+        "category": "Fall injury",
+        "condition": "Limb injury observation",
+        "injuries": [
+          "left knee padded support",
+          "elbow abrasion dressing"
+        ],
+        "appearance": {
+          "color": "#b28a4b",
+          "hair": "#aaa39b"
+        },
+        "initial": {
+          "hr": 94,
+          "spo2": 97,
+          "systolic": 132,
+          "diastolic": 84,
+          "rr": 20,
+          "temperature": 36.6
+        },
+        "scan": "Musculoskeletal illustration identifies the supported left knee; no fracture diagnosis.",
+        "plan": "Injury assessment, padded support representation and monitoring.",
+        "equipment": [
+          "Patient monitor",
+          "Blood pressure",
+          "Pulse oximeter"
+        ],
+        "recovery": "Illustrative trend toward baseline; not a predicted outcome",
+        "schedule": {
+          "cycle": 4,
+          "completedCycles": 4,
+          "emergency": false,
+          "mode": "NORMAL",
+          "normalIndex": 3,
+          "emergencyIndex": 1,
+          "normalInterval": 3,
+          "emergencyProfile": null
+        },
+        "emergency": null,
+        "id": "SIM-0005",
+        "label": "Fictional patient 05",
+        "number": 4
+      },
+      "stage": "PATIENT_DATA_INITIALISATION",
+      "index": 5,
+      "progress": 0.875049999999959,
+      "cycle": 4,
+      "elapsed": 239.75009999999992,
+      "scan": 0,
+      "alert": false,
+      "active": false,
+      "dataVisible": true,
+      "interior": true,
+      "vitals": {
+        "hr": 94,
+        "spo2": 97,
+        "systolic": 132,
+        "diastolic": 84,
+        "rr": 20,
+        "temperature": 36.6
+      },
+      "models": [
+        "Ambulance",
+        "Patient",
+        "Paramedic",
+        "StationaryStretcher",
+        "monitor_surgical_a01",
+        "defibrillator_a01",
+        "lung_ventilation_artificial_a01",
+        "pump_infusion_a01",
+        "Oxygen",
+        "Suction",
+        "BloodPressure",
+        "PulseOximeter",
+        "Accessories",
+        "Mounts"
+      ],
+      "selection": null,
+      "bed": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "patientTransferPrototype": false,
+      "measurements": {
+        "body": {
+          "length": 6.537002922416722,
+          "width": 2.254032032576267,
+          "height": 2.5657863690566765
+        },
+        "openDoors": {
+          "length": 6.794828157450778,
+          "width": 3.1028837172925416,
+          "height": 2.5657863690566765
+        },
+        "wholeAsset": {
+          "length": 8.226468221285025,
+          "width": 3.8747790941037663,
+          "height": 2.5657863690566765
+        },
+        "included": [
+          "Ambulance_Body_Ambulance_Body_0002",
+          "Ambulance_Box_Interior_Ambulance_Box_Interior_0002",
+          "Ambulance_Details_Ambulance_Details_0002",
+          "Ambulance_Interior_Ambulance_Interior_0002",
+          "Ambulance_Interior_SteeringWheel_Ambulance_Interior_0002",
+          "Ambulance_Wheels_BL_Ambulance_Wheels_0002",
+          "Ambulance_Wheels_BR_Ambulance_Wheels_0002",
+          "Ambulance_Wheels_FL_Ambulance_Wheels_0002",
+          "Ambulance_Wheels_FR_Ambulance_Wheels_0002",
+          "Ambulance_Windows_Ambulance_Windows_0002"
+        ],
+        "excluded": [
+          "Stretcher_Stretcher_0002"
+        ],
+        "method": "World-space vertex bounds after cabin-frame normalization; X width, Y height, Z length. Vehicle body excludes separately named Door meshes and the source Stretcher. Open-door bounds include doors but exclude Stretcher. Surroundings and Phase 2 equipment excluded. GLB meter convention; no additional arbitrary scale."
+      },
+      "character": {
+        "name": "Margaret",
+        "scenario": "fall",
+        "scale": 1,
+        "bounds": {
+          "min": [
+            -0.5070959556102753,
+            1.55,
+            -3.3270824563132924
+          ],
+          "max": [
+            0.14709595561027536,
+            1.891171982542638,
+            -1.75
+          ]
+        },
+        "skins": 0,
+        "clips": [],
+        "staticRest": true
+      },
+      "patientLoading": false,
+      "appearance": "fall",
+      "injuries": [
+        {
+          "name": "Left knee padded support",
+          "attached": true,
+          "surface": "lie_margaret_bodyfemale_casualsuit01",
+          "point": [
+            -0.3399999999999999,
+            1.7064285144847144,
+            -2.853957719419305
+          ],
+          "surfaceSamples": 342,
+          "totalSamples": 625
+        },
+        {
+          "name": "Elbow abrasion dressing",
+          "attached": true,
+          "surface": "base",
+          "point": [
+            0.022095955610275386,
+            1.7158649787788525,
+            -2.2862080351465197
+          ],
+          "surfaceSamples": 404,
+          "totalSamples": 625
+        }
+      ],
+      "patientMatrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "scannerQA": {
+        "patientBounds": {
+          "min": [
+            -0.5070959556102753,
+            1.55,
+            -3.3270824563132924
+          ],
+          "max": [
+            0.14709595561027536,
+            1.891171982542638,
+            -1.75
+          ]
+        },
+        "start": -3.3270824563132924,
+        "end": -1.75,
+        "position": -3.3270824563132924,
+        "beamVisible": false,
+        "lightIntensity": 0,
+        "ledIntensity": 0.08,
+        "anatomyVisible": false,
+        "region": "Left knee support",
+        "status": "STANDBY"
+      },
+      "scannerPosition": [
+        0,
+        0,
+        -3.3270824563132924
+      ],
+      "armAngles": [
+        [
+          0,
+          3.141592653589793,
+          0
+        ],
+        [
+          0,
+          3.141592653589793,
+          0
+        ]
+      ],
+      "armBounds": [
+        {
+          "min": [
+            -0.6550000017881393,
+            1.9800000008940697,
+            -2.200000000745058
+          ],
+          "max": [
+            -0.4329999992996454,
+            2.074000001847744,
+            -2.099999999254942
+          ]
+        },
+        {
+          "min": [
+            -0.6550000017881393,
+            1.9800000008940697,
+            -3.0000000007450582
+          ],
+          "max": [
+            -0.4329999992996454,
+            2.074000001847744,
+            -2.899999999254942
+          ]
+        }
+      ],
+      "paramedicHead": [
+        -0.06212931498885155,
+        1.5103868378218976e-8,
+        -2.7918081180189347e-9,
+        0.9980681538581848
+      ],
+      "sensorActivity": 0.75,
+      "compactDisplays": [
+        {
+          "kind": "BP",
+          "values": {
+            "hr": 94,
+            "spo2": 97,
+            "systolic": 132,
+            "diastolic": 84,
+            "rr": 20,
+            "temperature": 36.6
+          }
+        },
+        {
+          "kind": "SpO2",
+          "values": {
+            "hr": 94,
+            "spo2": 97,
+            "systolic": 132,
+            "diastolic": 84,
+            "rr": 20,
+            "temperature": 36.6
+          }
+        }
+      ],
+      "memory": {
+        "geometries": 413,
+        "textures": 176
+      },
+      "drawCalls": 326,
+      "triangles": 650166,
+      "fps": 4.496605063177306,
+      "mainDisplay": {
+        "hr": 94,
+        "spo2": 97,
+        "systolic": 132,
+        "diastolic": 84,
+        "rr": 20,
+        "temperature": 36.6
+      },
+      "anatomy": {
+        "hr": 94,
+        "spo2": 97,
+        "systolic": 132,
+        "diastolic": 84,
+        "rr": 20,
+        "temperature": 36.6
+      },
+      "scanCheck": {
+        "scanner": {
+          "patientBounds": {
+            "min": [
+              -0.5070959556102753,
+              1.55,
+              -3.3270824563132924
+            ],
+            "max": [
+              0.14709595561027536,
+              1.891171982542638,
+              -1.75
+            ]
+          },
+          "start": -3.3270824563132924,
+          "end": -1.75,
+          "position": -2.3446586536836547,
+          "beamVisible": true,
+          "lightIntensity": 0.055,
+          "ledIntensity": 1.78,
+          "anatomyVisible": true,
+          "region": "Left knee support",
+          "status": "SCANNING"
+        },
+        "character": "Margaret",
+        "main": {
+          "hr": 94,
+          "spo2": 97,
+          "systolic": 131,
+          "diastolic": 83,
+          "rr": 21,
+          "temperature": 36.7
+        },
+        "anatomy": {
+          "hr": 94,
+          "spo2": 97,
+          "systolic": 131,
+          "diastolic": 83,
+          "rr": 21,
+          "temperature": 36.7
+        }
+      }
+    },
+    {
+      "emergency": null,
+      "profile": {
+        "key": "unconscious",
+        "name": "Unconscious patient",
+        "age": 47,
+        "cause": "Fictional loss of responsiveness",
+        "category": "Unconscious patient",
+        "condition": "Neurological and airway observation; cause undetermined",
+        "injuries": [],
+        "appearance": {
+          "color": "#7067a6",
+          "hair": "#45362d"
+        },
+        "initial": {
+          "hr": 64,
+          "spo2": 92,
+          "systolic": 100,
+          "diastolic": 64,
+          "rr": 12,
+          "temperature": 36.4
+        },
+        "scan": "Neurological observation illustration; no cause or diagnosis inferred.",
+        "plan": "Continuous monitoring, airway-status demonstration and paramedic observation.",
+        "equipment": [
+          "Patient monitor",
+          "Oxygen",
+          "Pulse oximeter"
+        ],
+        "recovery": "Illustrative trend toward baseline; not a predicted outcome",
+        "schedule": {
+          "cycle": 5,
+          "completedCycles": 5,
+          "emergency": false,
+          "mode": "NORMAL",
+          "normalIndex": 4,
+          "emergencyIndex": 1,
+          "normalInterval": 3,
+          "emergencyProfile": null
+        },
+        "emergency": null,
+        "id": "SIM-0006",
+        "label": "Fictional patient 06",
+        "number": 5
+      },
+      "stage": "PATIENT_DATA_INITIALISATION",
+      "index": 5,
+      "progress": 0.8167000000000542,
+      "cycle": 5,
+      "elapsed": 295.6334000000001,
+      "scan": 0,
+      "alert": true,
+      "active": false,
+      "dataVisible": true,
+      "interior": true,
+      "vitals": {
+        "hr": 64,
+        "spo2": 92,
+        "systolic": 100,
+        "diastolic": 64,
+        "rr": 12,
+        "temperature": 36.4
+      },
+      "models": [
+        "Ambulance",
+        "Patient",
+        "Paramedic",
+        "StationaryStretcher",
+        "monitor_surgical_a01",
+        "defibrillator_a01",
+        "lung_ventilation_artificial_a01",
+        "pump_infusion_a01",
+        "Oxygen",
+        "Suction",
+        "BloodPressure",
+        "PulseOximeter",
+        "Accessories",
+        "Mounts"
+      ],
+      "selection": null,
+      "bed": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "patientTransferPrototype": false,
+      "measurements": {
+        "body": {
+          "length": 6.537002922416722,
+          "width": 2.254032032576267,
+          "height": 2.5657863690566765
+        },
+        "openDoors": {
+          "length": 6.794828157450778,
+          "width": 3.1028837172925416,
+          "height": 2.5657863690566765
+        },
+        "wholeAsset": {
+          "length": 8.226468221285025,
+          "width": 3.8747790941037663,
+          "height": 2.5657863690566765
+        },
+        "included": [
+          "Ambulance_Body_Ambulance_Body_0002",
+          "Ambulance_Box_Interior_Ambulance_Box_Interior_0002",
+          "Ambulance_Details_Ambulance_Details_0002",
+          "Ambulance_Interior_Ambulance_Interior_0002",
+          "Ambulance_Interior_SteeringWheel_Ambulance_Interior_0002",
+          "Ambulance_Wheels_BL_Ambulance_Wheels_0002",
+          "Ambulance_Wheels_BR_Ambulance_Wheels_0002",
+          "Ambulance_Wheels_FL_Ambulance_Wheels_0002",
+          "Ambulance_Wheels_FR_Ambulance_Wheels_0002",
+          "Ambulance_Windows_Ambulance_Windows_0002"
+        ],
+        "excluded": [
+          "Stretcher_Stretcher_0002"
+        ],
+        "method": "World-space vertex bounds after cabin-frame normalization; X width, Y height, Z length. Vehicle body excludes separately named Door meshes and the source Stretcher. Open-door bounds include doors but exclude Stretcher. Surroundings and Phase 2 equipment excluded. GLB meter convention; no additional arbitrary scale."
+      },
+      "character": {
+        "name": "Priya",
+        "scenario": "unconscious",
+        "scale": 1,
+        "bounds": {
+          "min": [
+            -0.4855813014507294,
+            1.55,
+            -3.24794435912121
+          ],
+          "max": [
+            0.12558130145072946,
+            1.8628690986247505,
+            -1.7500000000000002
+          ]
+        },
+        "skins": 0,
+        "clips": [],
+        "staticRest": true
+      },
+      "patientLoading": false,
+      "appearance": "unconscious",
+      "injuries": [],
+      "patientMatrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "scannerQA": {
+        "patientBounds": {
+          "min": [
+            -0.4855813014507294,
+            1.55,
+            -3.24794435912121
+          ],
+          "max": [
+            0.12558130145072946,
+            1.8628690986247505,
+            -1.7500000000000002
+          ]
+        },
+        "start": -3.24794435912121,
+        "end": -1.7500000000000002,
+        "position": -3.24794435912121,
+        "beamVisible": false,
+        "lightIntensity": 0,
+        "ledIntensity": 0.08,
+        "anatomyVisible": false,
+        "region": "Neurological observation",
+        "status": "STANDBY"
+      },
+      "scannerPosition": [
+        0,
+        0,
+        -3.24794435912121
+      ],
+      "armAngles": [
+        [
+          0,
+          3.141592653589793,
+          0
+        ],
+        [
+          0,
+          3.141592653589793,
+          0
+        ]
+      ],
+      "armBounds": [
+        {
+          "min": [
+            -0.6550000017881393,
+            1.9800000008940697,
+            -2.200000000745058
+          ],
+          "max": [
+            -0.4329999992996454,
+            2.074000001847744,
+            -2.099999999254942
+          ]
+        },
+        {
+          "min": [
+            -0.6550000017881393,
+            1.9800000008940697,
+            -3.0000000007450582
+          ],
+          "max": [
+            -0.4329999992996454,
+            2.074000001847744,
+            -2.899999999254942
+          ]
+        }
+      ],
+      "paramedicHead": [
+        -0.06212931498885155,
+        1.5103868378218976e-8,
+        -2.7918081180189347e-9,
+        0.9980681538581848
+      ],
+      "sensorActivity": 0.75,
+      "compactDisplays": [
+        {
+          "kind": "BP",
+          "values": {
+            "hr": 64,
+            "spo2": 92,
+            "systolic": 100,
+            "diastolic": 64,
+            "rr": 12,
+            "temperature": 36.4
+          }
+        },
+        {
+          "kind": "SpO2",
+          "values": {
+            "hr": 64,
+            "spo2": 92,
+            "systolic": 100,
+            "diastolic": 64,
+            "rr": 12,
+            "temperature": 36.4
+          }
+        }
+      ],
+      "memory": {
+        "geometries": 411,
+        "textures": 175
+      },
+      "drawCalls": 322,
+      "triangles": 652654,
+      "fps": 24.89774141917121,
+      "mainDisplay": {
+        "hr": 64,
+        "spo2": 92,
+        "systolic": 100,
+        "diastolic": 64,
+        "rr": 12,
+        "temperature": 36.4
+      },
+      "anatomy": {
+        "hr": 64,
+        "spo2": 92,
+        "systolic": 100,
+        "diastolic": 64,
+        "rr": 12,
+        "temperature": 36.4
+      },
+      "scanCheck": {
+        "scanner": {
+          "patientBounds": {
+            "min": [
+              -0.4855813014507294,
+              1.55,
+              -3.24794435912121
+            ],
+            "max": [
+              0.12558130145072946,
+              1.8628690986247505,
+              -1.7500000000000002
+            ]
+          },
+          "start": -3.24794435912121,
+          "end": -1.7500000000000002,
+          "position": -2.339834315708435,
+          "beamVisible": true,
+          "lightIntensity": 0.055,
+          "ledIntensity": 1.78,
+          "anatomyVisible": true,
+          "region": "Neurological observation",
+          "status": "SCANNING"
+        },
+        "character": "Priya",
+        "main": {
+          "hr": 64,
+          "spo2": 92,
+          "systolic": 99,
+          "diastolic": 63,
+          "rr": 13,
+          "temperature": 36.5
+        },
+        "anatomy": {
+          "hr": 64,
+          "spo2": 92,
+          "systolic": 99,
+          "diastolic": 63,
+          "rr": 13,
+          "temperature": 36.5
+        }
+      }
+    },
+    {
+      "emergency": null,
+      "profile": {
+        "key": "allergy",
+        "name": "Allergic reaction",
+        "age": 29,
+        "cause": "Fictional reported allergen exposure",
+        "category": "Allergic reaction",
+        "condition": "Allergy observation; no external rash represented",
+        "injuries": [],
+        "appearance": {
+          "color": "#ac7251",
+          "hair": "#5c3a24"
+        },
+        "initial": {
+          "hr": 112,
+          "spo2": 94,
+          "systolic": 104,
+          "diastolic": 68,
+          "rr": 25,
+          "temperature": 37
+        },
+        "scan": "Allergy observation summary; skin graphic is illustrative, not diagnostic.",
+        "plan": "Allergy assessment and continuous observation; no medication administration.",
+        "equipment": [
+          "Patient monitor",
+          "Blood pressure",
+          "Pulse oximeter"
+        ],
+        "recovery": "Illustrative trend toward baseline; not a predicted outcome",
+        "schedule": {
+          "cycle": 7,
+          "completedCycles": 7,
+          "emergency": false,
+          "mode": "NORMAL",
+          "normalIndex": 5,
+          "emergencyIndex": 2,
+          "normalInterval": 2,
+          "emergencyProfile": null
+        },
+        "emergency": null,
+        "id": "SIM-0008",
+        "label": "Fictional patient 08",
+        "number": 6
+      },
+      "stage": "PATIENT_DATA_INITIALISATION",
+      "index": 5,
+      "progress": 0.8582500000000834,
+      "cycle": 7,
+      "elapsed": 407.71650000000017,
+      "scan": 0,
+      "alert": true,
+      "active": false,
+      "dataVisible": true,
+      "interior": true,
+      "vitals": {
+        "hr": 112,
+        "spo2": 94,
+        "systolic": 104,
+        "diastolic": 68,
+        "rr": 25,
+        "temperature": 37
+      },
+      "models": [
+        "Ambulance",
+        "Patient",
+        "Paramedic",
+        "StationaryStretcher",
+        "monitor_surgical_a01",
+        "defibrillator_a01",
+        "lung_ventilation_artificial_a01",
+        "pump_infusion_a01",
+        "Oxygen",
+        "Suction",
+        "BloodPressure",
+        "PulseOximeter",
+        "Accessories",
+        "Mounts"
+      ],
+      "selection": null,
+      "bed": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "patientTransferPrototype": false,
+      "measurements": {
+        "body": {
+          "length": 6.537002922416722,
+          "width": 2.254032032576267,
+          "height": 2.5657863690566765
+        },
+        "openDoors": {
+          "length": 6.794828157450778,
+          "width": 3.1028837172925416,
+          "height": 2.5657863690566765
+        },
+        "wholeAsset": {
+          "length": 8.226468221285025,
+          "width": 3.8747790941037663,
+          "height": 2.5657863690566765
+        },
+        "included": [
+          "Ambulance_Body_Ambulance_Body_0002",
+          "Ambulance_Box_Interior_Ambulance_Box_Interior_0002",
+          "Ambulance_Details_Ambulance_Details_0002",
+          "Ambulance_Interior_Ambulance_Interior_0002",
+          "Ambulance_Interior_SteeringWheel_Ambulance_Interior_0002",
+          "Ambulance_Wheels_BL_Ambulance_Wheels_0002",
+          "Ambulance_Wheels_BR_Ambulance_Wheels_0002",
+          "Ambulance_Wheels_FL_Ambulance_Wheels_0002",
+          "Ambulance_Wheels_FR_Ambulance_Wheels_0002",
+          "Ambulance_Windows_Ambulance_Windows_0002"
+        ],
+        "excluded": [
+          "Stretcher_Stretcher_0002"
+        ],
+        "method": "World-space vertex bounds after cabin-frame normalization; X width, Y height, Z length. Vehicle body excludes separately named Door meshes and the source Stretcher. Open-door bounds include doors but exclude Stretcher. Surroundings and Phase 2 equipment excluded. GLB meter convention; no additional arbitrary scale."
+      },
+      "character": {
+        "name": "Imani",
+        "scenario": "allergy",
+        "scale": 1,
+        "bounds": {
+          "min": [
+            -0.4987334686517716,
+            1.55,
+            -3.2233075443977746
+          ],
+          "max": [
+            0.13873346865177164,
+            1.8762381051548747,
+            -1.75
+          ]
+        },
+        "skins": 0,
+        "clips": [],
+        "staticRest": true
+      },
+      "patientLoading": false,
+      "appearance": "allergy",
+      "injuries": [],
+      "patientMatrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "scannerQA": {
+        "patientBounds": {
+          "min": [
+            -0.4987334686517716,
+            1.55,
+            -3.2233075443977746
+          ],
+          "max": [
+            0.13873346865177164,
+            1.8762381051548747,
+            -1.75
+          ]
+        },
+        "start": -3.2233075443977746,
+        "end": -1.75,
+        "position": -3.2233075443977746,
+        "beamVisible": false,
+        "lightIntensity": 0,
+        "ledIntensity": 0.08,
+        "anatomyVisible": false,
+        "region": "Systemic observation",
+        "status": "STANDBY"
+      },
+      "scannerPosition": [
+        0,
+        0,
+        -3.2233075443977746
+      ],
+      "armAngles": [
+        [
+          0,
+          3.141592653589793,
+          0
+        ],
+        [
+          0,
+          3.141592653589793,
+          0
+        ]
+      ],
+      "armBounds": [
+        {
+          "min": [
+            -0.6550000017881393,
+            1.9800000008940697,
+            -2.200000000745058
+          ],
+          "max": [
+            -0.4329999992996454,
+            2.074000001847744,
+            -2.099999999254942
+          ]
+        },
+        {
+          "min": [
+            -0.6550000017881393,
+            1.9800000008940697,
+            -3.0000000007450582
+          ],
+          "max": [
+            -0.4329999992996454,
+            2.074000001847744,
+            -2.899999999254942
+          ]
+        }
+      ],
+      "paramedicHead": [
+        -0.06212931498885155,
+        1.5103868378218976e-8,
+        -2.7918081180189347e-9,
+        0.9980681538581848
+      ],
+      "sensorActivity": 0.75,
+      "compactDisplays": [
+        {
+          "kind": "BP",
+          "values": {
+            "hr": 112,
+            "spo2": 94,
+            "systolic": 104,
+            "diastolic": 68,
+            "rr": 25,
+            "temperature": 37
+          }
+        },
+        {
+          "kind": "SpO2",
+          "values": {
+            "hr": 112,
+            "spo2": 94,
+            "systolic": 104,
+            "diastolic": 68,
+            "rr": 25,
+            "temperature": 37
+          }
+        }
+      ],
+      "memory": {
+        "geometries": 412,
+        "textures": 175
+      },
+      "drawCalls": 323,
+      "triangles": 651520,
+      "fps": 17.85891457485859,
+      "mainDisplay": {
+        "hr": 112,
+        "spo2": 94,
+        "systolic": 104,
+        "diastolic": 68,
+        "rr": 25,
+        "temperature": 37
+      },
+      "anatomy": {
+        "hr": 112,
+        "spo2": 94,
+        "systolic": 104,
+        "diastolic": 68,
+        "rr": 25,
+        "temperature": 37
+      },
+      "scanCheck": {
+        "scanner": {
+          "patientBounds": {
+            "min": [
+              -0.4987334686517716,
+              1.55,
+              -3.2233075443977746
+            ],
+            "max": [
+              0.13873346865177164,
+              1.8762381051548747,
+              -1.75
+            ]
+          },
+          "start": -3.2233075443977746,
+          "end": -1.75,
+          "position": -2.3117353339902227,
+          "beamVisible": true,
+          "lightIntensity": 0.055,
+          "ledIntensity": 1.78,
+          "anatomyVisible": true,
+          "region": "Systemic observation",
+          "status": "SCANNING"
+        },
+        "character": "Imani",
+        "main": {
+          "hr": 112,
+          "spo2": 94,
+          "systolic": 103,
+          "diastolic": 67,
+          "rr": 26,
+          "temperature": 37.1
+        },
+        "anatomy": {
+          "hr": 112,
+          "spo2": 94,
+          "systolic": 103,
+          "diastolic": 67,
+          "rr": 26,
+          "temperature": 37.1
+        }
+      }
+    },
+    {
+      "emergency": null,
+      "profile": {
+        "key": "fever",
+        "name": "High fever / suspected infection",
+        "age": 39,
+        "cause": "Fictional fever and malaise",
+        "category": "High fever / suspected infection",
+        "condition": "Temperature observation; infection not confirmed",
+        "injuries": [],
+        "appearance": {
+          "color": "#65915b",
+          "hair": "#362921"
+        },
+        "initial": {
+          "hr": 116,
+          "spo2": 96,
+          "systolic": 114,
+          "diastolic": 74,
+          "rr": 24,
+          "temperature": 39.2
+        },
+        "scan": "Temperature trend illustration; does not establish infection.",
+        "plan": "Temperature and vital-sign monitoring with paramedic observation.",
+        "equipment": [
+          "Patient monitor",
+          "Blood pressure",
+          "Pulse oximeter"
+        ],
+        "recovery": "Illustrative trend toward baseline; not a predicted outcome",
+        "schedule": {
+          "cycle": 8,
+          "completedCycles": 8,
+          "emergency": false,
+          "mode": "NORMAL",
+          "normalIndex": 6,
+          "emergencyIndex": 2,
+          "normalInterval": 2,
+          "emergencyProfile": null
+        },
+        "emergency": null,
+        "id": "SIM-0009",
+        "label": "Fictional patient 09",
+        "number": 7
+      },
+      "stage": "PATIENT_DATA_INITIALISATION",
+      "index": 5,
+      "progress": 0.8042000000000655,
+      "cycle": 8,
+      "elapsed": 463.60840000000013,
+      "scan": 0,
+      "alert": true,
+      "active": false,
+      "dataVisible": true,
+      "interior": true,
+      "vitals": {
+        "hr": 116,
+        "spo2": 96,
+        "systolic": 114,
+        "diastolic": 74,
+        "rr": 24,
+        "temperature": 39.2
+      },
+      "models": [
+        "Ambulance",
+        "Patient",
+        "Paramedic",
+        "StationaryStretcher",
+        "monitor_surgical_a01",
+        "defibrillator_a01",
+        "lung_ventilation_artificial_a01",
+        "pump_infusion_a01",
+        "Oxygen",
+        "Suction",
+        "BloodPressure",
+        "PulseOximeter",
+        "Accessories",
+        "Mounts"
+      ],
+      "selection": null,
+      "bed": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "patientTransferPrototype": false,
+      "measurements": {
+        "body": {
+          "length": 6.537002922416722,
+          "width": 2.254032032576267,
+          "height": 2.5657863690566765
+        },
+        "openDoors": {
+          "length": 6.794828157450778,
+          "width": 3.1028837172925416,
+          "height": 2.5657863690566765
+        },
+        "wholeAsset": {
+          "length": 8.226468221285025,
+          "width": 3.8747790941037663,
+          "height": 2.5657863690566765
+        },
+        "included": [
+          "Ambulance_Body_Ambulance_Body_0002",
+          "Ambulance_Box_Interior_Ambulance_Box_Interior_0002",
+          "Ambulance_Details_Ambulance_Details_0002",
+          "Ambulance_Interior_Ambulance_Interior_0002",
+          "Ambulance_Interior_SteeringWheel_Ambulance_Interior_0002",
+          "Ambulance_Wheels_BL_Ambulance_Wheels_0002",
+          "Ambulance_Wheels_BR_Ambulance_Wheels_0002",
+          "Ambulance_Wheels_FL_Ambulance_Wheels_0002",
+          "Ambulance_Wheels_FR_Ambulance_Wheels_0002",
+          "Ambulance_Windows_Ambulance_Windows_0002"
+        ],
+        "excluded": [
+          "Stretcher_Stretcher_0002"
+        ],
+        "method": "World-space vertex bounds after cabin-frame normalization; X width, Y height, Z length. Vehicle body excludes separately named Door meshes and the source Stretcher. Open-door bounds include doors but exclude Stretcher. Surroundings and Phase 2 equipment excluded. GLB meter convention; no additional arbitrary scale."
+      },
+      "character": {
+        "name": "Kenji",
+        "scenario": "fever",
+        "scale": 1,
+        "bounds": {
+          "min": [
+            -0.5086510407924653,
+            1.55,
+            -3.2631956539013363
+          ],
+          "max": [
+            0.1486510407924653,
+            1.9062007421067384,
+            -1.7500000000000002
+          ]
+        },
+        "skins": 0,
+        "clips": [],
+        "staticRest": true
+      },
+      "patientLoading": false,
+      "appearance": "fever",
+      "injuries": [],
+      "patientMatrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "scannerQA": {
+        "patientBounds": {
+          "min": [
+            -0.5086510407924653,
+            1.55,
+            -3.2631956539013363
+          ],
+          "max": [
+            0.1486510407924653,
+            1.9062007421067384,
+            -1.7500000000000002
+          ]
+        },
+        "start": -3.2631956539013363,
+        "end": -1.7500000000000002,
+        "position": -3.2631956539013363,
+        "beamVisible": false,
+        "lightIntensity": 0,
+        "ledIntensity": 0.08,
+        "anatomyVisible": false,
+        "region": "Temperature / systemic",
+        "status": "STANDBY"
+      },
+      "scannerPosition": [
+        0,
+        0,
+        -3.2631956539013363
+      ],
+      "armAngles": [
+        [
+          0,
+          3.141592653589793,
+          0
+        ],
+        [
+          0,
+          3.141592653589793,
+          0
+        ]
+      ],
+      "armBounds": [
+        {
+          "min": [
+            -0.6550000017881393,
+            1.9800000008940697,
+            -2.200000000745058
+          ],
+          "max": [
+            -0.4329999992996454,
+            2.074000001847744,
+            -2.099999999254942
+          ]
+        },
+        {
+          "min": [
+            -0.6550000017881393,
+            1.9800000008940697,
+            -3.0000000007450582
+          ],
+          "max": [
+            -0.4329999992996454,
+            2.074000001847744,
+            -2.899999999254942
+          ]
+        }
+      ],
+      "paramedicHead": [
+        -0.06212931498885155,
+        1.5103868378218976e-8,
+        -2.7918081180189347e-9,
+        0.9980681538581848
+      ],
+      "sensorActivity": 0.75,
+      "compactDisplays": [
+        {
+          "kind": "BP",
+          "values": {
+            "hr": 116,
+            "spo2": 96,
+            "systolic": 114,
+            "diastolic": 74,
+            "rr": 24,
+            "temperature": 39.2
+          }
+        },
+        {
+          "kind": "SpO2",
+          "values": {
+            "hr": 116,
+            "spo2": 96,
+            "systolic": 114,
+            "diastolic": 74,
+            "rr": 24,
+            "temperature": 39.2
+          }
+        }
+      ],
+      "memory": {
+        "geometries": 411,
+        "textures": 175
+      },
+      "drawCalls": 322,
+      "triangles": 646620,
+      "fps": 22.50773703460566,
+      "mainDisplay": {
+        "hr": 116,
+        "spo2": 96,
+        "systolic": 114,
+        "diastolic": 74,
+        "rr": 24,
+        "temperature": 39.2
+      },
+      "anatomy": {
+        "hr": 116,
+        "spo2": 96,
+        "systolic": 114,
+        "diastolic": 74,
+        "rr": 24,
+        "temperature": 39.2
+      },
+      "scanCheck": {
+        "scanner": {
+          "patientBounds": {
+            "min": [
+              -0.5086510407924653,
+              1.55,
+              -3.2631956539013363
+            ],
+            "max": [
+              0.1486510407924653,
+              1.9062007421067384,
+              -1.7500000000000002
+            ]
+          },
+          "start": -3.2631956539013363,
+          "end": -1.7500000000000002,
+          "position": -2.3473718142688504,
+          "beamVisible": true,
+          "lightIntensity": 0.055,
+          "ledIntensity": 1.78,
+          "anatomyVisible": true,
+          "region": "Temperature / systemic",
+          "status": "SCANNING"
+        },
+        "character": "Kenji",
+        "main": {
+          "hr": 116,
+          "spo2": 96,
+          "systolic": 113,
+          "diastolic": 73,
+          "rr": 25,
+          "temperature": 39.3
+        },
+        "anatomy": {
+          "hr": 116,
+          "spo2": 96,
+          "systolic": 113,
+          "diastolic": 73,
+          "rr": 25,
+          "temperature": 39.3
+        }
+      }
+    },
+    {
+      "emergency": null,
+      "profile": {
+        "key": "stroke",
+        "name": "Stroke-like symptoms",
+        "age": 71,
+        "cause": "Fictional reported sudden speech difficulty",
+        "category": "Stroke-like symptoms",
+        "condition": "Neurological assessment illustration; stroke not confirmed",
+        "injuries": [],
+        "appearance": {
+          "color": "#5273a5",
+          "hair": "#bcb5a8"
+        },
+        "initial": {
+          "hr": 88,
+          "spo2": 96,
+          "systolic": 166,
+          "diastolic": 96,
+          "rr": 19,
+          "temperature": 36.9
+        },
+        "scan": "Neurological assessment illustration; not a stroke diagnosis.",
+        "plan": "Neurological observation and continuous monitoring.",
+        "equipment": [
+          "Patient monitor",
+          "Blood pressure",
+          "Pulse oximeter"
+        ],
+        "recovery": "Illustrative trend toward baseline; not a predicted outcome",
+        "schedule": {
+          "cycle": 10,
+          "completedCycles": 10,
+          "emergency": false,
+          "mode": "NORMAL",
+          "normalIndex": 7,
+          "emergencyIndex": 3,
+          "normalInterval": 3,
+          "emergencyProfile": null
+        },
+        "emergency": null,
+        "id": "SIM-0011",
+        "label": "Fictional patient 11",
+        "number": 8
+      },
+      "stage": "PATIENT_DATA_INITIALISATION",
+      "index": 5,
+      "progress": 0.8831500000000574,
+      "cycle": 10,
+      "elapsed": 575.7663000000001,
+      "scan": 0,
+      "alert": false,
+      "active": false,
+      "dataVisible": true,
+      "interior": true,
+      "vitals": {
+        "hr": 88,
+        "spo2": 96,
+        "systolic": 166,
+        "diastolic": 96,
+        "rr": 19,
+        "temperature": 36.9
+      },
+      "models": [
+        "Ambulance",
+        "Patient",
+        "Paramedic",
+        "StationaryStretcher",
+        "monitor_surgical_a01",
+        "defibrillator_a01",
+        "lung_ventilation_artificial_a01",
+        "pump_infusion_a01",
+        "Oxygen",
+        "Suction",
+        "BloodPressure",
+        "PulseOximeter",
+        "Accessories",
+        "Mounts"
+      ],
+      "selection": null,
+      "bed": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "patientTransferPrototype": false,
+      "measurements": {
+        "body": {
+          "length": 6.537002922416722,
+          "width": 2.254032032576267,
+          "height": 2.5657863690566765
+        },
+        "openDoors": {
+          "length": 6.794828157450778,
+          "width": 3.1028837172925416,
+          "height": 2.5657863690566765
+        },
+        "wholeAsset": {
+          "length": 8.226468221285025,
+          "width": 3.8747790941037663,
+          "height": 2.5657863690566765
+        },
+        "included": [
+          "Ambulance_Body_Ambulance_Body_0002",
+          "Ambulance_Box_Interior_Ambulance_Box_Interior_0002",
+          "Ambulance_Details_Ambulance_Details_0002",
+          "Ambulance_Interior_Ambulance_Interior_0002",
+          "Ambulance_Interior_SteeringWheel_Ambulance_Interior_0002",
+          "Ambulance_Wheels_BL_Ambulance_Wheels_0002",
+          "Ambulance_Wheels_BR_Ambulance_Wheels_0002",
+          "Ambulance_Wheels_FL_Ambulance_Wheels_0002",
+          "Ambulance_Wheels_FR_Ambulance_Wheels_0002",
+          "Ambulance_Windows_Ambulance_Windows_0002"
+        ],
+        "excluded": [
+          "Stretcher_Stretcher_0002"
+        ],
+        "method": "World-space vertex bounds after cabin-frame normalization; X width, Y height, Z length. Vehicle body excludes separately named Door meshes and the source Stretcher. Open-door bounds include doors but exclude Stretcher. Surroundings and Phase 2 equipment excluded. GLB meter convention; no additional arbitrary scale."
+      },
+      "character": {
+        "name": "MeiLin",
+        "scenario": "stroke",
+        "scale": 1,
+        "bounds": {
+          "min": [
+            -0.4832532930374146,
+            1.55,
+            -3.246085836458951
+          ],
+          "max": [
+            0.12325329303741464,
+            1.851499820392516,
+            -1.7500000000000002
+          ]
+        },
+        "skins": 0,
+        "clips": [],
+        "staticRest": true
+      },
+      "patientLoading": false,
+      "appearance": "stroke",
+      "injuries": [],
+      "patientMatrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "scannerQA": {
+        "patientBounds": {
+          "min": [
+            -0.4832532930374146,
+            1.55,
+            -3.246085836458951
+          ],
+          "max": [
+            0.12325329303741464,
+            1.851499820392516,
+            -1.7500000000000002
+          ]
+        },
+        "start": -3.246085836458951,
+        "end": -1.7500000000000002,
+        "position": -3.246085836458951,
+        "beamVisible": false,
+        "lightIntensity": 0,
+        "ledIntensity": 0.08,
+        "anatomyVisible": false,
+        "region": "Brain-region observation",
+        "status": "STANDBY"
+      },
+      "scannerPosition": [
+        0,
+        0,
+        -3.246085836458951
+      ],
+      "armAngles": [
+        [
+          0,
+          3.141592653589793,
+          0
+        ],
+        [
+          0,
+          3.141592653589793,
+          0
+        ]
+      ],
+      "armBounds": [
+        {
+          "min": [
+            -0.6550000017881393,
+            1.9800000008940697,
+            -2.200000000745058
+          ],
+          "max": [
+            -0.4329999992996454,
+            2.074000001847744,
+            -2.099999999254942
+          ]
+        },
+        {
+          "min": [
+            -0.6550000017881393,
+            1.9800000008940697,
+            -3.0000000007450582
+          ],
+          "max": [
+            -0.4329999992996454,
+            2.074000001847744,
+            -2.899999999254942
+          ]
+        }
+      ],
+      "paramedicHead": [
+        -0.06212931498885155,
+        1.5103868378218976e-8,
+        -2.7918081180189347e-9,
+        0.9980681538581848
+      ],
+      "sensorActivity": 0.75,
+      "compactDisplays": [
+        {
+          "kind": "BP",
+          "values": {
+            "hr": 88,
+            "spo2": 96,
+            "systolic": 166,
+            "diastolic": 96,
+            "rr": 19,
+            "temperature": 36.9
+          }
+        },
+        {
+          "kind": "SpO2",
+          "values": {
+            "hr": 88,
+            "spo2": 96,
+            "systolic": 166,
+            "diastolic": 96,
+            "rr": 19,
+            "temperature": 36.9
+          }
+        }
+      ],
+      "memory": {
+        "geometries": 411,
+        "textures": 175
+      },
+      "drawCalls": 322,
+      "triangles": 650964,
+      "fps": 17.15265866209266,
+      "mainDisplay": {
+        "hr": 88,
+        "spo2": 96,
+        "systolic": 166,
+        "diastolic": 96,
+        "rr": 19,
+        "temperature": 36.9
+      },
+      "anatomy": {
+        "hr": 88,
+        "spo2": 96,
+        "systolic": 166,
+        "diastolic": 96,
+        "rr": 19,
+        "temperature": 36.9
+      },
+      "scanCheck": {
+        "scanner": {
+          "patientBounds": {
+            "min": [
+              -0.4832532930374146,
+              1.55,
+              -3.246085836458951
+            ],
+            "max": [
+              0.12325329303741464,
+              1.851499820392516,
+              -1.7500000000000002
+            ]
+          },
+          "start": -3.246085836458951,
+          "end": -1.7500000000000002,
+          "position": -2.3111069929638894,
+          "beamVisible": true,
+          "lightIntensity": 0.055,
+          "ledIntensity": 1.78,
+          "anatomyVisible": true,
+          "region": "Brain-region observation",
+          "status": "SCANNING"
+        },
+        "character": "MeiLin",
+        "main": {
+          "hr": 88,
+          "spo2": 96,
+          "systolic": 165,
+          "diastolic": 95,
+          "rr": 20,
+          "temperature": 37
+        },
+        "anatomy": {
+          "hr": 88,
+          "spo2": 96,
+          "systolic": 165,
+          "diastolic": 95,
+          "rr": 20,
+          "temperature": 37
+        }
+      }
+    }
+  ],
+  "errors": []
+}

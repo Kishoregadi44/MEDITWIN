@@ -1,0 +1,20 @@
+{
+  "result": {
+    "frames": 311,
+    "meanFPS": 25.7764000895129,
+    "p95FrameMs": 100.10000000000218,
+    "drawCalls": 343,
+    "triangles": 588990,
+    "memory": {
+      "geometries": 413,
+      "textures": 177
+    },
+    "camera": [
+      1.7757378587636624e-16,
+      2.1999999999999997,
+      -4.25
+    ],
+    "stage": "SCANNING"
+  },
+  "errors": []
+}

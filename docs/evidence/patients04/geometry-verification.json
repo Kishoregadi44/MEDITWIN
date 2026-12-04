@@ -1,0 +1,58 @@
+[
+  {
+    "name": "Daniel",
+    "positionHash": "c6a5e1248d4b5d563a337cc706a97d047f5f41e521f80e4467f08958f8557e4b",
+    "vertices": 23378,
+    "skins": 0,
+    "animations": 0
+  },
+  {
+    "name": "Carlos",
+    "positionHash": "ab70462f12a79181807fde248640d81201d1e583639eba51718dbedc0dbc4d90",
+    "vertices": 23378,
+    "skins": 0,
+    "animations": 0
+  },
+  {
+    "name": "Marcus",
+    "positionHash": "d4466adab51b9dd11bd85c281f1295c470ecd2ba302f4959814749602f12f734",
+    "vertices": 27240,
+    "skins": 0,
+    "animations": 0
+  },
+  {
+    "name": "Imani",
+    "positionHash": "037e000770e7d1968684bee5ebabef66e12106f9a705cffd7a47368672ba7e51",
+    "vertices": 25572,
+    "skins": 0,
+    "animations": 0
+  },
+  {
+    "name": "Kenji",
+    "positionHash": "5f75f7aa6fd4af1ffc9fcc8e84d21ab73c9faf0de5a0d9fb08273ef44d38f684",
+    "vertices": 21197,
+    "skins": 0,
+    "animations": 0
+  },
+  {
+    "name": "Priya",
+    "positionHash": "27ceda532647bb5660023141642a1e056ce349921c08b342e218d3f0c8efe5c9",
+    "vertices": 25555,
+    "skins": 0,
+    "animations": 0
+  },
+  {
+    "name": "MeiLin",
+    "positionHash": "803a5e602107d981e1761916886d8596e4546323014ae1d75c33ab71e8d6b340",
+    "vertices": 24628,
+    "skins": 0,
+    "animations": 0
+  },
+  {
+    "name": "Margaret",
+    "positionHash": "de1ad9241c473a982270423c67f147b147477c8a1e272556191ca7b16c3230cc",
+    "vertices": 22165,
+    "skins": 0,
+    "animations": 0
+  }
+]

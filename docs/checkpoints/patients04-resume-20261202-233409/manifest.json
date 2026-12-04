@@ -1,0 +1,243 @@
+[
+  {
+    "name": "Daniel",
+    "page": "https://www.innerscene.com/tools/library/3d-parts/daniel-3d-person-lying-flat-820f78f4",
+    "license": "CC0-1.0",
+    "source": "Innerscene / MakeHuman CC0",
+    "bytes": 8591560,
+    "browserBytes": 8590472,
+    "sha256": "f9ff6f7bfb5b5edc224c65c73f546db8bfc0660b5343deb99ff004e3c2e1dece",
+    "skins": 0,
+    "animations": [],
+    "meshes": [
+      "base",
+      "eyebrow001",
+      "eyelashes01",
+      "high-poly",
+      "male_casualsuit03",
+      "short01",
+      "teeth_base"
+    ],
+    "materials": [
+      "lie_man skin",
+      "lie_man skin.001",
+      "lie_man eyebrow001",
+      "lie_man eyelashes01",
+      "lie_man eyes",
+      "lie_man male_casualsuit03",
+      "lie_man hair",
+      "lie_man teeth_base"
+    ],
+    "textures": 9
+  },
+  {
+    "name": "Carlos",
+    "page": "https://www.innerscene.com/tools/library/3d-parts/carlos-3d-person-lying-flat-85f45ccb",
+    "license": "CC0-1.0",
+    "source": "Innerscene / MakeHuman CC0",
+    "bytes": 7468928,
+    "browserBytes": 7467856,
+    "sha256": "03fa2c1a6c09444af49cc5521ac5a86e11054b7618fe9b29309f1b7d8702b763",
+    "skins": 0,
+    "animations": [],
+    "meshes": [
+      "base",
+      "eyebrow001",
+      "eyelashes01",
+      "high-poly",
+      "male_casualsuit03",
+      "short01",
+      "teeth_base"
+    ],
+    "materials": [
+      "lie_carlos skin",
+      "lie_carlos eyebrow001",
+      "lie_carlos eyelashes01",
+      "lie_carlos eyes",
+      "lie_carlos male_casualsuit03",
+      "lie_carlos hair",
+      "lie_carlos teeth_base"
+    ],
+    "textures": 8
+  },
+  {
+    "name": "Marcus",
+    "page": "https://www.innerscene.com/tools/library/3d-parts/marcus-3d-person-lying-flat-b810f4f1",
+    "license": "CC0-1.0",
+    "source": "Innerscene / MakeHuman CC0",
+    "bytes": 6566044,
+    "browserBytes": 6564972,
+    "sha256": "be415502331ba229c114836d60cf3a7a8cc626d54dadd3a17b24a3fadbae9f72",
+    "skins": 0,
+    "animations": [],
+    "meshes": [
+      "base",
+      "eyebrow001",
+      "eyelashes01",
+      "high-poly",
+      "male_casualsuit01",
+      "short04",
+      "teeth_base"
+    ],
+    "materials": [
+      "lie_marcus skin",
+      "lie_marcus eyebrow001",
+      "lie_marcus eyelashes01",
+      "lie_marcus eyes",
+      "lie_marcus male_casualsuit01",
+      "lie_marcus hair",
+      "lie_marcus teeth_base"
+    ],
+    "textures": 8
+  },
+  {
+    "name": "Imani",
+    "page": "https://www.innerscene.com/tools/library/3d-parts/imani-3d-person-lying-flat-673c9138",
+    "license": "CC0-1.0",
+    "source": "Innerscene / MakeHuman CC0",
+    "bytes": 5379372,
+    "browserBytes": 5378184,
+    "sha256": "cb0ba82bbf179a65f9f221b4ad1e4a483850cf607f0ad14cf35935a08ade8ac8",
+    "skins": 0,
+    "animations": [],
+    "meshes": [
+      "base",
+      "braid01",
+      "eyebrow010",
+      "eyelashes02",
+      "female_sportsuit01",
+      "high-poly",
+      "teeth_base"
+    ],
+    "materials": [
+      "lie_imani skin",
+      "lie_imani hair",
+      "lie_imani eyebrow010",
+      "lie_imani eyelashes02",
+      "lie_imani female_sportsuit01",
+      "lie_imani eyes",
+      "lie_imani teeth_base"
+    ],
+    "textures": 8
+  },
+  {
+    "name": "Kenji",
+    "page": "https://www.innerscene.com/tools/library/3d-parts/kenji-3d-person-lying-flat-a6daa6a9",
+    "license": "CC0-1.0",
+    "source": "Innerscene / MakeHuman CC0",
+    "bytes": 5959972,
+    "browserBytes": 5958888,
+    "sha256": "75adcd9432842d22dfaafe650f816d8e34af6d3007ea5530e3e31841507d14a5",
+    "skins": 0,
+    "animations": [],
+    "meshes": [
+      "base",
+      "eyebrow003",
+      "eyelashes01",
+      "high-poly",
+      "male_casualsuit04",
+      "short03",
+      "teeth_base"
+    ],
+    "materials": [
+      "lie_kenji skin",
+      "lie_kenji eyebrow003",
+      "lie_kenji eyelashes01",
+      "lie_kenji eyes",
+      "lie_kenji male_casualsuit04",
+      "lie_kenji hair",
+      "lie_kenji teeth_base"
+    ],
+    "textures": 8
+  },
+  {
+    "name": "Priya",
+    "page": "https://www.innerscene.com/tools/library/3d-parts/priya-3d-person-lying-flat-c3501853",
+    "license": "CC0-1.0",
+    "source": "Innerscene / MakeHuman CC0",
+    "bytes": 6503128,
+    "browserBytes": 6502056,
+    "sha256": "1bc71e72971cf123eb26ecfce010a9014996ccec45d619926f21faabed6de3ec",
+    "skins": 0,
+    "animations": [],
+    "meshes": [
+      "base",
+      "eyebrow010",
+      "eyelashes02",
+      "female_casualsuit02",
+      "high-poly",
+      "long01",
+      "teeth_base"
+    ],
+    "materials": [
+      "lie_priya skin",
+      "lie_priya eyebrow010",
+      "lie_priya eyelashes02",
+      "lie_priya female_casualsuit02",
+      "lie_priya eyes",
+      "lie_priya hair",
+      "lie_priya teeth_base"
+    ],
+    "textures": 8
+  },
+  {
+    "name": "MeiLin",
+    "page": "https://www.innerscene.com/tools/library/3d-parts/mei-lin-3d-person-lying-flat-4444172e",
+    "license": "CC0-1.0",
+    "source": "Innerscene / MakeHuman CC0",
+    "bytes": 6232180,
+    "browserBytes": 6231104,
+    "sha256": "f2b83efeab9fccf1987d283312ffdfcc9ae1baf314e7e9168c4c753892d6f4b1",
+    "skins": 0,
+    "animations": [],
+    "meshes": [
+      "base",
+      "eyebrow010",
+      "eyelashes02",
+      "female_elegantsuit01",
+      "high-poly",
+      "ponytail01",
+      "teeth_base"
+    ],
+    "materials": [
+      "lie_meiling skin",
+      "lie_meiling eyebrow010",
+      "lie_meiling eyelashes02",
+      "lie_meiling female_elegantsuit01",
+      "lie_meiling eyes",
+      "lie_meiling hair",
+      "lie_meiling teeth_base"
+    ],
+    "textures": 8
+  },
+  {
+    "name": "Margaret",
+    "page": "https://www.innerscene.com/tools/library/3d-parts/margaret-3d-person-lying-flat-035123c2",
+    "license": "CC0-1.0",
+    "source": "Innerscene / MakeHuman CC0",
+    "bytes": 6395744,
+    "browserBytes": 6394660,
+    "sha256": "e006b369ffe126caa6b29b0951d36a3559b9a1e51d0512d3392197e43b608a29",
+    "skins": 0,
+    "animations": [],
+    "meshes": [
+      "base",
+      "bob02",
+      "eyebrow010",
+      "eyelashes02",
+      "female_casualsuit01",
+      "high-poly",
+      "teeth_base"
+    ],
+    "materials": [
+      "lie_margaret skin",
+      "lie_margaret hair",
+      "lie_margaret eyebrow010",
+      "lie_margaret eyelashes02",
+      "lie_margaret female_casualsuit01",
+      "lie_margaret eyes",
+      "lie_margaret teeth_base"
+    ],
+    "textures": 8
+  }
+]

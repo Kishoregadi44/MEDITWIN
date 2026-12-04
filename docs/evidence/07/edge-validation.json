@@ -1,0 +1,157 @@
+{
+  "boundaries": [
+    {
+      "before": {
+        "cycle": 0,
+        "elapsed": 55.95,
+        "name": "Daniel"
+      },
+      "after": {
+        "cycle": 1,
+        "name": "Carlos",
+        "stage": "PHASE_1_EXTERIOR",
+        "memory": {
+          "geometries": 321,
+          "textures": 173
+        }
+      }
+    },
+    {
+      "before": {
+        "cycle": 1,
+        "elapsed": 111.95,
+        "name": "Carlos"
+      },
+      "after": {
+        "cycle": 2,
+        "name": "Daniel",
+        "stage": "PHASE_1_EXTERIOR",
+        "memory": {
+          "geometries": 323,
+          "textures": 175
+        }
+      }
+    },
+    {
+      "before": {
+        "cycle": 3,
+        "elapsed": 223.95,
+        "name": "Marcus"
+      },
+      "after": {
+        "cycle": 4,
+        "name": "Margaret",
+        "stage": "PHASE_1_EXTERIOR",
+        "memory": {
+          "geometries": 323,
+          "textures": 174
+        }
+      }
+    },
+    {
+      "before": {
+        "cycle": 4,
+        "elapsed": 279.95,
+        "name": "Margaret"
+      },
+      "after": {
+        "cycle": 5,
+        "name": "Priya",
+        "stage": "PHASE_1_EXTERIOR",
+        "memory": {
+          "geometries": 321,
+          "textures": 173
+        }
+      }
+    },
+    {
+      "before": {
+        "cycle": 5,
+        "elapsed": 335.95,
+        "name": "Priya"
+      },
+      "after": {
+        "cycle": 6,
+        "name": "Carlos",
+        "stage": "PHASE_1_EXTERIOR",
+        "memory": {
+          "geometries": 321,
+          "textures": 173
+        }
+      }
+    },
+    {
+      "before": {
+        "cycle": 7,
+        "elapsed": 447.95,
+        "name": "Imani"
+      },
+      "after": {
+        "cycle": 8,
+        "name": "Kenji",
+        "stage": "PHASE_1_EXTERIOR",
+        "memory": {
+          "geometries": 321,
+          "textures": 173
+        }
+      }
+    },
+    {
+      "before": {
+        "cycle": 8,
+        "elapsed": 503.95,
+        "name": "Kenji"
+      },
+      "after": {
+        "cycle": 9,
+        "name": "Marcus",
+        "stage": "PHASE_1_EXTERIOR",
+        "memory": {
+          "geometries": 321,
+          "textures": 173
+        }
+      }
+    },
+    {
+      "before": {
+        "cycle": 10,
+        "elapsed": 615.95,
+        "name": "MeiLin"
+      },
+      "after": {
+        "cycle": 11,
+        "name": "Daniel",
+        "stage": "PHASE_1_EXTERIOR",
+        "memory": {
+          "geometries": 323,
+          "textures": 175
+        }
+      }
+    }
+  ],
+  "preEmergencyFreeze": true,
+  "sameEmergencyStarted": 126.00809999999998,
+  "visibilityGateTest": true,
+  "visibilityNote": "Synthetic visibilitychange + document.hidden override; not OS tab suspension",
+  "stats": {
+    "currentFPS": 45.26667978744322,
+    "rollingFPS": 43.67421825143585,
+    "medianMs": 24.900000000001455,
+    "p95Ms": 25.10000000000582,
+    "p99Ms": 25.200000000004366,
+    "maxMs": 49.900000000001455,
+    "cpuUpdateMs": 0.04246575592859695,
+    "renderSubmissionMs": 4.286301367359075,
+    "drawCalls": 296,
+    "triangles": 654730,
+    "geometries": 348,
+    "textures": 175,
+    "textureMiBEstimate": 1970.3749999999893,
+    "resolution": [
+      1030,
+      887
+    ],
+    "pixelRatio": 1
+  },
+  "errors": []
+}

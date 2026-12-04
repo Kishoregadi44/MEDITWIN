@@ -1,0 +1,53 @@
+{
+  "errors": [],
+  "actions": [
+    {
+      "name": "Medical utility cart",
+      "visible": false
+    },
+    {
+      "name": "Illustrative blood line",
+      "selected": null
+    },
+    {
+      "name": "First aid cabinet",
+      "selected": "Patient monitor"
+    }
+  ],
+  "diagnostics": [
+    {
+      "name": "Illustrative blood line",
+      "bounds": {
+        "min": [
+          0.6888677962463645,
+          1.9100000000000001,
+          -3.5864971568445685
+        ],
+        "max": [
+          0.7511322037536354,
+          2.3325803315639497,
+          -3.513502843155431
+        ]
+      },
+      "overlaps": [],
+      "floor": 0.3307675045804583
+    },
+    {
+      "name": "First aid cabinet",
+      "bounds": {
+        "min": [
+          0.7799319015681436,
+          1.92,
+          -2.8354758178610604
+        ],
+        "max": [
+          0.9600680984318565,
+          2.387936262488365,
+          -2.4645241821389394
+        ]
+      },
+      "overlaps": [],
+      "floor": 0.7426914890898234
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Illustrative blood line",
+    "found": null
+  },
+  {
+    "name": "First aid cabinet",
+    "found": {
+      "x": 233.95939621739498,
+      "y": 285.10693424665465
+    },
+    "selected": "First aid cabinet"
+  }
+]

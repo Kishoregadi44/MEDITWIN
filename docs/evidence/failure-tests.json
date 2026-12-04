@@ -1,0 +1,11 @@
+{
+  "optional": {
+    "continues": true,
+    "message": "PARTIAL MODEL LOAD",
+    "offline": "Oxygen\nOFFLINE"
+  },
+  "critical": {
+    "stopped": true,
+    "message": "Critical model failure: Failed to fetch"
+  }
+}

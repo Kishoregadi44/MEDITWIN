@@ -1,0 +1,21 @@
+{
+  "timeline": [
+    "phase 1 exterior 0s",
+    "scanning 22s"
+  ],
+  "doors": [
+    "Ambulance_Body_Door_BL_Ambulance_Body_0002",
+    "Ambulance_Body_Door_BR_Ambulance_Body_0002",
+    "Ambulance_Body_Door_FL_Ambulance_Body_0002",
+    "Ambulance_Body_Door_FR_Ambulance_Body_0002",
+    "Ambulance_Box_Interior_Door_BL_Ambulance_Box_Interior_0002",
+    "Ambulance_Box_Interior_Door_BR_Ambulance_Box_Interior_0002",
+    "Ambulance_Interior_Door_FL_Ambulance_Interior_0002",
+    "Ambulance_Interior_Door_FR_Ambulance_Interior_0002",
+    "Ambulance_Windows_Door_BL_Ambulance_Windows_0002",
+    "Ambulance_Windows_Door_BR_Ambulance_Windows_0002",
+    "Ambulance_Windows_Door_FL_Ambulance_Windows_0002",
+    "Ambulance_Windows_Door_FR_Ambulance_Windows_0002"
+  ],
+  "waveformChanges": true
+}

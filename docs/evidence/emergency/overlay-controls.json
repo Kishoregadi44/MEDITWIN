@@ -1,0 +1,7 @@
+{
+  "overlayVisible": true,
+  "orbit": true,
+  "zoom": true,
+  "continues": true,
+  "mode": "Focused QA stage setup followed by actual Playwright drag/wheel while overlay visible"
+}

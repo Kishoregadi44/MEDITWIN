@@ -1,0 +1,71 @@
+[
+  {
+    "z": -4.7,
+    "hits": []
+  },
+  {
+    "z": -4.45,
+    "hits": [
+      {
+        "name": "Ambulance_Body_Ambulance_Body_0002",
+        "y": 2.1389923196808627
+      },
+      {
+        "name": "Ambulance_Body_Ambulance_Body_0002",
+        "y": 2.533313785254254
+      }
+    ]
+  },
+  {
+    "z": -4.35,
+    "hits": [
+      {
+        "name": "Ambulance_Box_Interior_Ambulance_Box_Interior_0002",
+        "y": 2.4563391449902423
+      },
+      {
+        "name": "Ambulance_Body_Ambulance_Body_0002",
+        "y": 2.564558304139712
+      }
+    ]
+  },
+  {
+    "z": -4.1,
+    "hits": [
+      {
+        "name": "Ambulance_Box_Interior_Ambulance_Box_Interior_0002",
+        "y": 2.4563391496429094
+      },
+      {
+        "name": "Ambulance_Body_Ambulance_Body_0002",
+        "y": 2.56455830879238
+      }
+    ]
+  },
+  {
+    "z": -3.95,
+    "hits": [
+      {
+        "name": "Ambulance_Box_Interior_Ambulance_Box_Interior_0002",
+        "y": 2.4563391524345097
+      },
+      {
+        "name": "Ambulance_Body_Ambulance_Body_0002",
+        "y": 2.5645583115839803
+      }
+    ]
+  },
+  {
+    "z": -3.7,
+    "hits": [
+      {
+        "name": "Ambulance_Box_Interior_Ambulance_Box_Interior_0002",
+        "y": 2.456339157087177
+      },
+      {
+        "name": "Ambulance_Body_Ambulance_Body_0002",
+        "y": 2.5645583162366483
+      }
+    ]
+  }
+]

@@ -1,0 +1,1143 @@
+[
+  {
+    "name": "Ambulance",
+    "source": "C:\\Users\\sriha\\OneDrive\\Desktop\\MEDITWIN\\Assets\\Models\\ambulance.glb",
+    "format": "GLB",
+    "originalBytes": 278086060,
+    "browserBytes": 35179248,
+    "dimensions": [
+      6.61676544667732,
+      3.1534175882085203,
+      7.081890811652061
+    ],
+    "materials": 7,
+    "textures": 27,
+    "animations": [],
+    "skins": [],
+    "nodes": [
+      {
+        "name": "Ambulance_Body_Door_BL_Ambulance_Body_0.002",
+        "translation": [
+          0.00004482269287109375,
+          -0.00003653764724731445,
+          -0.0000033160777093144134
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "Ambulance_Body_Door_BL.005",
+        "translation": [
+          0.00004482269287109375,
+          -0.00003653764724731445,
+          -0.0000033160777093144134
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "Ambulance_Body_Door_BL.004",
+        "translation": [
+          58.80964279174805,
+          141.47598266601562,
+          -313.990966796875
+        ],
+        "rotation": [
+          -0.3535533845424652,
+          -0.6123724579811096,
+          -0.6123725175857544,
+          0.3535533845424652
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "Ambulance_Body_Door_BR_Ambulance_Body_0.002",
+        "translation": [
+          0.00004661083221435547,
+          0.00008296966552734375,
+          0.0000092694754130207
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "Ambulance_Body_Door_BR.005",
+        "translation": [
+          0.00004661083221435547,
+          0.00008296966552734375,
+          0.0000092694754130207
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "Ambulance_Body_Door_BR.004",
+        "translation": [
+          -58.8607063293457,
+          141.47598266601562,
+          -313.9649963378906
+        ],
+        "rotation": [
+          -0.24184492230415344,
+          0.6644629836082458,
+          0.6644630432128906,
+          0.24184496700763702
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "Ambulance_Box_Interior_Ambulance_Box_Interior_0.002",
+        "translation": [
+          0.00001239776611328125,
+          -0.0000152587890625,
+          0.000003884452326019527
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "Ambulance_Box_Interior.005",
+        "translation": [
+          0.00001239776611328125,
+          -0.0000152587890625,
+          0.000003884452326019527
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "Ambulance_Box_Interior.004",
+        "translation": [
+          -0.0000209808349609375,
+          -0.000005382993094826816,
+          0.00000667572021484375
+        ],
+        "rotation": [
+          -0.70710688829422,
+          0,
+          0,
+          0.7071066498756409
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "Ambulance_Box_Interior_Door_BL_Ambulance_Box_Interior_0.002",
+        "translation": [
+          -0.000072479248046875,
+          -0.000005781650543212891,
+          0.000004313322278903797
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "Ambulance_Box_Interior_Door_BL.005",
+        "translation": [
+          -0.000072479248046875,
+          -0.000005781650543212891,
+          0.000004313322278903797
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "Ambulance_Box_Interior_Door_BL.004",
+        "translation": [
+          58.87908172607422,
+          141.65097045898438,
+          -313.9410400390625
+        ],
+        "rotation": [
+          -0.3535533845424652,
+          -0.6123724579811096,
+          -0.6123725175857544,
+          0.3535533845424652
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "Ambulance_Box_Interior_Door_BR_Ambulance_Box_Interior_0.002",
+        "translation": [
+          0.000015735626220703125,
+          -0.0000095367431640625,
+          -0.000005989331839373335
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "Ambulance_Box_Interior_Door_BR.005",
+        "translation": [
+          0.000015735626220703125,
+          -0.0000095367431640625,
+          -0.000005989331839373335
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "Ambulance_Box_Interior_Door_BR.004",
+        "translation": [
+          -58.87665939331055,
+          141.65097045898438,
+          -313.9699401855469
+        ],
+        "rotation": [
+          -0.24184492230415344,
+          0.6644629836082458,
+          0.6644630432128906,
+          0.24184496700763702
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "Ambulance_Interior_Ambulance_Interior_0.002",
+        "translation": [
+          -0.000036716461181640625,
+          0.00001621246337890625,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "Ambulance_Interior.005",
+        "translation": [
+          -0.000036716461181640625,
+          0.00001621246337890625,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "Ambulance_Interior.004",
+        "translation": [
+          -0.0000209808349609375,
+          -0.000005382993094826816,
+          0.00000667572021484375
+        ],
+        "rotation": [
+          -0.70710688829422,
+          0,
+          0,
+          0.7071066498756409
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "Ambulance_Interior_Door_FL_Ambulance_Interior_0.002",
+        "translation": [
+          0.0000029802322387695312,
+          -0.0000934600830078125,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "Ambulance_Interior_Door_FL.005",
+        "translation": [
+          0.0000029802322387695312,
+          -0.0000934600830078125,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "Ambulance_Interior_Door_FL.004",
+        "translation": [
+          92.93165588378906,
+          106.23298645019531,
+          197.46200561523438
+        ],
+        "rotation": [
+          -0.6532815098762512,
+          -0.27059805393218994,
+          -0.27059805393218994,
+          0.6532815098762512
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "Ambulance_Interior_Door_FR_Ambulance_Interior_0.002",
+        "translation": [
+          -0.0000057220458984375,
+          0.0000247955322265625,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "Ambulance_Interior_Door_FR.005",
+        "translation": [
+          -0.0000057220458984375,
+          0.0000247955322265625,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "Ambulance_Interior_Door_FR.004",
+        "translation": [
+          -91.68470764160156,
+          106.23298645019531,
+          197.458984375
+        ],
+        "rotation": [
+          -0.70710688829422,
+          0,
+          0,
+          0.7071066498756409
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "Ambulance_Interior_SteeringWheel_Ambulance_Interior_0.002",
+        "translation": [
+          0.0000400543212890625,
+          -0.000035762786865234375,
+          0.0000209808349609375
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "Ambulance_Interior_SteeringWheel.005",
+        "translation": [
+          0.0000400543212890625,
+          -0.000035762786865234375,
+          0.0000209808349609375
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "Ambulance_Interior_SteeringWheel.004",
+        "translation": [
+          48.80417251586914,
+          133.2919921875,
+          158.50999450683594
+        ],
+        "rotation": [
+          -0.5686694383621216,
+          -0.10692080855369568,
+          0.0748666524887085,
+          0.8121441006660461
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "Ambulance_Windows_Door_BL_Ambulance_Windows_0.002",
+        "translation": [
+          0.00000858306884765625,
+          -0.000005841255187988281,
+          -0.0000033160977181978524
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "Ambulance_Windows_Door_BL.005",
+        "translation": [
+          0.00000858306884765625,
+          -0.000005841255187988281,
+          -0.0000033160977181978524
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "Ambulance_Windows_Door_BL.004",
+        "translation": [
+          58.84197235107422,
+          175.2669677734375,
+          -313.9819641113281
+        ],
+        "rotation": [
+          -0.3535533845424652,
+          -0.6123724579811096,
+          -0.6123725175857544,
+          0.3535533845424652
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "Ambulance_Windows_Door_BR_Ambulance_Windows_0.002",
+        "translation": [
+          0.000046253204345703125,
+          -0.0000324249267578125,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "Ambulance_Windows_Door_BR.005",
+        "translation": [
+          0.000046253204345703125,
+          -0.0000324249267578125,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "Ambulance_Windows_Door_BR.004",
+        "translation": [
+          -58.90739822387695,
+          175.2669677734375,
+          -313.92401123046875
+        ],
+        "rotation": [
+          -0.24184492230415344,
+          0.6644629836082458,
+          0.6644630432128906,
+          0.24184496700763702
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "reuse": true
+  },
+  {
+    "name": "Patient",
+    "source": "C:\\Users\\sriha\\OneDrive\\Desktop\\MEDITWIN\\Blender\\Phase2_Interior\\Production_v003\\Unity_Export\\Patient.glb",
+    "format": "GLB",
+    "originalBytes": 18524600,
+    "browserBytes": 11603512,
+    "dimensions": [
+      0.4890146553516388,
+      1.6813783645629883,
+      0.3272731304168701
+    ],
+    "materials": 10,
+    "textures": 10,
+    "animations": [],
+    "skins": [
+      {
+        "joints": 56,
+        "names": [
+          "foot_l",
+          "ball_l",
+          "foot_r",
+          "ball_r",
+          "Root",
+          "pelvis",
+          "spine_01",
+          "spine_02",
+          "spine_03",
+          "clavicle_l",
+          "upperarm_l",
+          "lowerarm_l",
+          "hand_l",
+          "index_01_l",
+          "index_02_l",
+          "index_03_l",
+          "middle_01_l",
+          "middle_02_l",
+          "middle_03_l",
+          "pinky_01_l",
+          "pinky_02_l",
+          "pinky_03_l",
+          "ring_01_l",
+          "ring_02_l",
+          "ring_03_l",
+          "thumb_01_l",
+          "thumb_02_l",
+          "thumb_03_l",
+          "lowerarm_prox_l",
+          "clavicle_r",
+          "upperarm_r",
+          "lowerarm_r",
+          "hand_r",
+          "held_accessory",
+          "index_01_r",
+          "index_02_r",
+          "index_03_r",
+          "middle_01_r",
+          "middle_02_r",
+          "middle_03_r",
+          "pinky_01_r",
+          "pinky_02_r",
+          "pinky_03_r",
+          "ring_01_r",
+          "ring_02_r",
+          "ring_03_r",
+          "thumb_01_r",
+          "thumb_02_r",
+          "thumb_03_r",
+          "lowerarm_prox_r",
+          "neck_01",
+          "head",
+          "thigh_l",
+          "calf_l",
+          "thigh_r",
+          "calf_r"
+        ]
+      }
+    ],
+    "nodes": [
+      {
+        "name": "thigh_l",
+        "translation": [
+          0.09922537952661514,
+          -0.007413414306938648,
+          -0.013955649919807911
+        ],
+        "rotation": [
+          -0.9445902705192566,
+          -0.0985489934682846,
+          0.21866121888160706,
+          0.22410854697227478
+        ],
+        "scale": [
+          1,
+          1,
+          1.0000003576278687
+        ]
+      },
+      {
+        "name": "thigh_r",
+        "translation": [
+          -0.09922540187835693,
+          -0.007413438055664301,
+          -0.013955668546259403
+        ],
+        "rotation": [
+          -0.9445902705192566,
+          0.0985489934682846,
+          -0.21866121888160706,
+          0.2241085171699524
+        ],
+        "scale": [
+          1,
+          1.0000001192092896,
+          1.0000003576278687
+        ]
+      },
+      {
+        "name": "pelvis",
+        "translation": [
+          5.567462935118783e-9,
+          -0.02971533127129078,
+          0.8324341773986816
+        ],
+        "rotation": [
+          0.48341745138168335,
+          -1.723051150205406e-15,
+          -3.392598617264547e-15,
+          0.8753899931907654
+        ],
+        "scale": [
+          1,
+          0.9999999403953552,
+          0.9999999403953552
+        ]
+      },
+      {
+        "name": "ROOT_Patient",
+        "translation": [
+          -0.17999956011772156,
+          1.666643738746643,
+          -3.4300005435943604
+        ],
+        "rotation": [
+          0,
+          0.7071066498756409,
+          0.70710688829422,
+          4.8863093127238244e-8
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "reuse": true
+  },
+  {
+    "name": "Paramedic",
+    "source": "C:\\Users\\sriha\\OneDrive\\Desktop\\MEDITWIN\\Blender\\Phase2_Interior\\Production_v003\\Unity_Export\\Paramedic.glb",
+    "format": "GLB",
+    "originalBytes": 16672704,
+    "browserBytes": 9509852,
+    "dimensions": [
+      0.33604326844215393,
+      0.7732524871826172,
+      1.7392120361328125
+    ],
+    "materials": 13,
+    "textures": 13,
+    "animations": [
+      "Animation"
+    ],
+    "skins": [
+      {
+        "joints": 56,
+        "names": [
+          "foot_l",
+          "ball_l",
+          "foot_r",
+          "ball_r",
+          "Root",
+          "pelvis",
+          "spine_01",
+          "spine_02",
+          "spine_03",
+          "clavicle_l",
+          "upperarm_l",
+          "lowerarm_l",
+          "hand_l",
+          "index_01_l",
+          "index_02_l",
+          "index_03_l",
+          "middle_01_l",
+          "middle_02_l",
+          "middle_03_l",
+          "pinky_01_l",
+          "pinky_02_l",
+          "pinky_03_l",
+          "ring_01_l",
+          "ring_02_l",
+          "ring_03_l",
+          "thumb_01_l",
+          "thumb_02_l",
+          "thumb_03_l",
+          "lowerarm_prox_l",
+          "clavicle_r",
+          "upperarm_r",
+          "lowerarm_r",
+          "hand_r",
+          "held_accessory",
+          "index_01_r",
+          "index_02_r",
+          "index_03_r",
+          "middle_01_r",
+          "middle_02_r",
+          "middle_03_r",
+          "pinky_01_r",
+          "pinky_02_r",
+          "pinky_03_r",
+          "ring_01_r",
+          "ring_02_r",
+          "ring_03_r",
+          "thumb_01_r",
+          "thumb_02_r",
+          "thumb_03_r",
+          "lowerarm_prox_r",
+          "neck_01",
+          "head",
+          "thigh_l",
+          "calf_l",
+          "thigh_r",
+          "calf_r"
+        ]
+      }
+    ],
+    "nodes": [
+      {
+        "name": "thigh_l",
+        "translation": [
+          0.11525379121303558,
+          -0.008610757067799568,
+          -0.016209866851568222
+        ],
+        "rotation": [
+          -0.9445902705192566,
+          -0.09854896366596222,
+          0.2186610847711563,
+          0.2241087406873703
+        ],
+        "scale": [
+          0.9999998211860657,
+          0.9999999403953552,
+          0.9999991655349731
+        ]
+      },
+      {
+        "name": "thigh_r",
+        "translation": [
+          -0.11525429785251617,
+          -0.008610761724412441,
+          -0.016209857538342476
+        ],
+        "rotation": [
+          -0.9445902705192566,
+          0.09854895621538162,
+          -0.21866105496883392,
+          0.2241087555885315
+        ],
+        "scale": [
+          1,
+          0.9999999403953552,
+          0.9999992251396179
+        ]
+      },
+      {
+        "name": "pelvis",
+        "translation": [
+          -1.307572290443204e-7,
+          -0.03451566398143768,
+          0.9669044613838196
+        ],
+        "rotation": [
+          0.48341742157936096,
+          7.894925591913054e-15,
+          3.707681744632464e-15,
+          0.8753899931907654
+        ],
+        "scale": [
+          1,
+          1,
+          0.9999999403953552
+        ]
+      }
+    ],
+    "reuse": true
+  },
+  {
+    "name": "StationaryStretcher",
+    "source": "C:\\Users\\sriha\\OneDrive\\Desktop\\MEDITWIN\\Blender\\Phase2_Interior\\Production_v003\\Unity_Export\\StationaryStretcher.glb",
+    "format": "GLB",
+    "originalBytes": 645384,
+    "browserBytes": 640948,
+    "dimensions": [
+      0.7700002044439316,
+      2.0999996662139893,
+      1.1805498003959656
+    ],
+    "materials": 6,
+    "textures": 6,
+    "animations": [],
+    "skins": [],
+    "nodes": [],
+    "reuse": true
+  },
+  {
+    "name": "monitor_surgical_a01",
+    "source": "C:\\Users\\sriha\\OneDrive\\Desktop\\MEDITWIN\\Blender\\Phase2_Interior\\Production_v003\\Unity_Export\\monitor_surgical_a01.glb",
+    "format": "GLB",
+    "originalBytes": 94378876,
+    "browserBytes": 4801428,
+    "dimensions": [
+      0.14402041526185327,
+      0.7801980315162993,
+      1.186503720953235
+    ],
+    "materials": 5,
+    "textures": 12,
+    "animations": [],
+    "skins": [],
+    "nodes": [],
+    "reuse": true
+  },
+  {
+    "name": "defibrillator_a01",
+    "source": "C:\\Users\\sriha\\OneDrive\\Desktop\\MEDITWIN\\Blender\\Phase2_Interior\\Production_v003\\Unity_Export\\defibrillator_a01.glb",
+    "format": "GLB",
+    "originalBytes": 346327428,
+    "browserBytes": 18041960,
+    "dimensions": [
+      0.2162226144505015,
+      0.2675606466708378,
+      0.4441253925321049
+    ],
+    "materials": 29,
+    "textures": 24,
+    "animations": [],
+    "skins": [],
+    "nodes": [],
+    "reuse": true
+  },
+  {
+    "name": "lung_ventilation_artificial_a01",
+    "source": "C:\\Users\\sriha\\OneDrive\\Desktop\\MEDITWIN\\Blender\\Phase2_Interior\\Production_v003\\Unity_Export\\lung_ventilation_artificial_a01.glb",
+    "format": "GLB",
+    "originalBytes": 229619356,
+    "browserBytes": 15943664,
+    "dimensions": [
+      0.4067340515003548,
+      0.6646686006715754,
+      0.5608016277549013
+    ],
+    "materials": 30,
+    "textures": 17,
+    "animations": [],
+    "skins": [],
+    "nodes": [],
+    "reuse": true
+  },
+  {
+    "name": "pump_infusion_a01",
+    "source": "C:\\Users\\sriha\\OneDrive\\Desktop\\MEDITWIN\\Blender\\Phase2_Interior\\Production_v003\\Unity_Export\\pump_infusion_a01.glb",
+    "format": "GLB",
+    "originalBytes": 379363380,
+    "browserBytes": 32372628,
+    "dimensions": [
+      0.20691576968720105,
+      0.14407655596733093,
+      0.3519468026272037
+    ],
+    "materials": 16,
+    "textures": 30,
+    "animations": [],
+    "skins": [],
+    "nodes": [],
+    "reuse": true
+  },
+  {
+    "name": "Suction",
+    "source": "C:\\Users\\sriha\\OneDrive\\Desktop\\MEDITWIN\\Blender\\Phase2_Interior\\Production_v003\\Unity_Export\\Suction.glb",
+    "format": "GLB",
+    "originalBytes": 145696,
+    "browserBytes": 144152,
+    "dimensions": [
+      0.31200011633336544,
+      0.5555000873282552,
+      0.36000001430511475
+    ],
+    "materials": 5,
+    "textures": 0,
+    "animations": [],
+    "skins": [],
+    "nodes": [],
+    "reuse": true
+  },
+  {
+    "name": "BloodPressure",
+    "source": "C:\\Users\\sriha\\OneDrive\\Desktop\\MEDITWIN\\Blender\\Phase2_Interior\\Production_v003\\Unity_Export\\BloodPressure.glb",
+    "format": "GLB",
+    "originalBytes": 51068,
+    "browserBytes": 50412,
+    "dimensions": [
+      0.31200008653104305,
+      0.28000011248514056,
+      0.36000001430511475
+    ],
+    "materials": 5,
+    "textures": 0,
+    "animations": [],
+    "skins": [],
+    "nodes": [],
+    "reuse": true
+  },
+  {
+    "name": "PulseOximeter",
+    "source": "C:\\Users\\sriha\\OneDrive\\Desktop\\MEDITWIN\\Blender\\Phase2_Interior\\Production_v003\\Unity_Export\\PulseOximeter.glb",
+    "format": "GLB",
+    "originalBytes": 69300,
+    "browserBytes": 68596,
+    "dimensions": [
+      0.31200013123452663,
+      0.2320001721382141,
+      0.36000001430511475
+    ],
+    "materials": 5,
+    "textures": 0,
+    "animations": [],
+    "skins": [],
+    "nodes": [],
+    "reuse": true
+  },
+  {
+    "name": "Mounts",
+    "source": "C:\\Users\\sriha\\OneDrive\\Desktop\\MEDITWIN\\Blender\\Phase2_Interior\\Production_v003\\Unity_Export\\Mounts.glb",
+    "format": "GLB",
+    "originalBytes": 43900,
+    "browserBytes": 43572,
+    "dimensions": [
+      1.2375003285706043,
+      0.6690000724047422,
+      3.270000398159027
+    ],
+    "materials": 1,
+    "textures": 0,
+    "animations": [],
+    "skins": [],
+    "nodes": [],
+    "reuse": true
+  },
+  {
+    "name": "Oxygen",
+    "source": "C:\\Users\\sriha\\OneDrive\\Desktop\\MEDITWIN\\Blender\\Phase2_Interior\\Production_v003\\Unity_Export\\Oxygen.glb",
+    "format": "GLB",
+    "originalBytes": 529544,
+    "browserBytes": 399308,
+    "dimensions": [
+      0.20199991017580032,
+      0.9090000397046303,
+      0.2160000056028366
+    ],
+    "materials": 13,
+    "textures": 9,
+    "animations": [],
+    "skins": [],
+    "nodes": [],
+    "reuse": true
+  },
+  {
+    "name": "Accessories",
+    "source": "C:\\Users\\sriha\\OneDrive\\Desktop\\MEDITWIN\\Blender\\Phase2_Interior\\Production_v003\\Unity_Export\\Accessories.glb",
+    "format": "GLB",
+    "originalBytes": 278304,
+    "browserBytes": 276116,
+    "dimensions": [
+      1.4638075828552246,
+      1.0585979223251343,
+      2.2290080785751343
+    ],
+    "materials": 9,
+    "textures": 0,
+    "animations": [],
+    "skins": [],
+    "nodes": [],
+    "reuse": true
+  }
+]

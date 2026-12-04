@@ -1,0 +1,129 @@
+{
+  "errors": [],
+  "snapshot": {
+    "stage": "SCANNING",
+    "index": 4,
+    "progress": 0.4290624999999997,
+    "cycle": 0,
+    "elapsed": 22.432499999999997,
+    "scan": 0.4290624999999997,
+    "alert": false,
+    "active": false,
+    "vitals": {
+      "hr": 79,
+      "spo2": 98,
+      "systolic": 123,
+      "diastolic": 80,
+      "rr": 16,
+      "temperature": 36.7
+    },
+    "models": [
+      "Ambulance",
+      "Patient",
+      "Paramedic",
+      "StationaryStretcher",
+      "monitor_surgical_a01",
+      "defibrillator_a01",
+      "lung_ventilation_artificial_a01",
+      "pump_infusion_a01",
+      "Oxygen",
+      "Suction",
+      "BloodPressure",
+      "PulseOximeter",
+      "Accessories",
+      "Mounts"
+    ],
+    "selection": null,
+    "bed": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "patientTransferPrototype": true,
+    "scannerPosition": [
+      -0.18,
+      2.32,
+      -2.7064062500000006
+    ],
+    "armAngles": [
+      [
+        0,
+        3.141592653589793,
+        0
+      ],
+      [
+        0,
+        3.141592653589793,
+        0
+      ]
+    ],
+    "armBounds": [
+      {
+        "min": [
+          -0.6550000017881393,
+          1.9800000008940697,
+          -2.200000000745058
+        ],
+        "max": [
+          -0.4329999992996454,
+          2.074000001847744,
+          -2.099999999254942
+        ]
+      },
+      {
+        "min": [
+          -0.6550000017881393,
+          1.9800000008940697,
+          -3.0000000007450582
+        ],
+        "max": [
+          -0.4329999992996454,
+          2.074000001847744,
+          -2.899999999254942
+        ]
+      }
+    ],
+    "paramedicHead": [
+      -0.06212931498885155,
+      1.5103868378218976e-8,
+      -2.7918081180189347e-9,
+      0.9980681538581848
+    ],
+    "memory": {
+      "geometries": 316,
+      "textures": 154
+    },
+    "drawCalls": 282,
+    "triangles": 535081,
+    "fps": 48.611111111111114,
+    "mainDisplay": {
+      "hr": 79,
+      "spo2": 98,
+      "systolic": 123,
+      "diastolic": 80,
+      "rr": 16,
+      "temperature": 36.7
+    },
+    "anatomy": {
+      "hr": 79,
+      "spo2": 98,
+      "systolic": 123,
+      "diastolic": 80,
+      "rr": 16,
+      "temperature": 36.7
+    }
+  }
+}

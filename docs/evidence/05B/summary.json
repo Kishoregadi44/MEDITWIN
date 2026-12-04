@@ -1,0 +1,87 @@
+{
+  "checks": [
+    {
+      "scenario": "road",
+      "character": "Daniel",
+      "injuries": true,
+      "noInternalInjuries": true,
+      "scanner": true,
+      "sync": true
+    },
+    {
+      "scenario": "cardiac",
+      "character": "Carlos",
+      "injuries": true,
+      "noInternalInjuries": true,
+      "scanner": true,
+      "sync": true
+    },
+    {
+      "scenario": "respiratory",
+      "character": "Marcus",
+      "injuries": true,
+      "noInternalInjuries": true,
+      "scanner": true,
+      "sync": true
+    },
+    {
+      "scenario": "fall",
+      "character": "Margaret",
+      "injuries": true,
+      "noInternalInjuries": true,
+      "scanner": true,
+      "sync": true
+    },
+    {
+      "scenario": "unconscious",
+      "character": "Priya",
+      "injuries": true,
+      "noInternalInjuries": true,
+      "scanner": true,
+      "sync": true
+    },
+    {
+      "scenario": "allergy",
+      "character": "Imani",
+      "injuries": true,
+      "noInternalInjuries": true,
+      "scanner": true,
+      "sync": true
+    },
+    {
+      "scenario": "fever",
+      "character": "Kenji",
+      "injuries": true,
+      "noInternalInjuries": true,
+      "scanner": true,
+      "sync": true
+    },
+    {
+      "scenario": "stroke",
+      "character": "MeiLin",
+      "injuries": true,
+      "noInternalInjuries": true,
+      "scanner": true,
+      "sync": true
+    }
+  ],
+  "unchanged": [
+    {
+      "file": "PatientSimulation.js",
+      "unchanged": true
+    },
+    {
+      "file": "PatientCycleScheduler.js",
+      "unchanged": true
+    },
+    {
+      "file": "PatientScenarioManager.js",
+      "unchanged": true
+    },
+    {
+      "file": "EmergencyResponse.js",
+      "unchanged": true
+    }
+  ],
+  "pageErrors": []
+}
